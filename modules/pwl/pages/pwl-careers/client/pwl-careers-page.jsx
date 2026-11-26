@@ -52,7 +52,7 @@ function OpeningCard({ opening }) {
       <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
         <Meta icon={MapPin}>{opening.location}</Meta>
         <Meta icon={Briefcase}>{opening.employment_type}</Meta>
-        <Meta icon={Clock}>{opening.shifts}</Meta>
+        <Meta icon={Clock}>{opening.schedule}</Meta>
         <Meta icon={DollarSign}>{pay}</Meta>
       </div>
 
@@ -85,13 +85,13 @@ function OpeningCard({ opening }) {
   );
 }
 
-/** Open, published Staffing Job Openings. Loaded after mount so SSR and hydration match. */
+/** Open, published Job Openings (erp hr). Loaded after mount so SSR and hydration match. */
 function Openings() {
   const [openings, setOpenings] = useState(null);
 
   useEffect(() => {
     let alive = true;
-    loopar.call('Staffing Job Opening', 'openings', { freeze: false })
+    loopar.call('Job Opening', 'openings', { freeze: false })
       .then((r) => alive && setOpenings(r?.openings || []))
       .catch(() => alive && setOpenings([]));
     return () => { alive = false; };

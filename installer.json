@@ -1,7 +1,7 @@
 {
   "App": {
     "name": "pwl",
-    "version": "1.9.3"
+    "version": "1.13.0"
   },
   "documents": {
     "Builder:Page Builder": {
@@ -16,7 +16,7 @@
     "App:pwl": {
       "name": "pwl",
       "description": "Primstone Workforce Logistics — website",
-      "version": "1.9.3",
+      "version": "1.13.0",
       "autor": "alfredrz2012@gmail.com",
       "icon": "Globe",
       "is_template": 0,
@@ -36,7 +36,7 @@
       "gap": "",
       "col_padding": "",
       "has_footer": 1,
-      "footer": "<div style=\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px 10px; color: inherit; gap: 30px;\">\r\n  <div style=\"flex: 1.4; min-width: 260px;\">\r\n    ### Primstone Workforce Logistics LLC\r\n\r\n    <span style=\"color: hsl(var(--primary)); font-size: 0.8em; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;\">Woman-Owned | Minority-Owned | Georgia-Based</span>\r\n\r\n    **Workforce Solutions. Operational Excellence.**\r\n\r\n    Flexible staffing and managed operational teams for businesses across industries.\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 200px;\">\r\n    ### Contact\r\n\r\n    100 Hartsfield Centre Parkway, Suite 500\r\n    Atlanta, GA 30354\r\n\r\n    [mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)\r\n\r\n    Mercedes Grullón: [(978) 601-8880](tel\\:+19786018880)  \r\n    Haile Hernandez: [(774) 339-1498](tel\\:+17743391498)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 180px;\">\r\n    ### Links\r\n\r\n    * [Home](/)\r\n    * [Solutions](/solutions)\r\n    * [Industries](/industries)\r\n    * [About Us](/about-us)\r\n    * [Workforce Readiness](/workforce-readiness)\r\n    * [Careers](/careers)\r\n    * [Contact](/contact)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 160px;\">\r\n    ### Policies\r\n\r\n    * [Privacy Notice](/legal/privacy-notice)\r\n    * [Terms of Use](/legal/terms-of-use)\r\n  </div>\r\n</div>",
+      "footer": "<div style=\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px 10px; color: inherit; gap: 30px;\">\r\n  <div style=\"flex: 1.4; min-width: 260px;\">\r\n    ### Primstone Workforce Logistics LLC\r\n\r\n    <span style=\"color: hsl(var(--primary)); font-size: 0.8em; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;\">Woman-Owned | Minority-Owned</span>\r\n\r\n    **Managed Workforce. Operational Excellence. Real-Time Accountability.**\r\n\r\n    Flexible staffing and managed operational teams for businesses across industries.\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 200px;\">\r\n    ### Contact\r\n\r\n    100 Hartsfield Centre Parkway, Suite 500\r\n    Atlanta, GA 30354\r\n\r\n    [mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)\r\n\r\n    Mercedes Grullon Colon: [(978) 601-8880](tel\\:+19786018880)  \r\n    Haile M. Hernandez: [(774) 339-1498](tel\\:+17743391498)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 180px;\">\r\n    ### Links\r\n\r\n    * [Home](/)\r\n    * [Solutions](/solutions)\r\n    * [Industries](/industries)\r\n    * [About Us](/about-us)\r\n    * [Workforce Readiness](/workforce-readiness)\r\n    * [Careers](/careers)\r\n    * [Contact](/contact)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 160px;\">\r\n    ### Policies\r\n\r\n    * [Privacy Notice](/legal/privacy-notice)\r\n    * [Terms of Use](/legal/terms-of-use)\r\n  </div>\r\n</div>",
       "has_copyright": 1,
       "copyright": "<div style=\"text-align: center; padding: 20px; border-top: 1px solid rgba(128,128,128,0.3); color: inherit; font-size: 0.9em;\">\r\n  *Faith in Our Foundation. Excellence in Our Execution.*\r\n\r\n  © 2026 **Primstone Workforce Logistics LLC**. All rights reserved.\r\n\r\n  <span style=\"opacity: 0.6; font-size: 0.85em;\">Powered by </span><a href=\"https://loopar.build\" target=\"_blank\" style=\"color: inherit;\">Loopar</a>\r\n</div>",
       "fixed": 1,
@@ -149,7 +149,7 @@
         {
           "parent_document": "App",
           "name": "R911Qpt65kjCIHb",
-          "page": "Staffing Clock",
+          "page": "Employee Clock",
           "link": "clock",
           "parent_menu": null,
           "router_only": 1,
@@ -185,16 +185,6 @@
           "router_only": 1,
           "document_parent_name": null,
           "__position__": 13
-        },
-        {
-          "parent_document": "App",
-          "name": "e42s787T6XLBoSm",
-          "page": "Pwl Portal",
-          "link": "portal",
-          "parent_menu": null,
-          "router_only": 1,
-          "document_parent_name": null,
-          "__position__": 14
         }
       ],
       "menu_actions": [
@@ -243,9 +233,6 @@
     "Page Builder:Pwl Legal": {
       "__root__": "/apps/pwl/modules/pwl/pages/pwl-legal"
     },
-    "Page Builder:Pwl Portal": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-portal"
-    },
     "Page Builder:Pwl Services": {
       "__root__": "/apps/pwl/modules/pwl/pages/pwl-services"
     },
@@ -255,8 +242,8 @@
     "Page Builder:Document Signing": {
       "__app__": "loopar"
     },
-    "Page Builder:Staffing Clock": {
-      "__app__": "staffing"
+    "Page Builder:Employee Clock": {
+      "__app__": "erp"
     },
     "Page Builder:Staffing Station Kiosk": {
       "__app__": "staffing"
@@ -283,7 +270,7 @@
     },
     "Announcement:pwl-ownership": {
       "name": "pwl-ownership",
-      "headline": "WOMAN-OWNED | MINORITY-OWNED | GEORGIA-BASED",
+      "headline": "WOMAN-OWNED | MINORITY-OWNED",
       "message": "Flexible Staffing. Managed Teams. Operational Accountability.",
       "link_label": "",
       "link_url": "",
@@ -319,6 +306,15 @@
       "last_updated": "2026-10-27",
       "summary": "",
       "description": "These Terms of Use govern your use of the website of Primstone Workforce Logistics LLC (\"Primstone\", \"we\", \"us\"). By using this website, you agree to these terms.\n\n## Use of the website\n\nYou may use this website to learn about our services and to contact us. You agree not to misuse it, interfere with its operation or attempt to access it in an unauthorized way.\n\n## Information you submit\n\nYou agree that the information you submit through our forms is accurate and that you are authorized to share it. Our handling of personal information is described in our [Privacy Notice](/legal/privacy-notice).\n\n## No offer or guarantee\n\nContent on this website is for general information. It is not an offer of services on specific terms; any services are provided under a separate written agreement. Submitting an expression of interest through the Careers page does not guarantee employment.\n\n## Intellectual property\n\nThe content of this website, including text, graphics and logos, belongs to Primstone or its licensors and may not be copied or used without permission.\n\n## Links to other websites\n\nThis website may link to websites we do not control. We are not responsible for their content or practices.\n\n## Disclaimer\n\nThis website is provided \"as is\". We do not warrant that it will be uninterrupted or error-free.\n\n## Limitation of liability\n\nTo the extent permitted by law, Primstone is not liable for damages arising from the use of, or inability to use, this website.\n\n## Governing law\n\nThese terms are governed by the laws of the State of Georgia, United States.\n\n## Changes to these terms\n\nWe may update these terms. The date at the top shows when they were last updated.\n\n## Contact us\n\nPrimstone Workforce Logistics LLC  \n100 Hartsfield Centre Parkway, Suite 500  \nAtlanta, GA 30354  \n[mgrullon@pwl.services](mailto:mgrullon@pwl.services)"
+    },
+    "Entity:Capability Statement Model": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-model"
+    },
+    "Entity:Capability Statement Contact": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
+    },
+    "Entity:Capability Statement": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement"
     },
     "Entity:Service": {
       "__app__": "loopar"
@@ -588,7 +584,7 @@
     },
     "Service:pwl-temporary-staffing": {
       "name": "pwl-temporary-staffing",
-      "title": "Workforce & Temporary Staffing Services",
+      "title": "Workforce Staffing Solutions",
       "slug": "temporary-staffing",
       "app": "pwl",
       "published": 1,
@@ -603,12 +599,12 @@
       "cta_url": "/contact?service=temporary-staffing",
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
-      "seo_title": "Workforce & Temporary Staffing Services | Primstone",
+      "seo_title": "Workforce Staffing Solutions | Primstone",
       "seo_description": "Flexible staffing support for temporary coverage, changing schedules, and everyday business needs."
     },
     "Service:pwl-fleet-support-vehicle-preparation": {
       "name": "pwl-fleet-support-vehicle-preparation",
-      "title": "Fleet & Vehicle Services",
+      "title": "Fleet & Vehicle Operations",
       "slug": "fleet-support-vehicle-preparation",
       "app": "pwl",
       "published": 1,
@@ -623,12 +619,13 @@
       "cta_url": "/contact?service=fleet-support-vehicle-preparation",
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
-      "seo_title": "Fleet & Vehicle Services | Primstone Workforce Logistics",
-      "seo_description": "Staffing and managed team support for vehicle preparation, cleaning, staging, and fleet workflow coordination."
+      "seo_title": "Fleet & Vehicle Operations | Primstone Workforce Logistics",
+      "seo_description": "Staffing and managed team support for vehicle preparation, cleaning, staging, and fleet workflow coordination.",
+      "tagline": "Vehicle cleaning, preparation, staging, movement and inspection coordination."
     },
     "Service:pwl-logistics-dispatch-coordination": {
       "name": "pwl-logistics-dispatch-coordination",
-      "title": "Logistics & Dispatch Coordination",
+      "title": "Logistics & Dispatch",
       "slug": "logistics-dispatch-coordination",
       "app": "pwl",
       "published": 1,
@@ -643,12 +640,13 @@
       "cta_url": "/contact?service=logistics-dispatch-coordination",
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
-      "seo_title": "Logistics & Dispatch Coordination | Primstone",
-      "seo_description": "Workforce and operational support for schedules, assignments, dispatch-related tasks, and daily logistics coordination."
+      "seo_title": "Logistics & Dispatch | Primstone",
+      "seo_description": "Workforce and operational support for schedules, assignments, dispatch-related tasks, and daily logistics coordination.",
+      "tagline": "Scheduling, assignments and dispatch communication."
     },
     "Service:pwl-customer-service-administrative-support": {
       "name": "pwl-customer-service-administrative-support",
-      "title": "Administrative & Customer Service",
+      "title": "Customer Service & Administration",
       "slug": "customer-service-administrative-support",
       "app": "pwl",
       "published": 1,
@@ -663,12 +661,13 @@
       "cta_url": "/contact?service=customer-service-administrative-support",
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
-      "seo_title": "Administrative & Customer Service Staffing | Primstone",
-      "seo_description": "Flexible staffing and managed support for customer communication, administrative tasks, and everyday office workflows."
+      "seo_title": "Customer Service & Administration | Primstone",
+      "seo_description": "Flexible staffing and managed support for customer communication, administrative tasks, and everyday office workflows.",
+      "tagline": "Front-line support and operational documentation."
     },
     "Service:pwl-site-facility-operations-support": {
       "name": "pwl-site-facility-operations-support",
-      "title": "Site & Facility Services",
+      "title": "Site & Facility Operations",
       "slug": "site-facility-operations-support",
       "app": "pwl",
       "published": 1,
@@ -683,8 +682,9 @@
       "cta_url": "/contact?service=site-facility-operations-support",
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
-      "seo_title": "Site & Facility Services | Primstone Workforce Logistics",
-      "seo_description": "Staffing and managed team support for routine site responsibilities, facility activities, and operational coordination."
+      "seo_title": "Site & Facility Operations | Primstone Workforce Logistics",
+      "seo_description": "Staffing and managed team support for routine site responsibilities, facility activities, and operational coordination.",
+      "tagline": "Site readiness, workforce coordination and daily support."
     },
     "Service:pwl-customized-workforce-solutions": {
       "name": "pwl-customized-workforce-solutions",
@@ -704,7 +704,52 @@
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
       "seo_title": "Customized Operational Services | Primstone",
-      "seo_description": "Explore flexible staffing and managed team approaches built around your business priorities and operational needs."
+      "seo_description": "Explore flexible staffing and managed team approaches built around your business priorities and operational needs.",
+      "tagline": "Dedicated teams tailored to client requirements."
+    },
+    "Capability Statement:pwl-capability-statement": {
+      "name": "pwl-capability-statement",
+      "app": "pwl",
+      "published": 1,
+      "headline": "Managed Workforce. Operational Excellence. Real-Time Accountability.",
+      "subhead": "Flexible workforce solutions that keep client operations moving.",
+      "ownership": "Woman-Owned • Minority-Owned",
+      "overview": "Primstone Workforce Logistics LLC provides workforce management and operational support across Metro Atlanta. We combine dedicated personnel, structured supervision and performance-focused execution to support service continuity, efficiency and workforce reliability at client locations.",
+      "models": [
+        {
+          "title": "Managed Workforce & Operational Solutions",
+          "description": "Primstone-led teams with on-site supervision, scheduling, daily coordination and performance monitoring, providing a single point of accountability for assigned operations.",
+          "service": null
+        },
+        {
+          "title": "Workforce Staffing Solutions",
+          "description": "Qualified personnel for temporary, seasonal, peak-demand and ongoing needs, with daily direction and supervision retained by the client.",
+          "service": "pwl-temporary-staffing"
+        }
+      ],
+      "visibility_title": "Real-Time Workforce Visibility & Performance Insights",
+      "visibility_text": "Primstone’s secure client dashboard provides real-time visibility into staffing coverage, workforce activity and key performance indicators (KPIs). Available to clients across both service models, it supports informed decisions, proactive coordination and operational accountability.",
+      "visibility_closing": "Greater visibility. Better coordination. Stronger accountability.",
+      "differentiators": "Real-time workforce visibility and KPI reporting\nPrimstone-led on-site supervision\nIntegrated workforce management and execution\nFlexible deployment and scalable service models\nSingle point of operational accountability",
+      "industries": "Fleet & automotive\nTransportation & logistics\nAviation-related operations\nFacilities\nHospitality\nRetail",
+      "approach": "Assess & Design\nMobilize & Prepare\nManage & Execute\nMeasure & Improve",
+      "naics_primary": "561210 — Facilities Support Services",
+      "naics_additional": "561990, 561320, 561110, 811192",
+      "certifications_note": "Business diversity certifications currently being pursued.",
+      "contacts": [
+        {
+          "full_name": "Mercedes Grullon Colon",
+          "title": "Chief Executive Officer",
+          "email": "mgrullon@pwl.services",
+          "phone": "(978) 601-8880"
+        },
+        {
+          "full_name": "Haile M. Hernandez",
+          "title": "President",
+          "email": "hhernandez@pwl.services",
+          "phone": "(774) 339-1498"
+        }
+      ]
     }
   },
   "postInstaller": {

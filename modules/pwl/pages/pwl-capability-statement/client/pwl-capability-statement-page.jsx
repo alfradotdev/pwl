@@ -8,80 +8,42 @@ import { Loader2, Printer } from 'lucide-react';
 
 /*
  * Corporate capability statement: a one-page Letter sheet the visitor saves
- * as PDF from the browser's print dialog. The services and the company's
- * contact details are read live (controller `statement` action), so the
- * sheet follows the website; the rest is the approved copy below.
+ * as PDF from the browser's print dialog. Everything on it is read live
+ * (controller `statement` action): the wording, service models, strengths,
+ * NAICS and contacts from the website's Capability Statement record (desk),
+ * the core capabilities from the published services, and the logo, address
+ * and website from Company. A section with nothing to show is left out.
  * Paper uses fixed brand colors: it looks the same in dark mode and on print.
  */
 
 const GREEN = '#164A36';
-const DARK = '#0b1f17';
-const SAGE = '#A8BDA7';
-const PAPER = '#F4F5F1';
+const LEAF = '#70A933';
+const TINT = '#E7F0E3';
 const INK = '#1f2a25';
 const MUTED = '#55625b';
 
-const OVERVIEW = [
-  'Primstone Workforce Logistics LLC is a Georgia-based workforce and operational solutions company serving businesses across multiple industries.',
-  'We provide flexible staffing and managed teams to help clients maintain workforce coverage, coordinate daily work, and gain clearer performance visibility.',
-];
-
-const MODELS = [
-  ['Workforce Staffing Solutions', 'Flexible personnel to strengthen your team and maintain coverage while you direct and supervise day-to-day work.'],
-  ['Managed Workforce & Operational Solutions', 'Dedicated operational teams coordinated and supervised by Primstone, with scheduling, daily management, and performance reporting.'],
-];
-
-const APPROACH = [
-  ['Assess & Design', 'Understand your needs and recommend the right staffing or managed-service solution.'],
-  ['Mobilize & Prepare', 'Organize people, prepare teams, and coordinate the launch.'],
-  ['Manage & Execute', 'Provide staffing support or oversee managed teams and daily operations.'],
-  ['Measure & Improve', 'Stay connected, review performance, and identify improvements.'],
-];
-
-const INDUSTRIES = [
-  'Fleet & Automotive Operations',
-  'Transportation & Logistics',
-  'Aviation-Related Operations',
-  'Hospitality & Customer Service',
-  'Retail Operations',
-  'Facilities & Site Services',
-];
-
-const LEADERS = [
-  { name: 'Mercedes Grullón', short: 'Mercedes', title: 'Co-Founder & Chief Executive Officer', phone: '(978) 601-8880' },
-  { name: 'Haile Hernandez', short: 'Haile', title: 'Co-Founder & President', phone: '(774) 339-1498' },
-];
-
-// Approved contact details, used where the Company record leaves a field empty.
-const CONTACT = {
-  legal_name: 'Primstone Workforce Logistics LLC',
-  address: '100 Hartsfield Centre Parkway, Suite 500',
-  city: 'Atlanta', state: 'GA', postal_code: '30354',
-  website: 'pwl.services', email: 'mgrullon@pwl.services',
-};
+const NUMBERS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'];
 
 /*
  * `.pwl-cap-*` sizes the paper; on print the site chrome is already hidden
- * (data-print-hide) and the page has no margins, so the header band bleeds.
+ * (data-print-hide) and the page has no margins.
  */
 const SHEET_CSS = `
 @page { size: letter portrait; margin: 0; }
 .pwl-cap-stage { overflow-x: auto; padding: 1.5rem 1rem 3rem; }
 .lp-print-sheet.pwl-cap-sheet {
-  width: 8.5in; min-width: 8.5in; min-height: 11in; padding: 0; margin: 0 auto;
-  display: flex; flex-direction: column; overflow: hidden;
-  color: ${INK}; font-size: 9.6pt; line-height: 1.42;
+  box-sizing: border-box; width: 8.5in; min-width: 8.5in; min-height: 11in; padding: 0.42in 0.6in 0.4in; margin: 0 auto;
+  display: flex; flex-direction: column; gap: 0.12in; overflow: hidden;
+  background: #fff; color: ${INK}; font-size: 9.4pt; line-height: 1.36;
 }
 .pwl-cap-sheet p { margin: 0; color: ${INK}; font-size: inherit; }
 .pwl-cap-sheet h2 {
-  margin: 0 0 5pt; padding-bottom: 3pt; border-bottom: 1.5pt solid ${SAGE};
-  color: ${GREEN}; font-size: 8.6pt; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+  margin: 0 0 4pt; color: ${GREEN}; font-size: 10.8pt; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase;
 }
 .pwl-cap-sheet ul { margin: 0; padding: 0; list-style: none; }
-.pwl-cap-sheet li { position: relative; padding-left: 11pt; margin-bottom: 2.5pt; }
-.pwl-cap-sheet li::before {
-  content: ""; position: absolute; left: 0; top: 0.5em; width: 5pt; height: 5pt; background: ${GREEN};
-}
+.pwl-cap-sheet li { position: relative; padding-left: 10pt; margin-bottom: 1.5pt; }
+.pwl-cap-sheet li::before { content: "•"; position: absolute; left: 0; color: ${GREEN}; font-weight: 700; }
+.pwl-cap-tint { background: ${TINT}; padding: 9pt 11pt; }
 @media print {
   .pwl-cap-stage { overflow: visible; padding: 0; }
   /* Pinned to the page box: the sheet fills the paper exactly, whatever
@@ -93,52 +55,43 @@ const SHEET_CSS = `
 }
 `;
 
-function Block({ title, children, style }) {
+function Block({ title, children, className, style }) {
   return (
-    <section style={{ breakInside: 'avoid', ...style }}>
+    <section className={className} style={{ breakInside: 'avoid', ...style }}>
       <h2>{title}</h2>
       {children}
     </section>
   );
 }
 
-function Contact({ company: record }) {
-  const company = Object.fromEntries(Object.entries(CONTACT).map(([k, v]) => [k, record?.[k] || v]));
-  const cityLine = [[company.city, company.state].filter(Boolean).join(', '), company.postal_code].filter(Boolean).join(' ');
+/** Street, city and website of the Company record. */
+function addressLine(company = {}) {
+  const street = String(company.address || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean).join(', ');
+  const city = [[company.city, company.state].filter(Boolean).join(', '), company.postal_code].filter(Boolean).join(' ');
   const website = String(company.website || '').replace(/^https?:\/\//i, '').replace(/\/$/, '');
-  const lines = [
-    ...String(company.address || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean),
-    cityLine,
-    website,
-    company.email,
-    ...LEADERS.map((l) => `${l.short}: ${l.phone}`),
-  ].filter(Boolean);
-
-  return (
-    <div style={{ display: 'grid', gap: '1.5pt' }}>
-      <p style={{ fontWeight: 700 }}>{company.legal_name}</p>
-      {lines.map((line) => <p key={line}>{line}</p>)}
-      <p style={{ color: MUTED, marginTop: '3pt' }}>Business inquiries: visit the Contact page on our website.</p>
-    </div>
-  );
+  return { address: [street, city].filter(Boolean).join(', '), website };
 }
 
 function Statement() {
   const [data, setData] = useState(null);
-  const [generated, setGenerated] = useState('');
 
-  // Loaded after mount so SSR and hydration match (same for the date).
+  // Loaded after mount so SSR and hydration match.
   useEffect(() => {
     let alive = true;
-    setGenerated(new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' }));
     loopar.call('Pwl Capability Statement', 'statement', { freeze: false })
-      .then((r) => alive && setData({ services: r?.services || [], company: r?.company || {}, logo: r?.logo || null }))
-      .catch(() => alive && setData({ services: [], company: {}, logo: null }));
+      .then((r) => alive && setData({ statement: r?.statement || null, services: r?.services || [], company: r?.company || {}, logo: r?.logo || null }))
+      .catch(() => alive && setData({ statement: null, services: [], company: {}, logo: null }));
     return () => { alive = false; };
   }, []);
 
   const ready = data !== null;
-  const { services = [], company = {}, logo = null } = data || {};
+  const { statement, services = [], company = {}, logo = null } = data || {};
+  const { address, website } = addressLine(company);
+  const st = statement || {};
+  const models = st.models || [];
+  const contacts = st.contacts || [];
+  const companyName = company.company_name || company.legal_name || '';
+  const shortName = companyName.split(/\s+/)[0] || '';
 
   return (
     <div>
@@ -157,92 +110,110 @@ function Statement() {
       </div>
 
       <div className="pwl-cap-stage">
+        {ready && !statement ? (
+          <p className="mx-auto max-w-xl p-6 text-center text-sm text-muted-foreground" data-print-hide>
+            This website has no published Capability Statement yet.
+          </p>
+        ) : (
         <article className="lp-print-sheet pwl-cap-sheet" data-print-sheet>
-          <header style={{ background: `linear-gradient(90deg, ${DARK}, ${GREEN})`, color: '#fff', padding: '0.42in 0.55in 0.36in' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.3in' }}>
-              {logo
-                ? <img src={logo} alt="Primstone Workforce Logistics" style={{ height: '0.62in', width: 'auto' }} />
-                : <div style={{ fontSize: '17pt', fontWeight: 800, letterSpacing: '0.02em' }}>PRIMSTONE WORKFORCE LOGISTICS LLC</div>}
-              <div style={{ color: SAGE, fontSize: '8.6pt', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', textAlign: 'right' }}>
-                Capability Statement
+          <header>
+            {logo
+              ? <img src={logo} alt={companyName} style={{ height: '0.85in', width: 'auto' }} />
+              : <div style={{ fontSize: '20pt', fontWeight: 800 }}>{companyName.toUpperCase()}</div>}
+            <p style={{ marginTop: '9pt', color: GREEN, fontSize: '9pt', fontWeight: 700, letterSpacing: '0.02em', textTransform: 'uppercase' }}>
+              Corporate Capability Statement{st.ownership && <>&nbsp;|&nbsp;{st.ownership}</>}
+            </p>
+            {(st.headline || st.subhead) && (
+              <div style={{ marginTop: '5pt', background: GREEN, color: '#fff', padding: '11pt 12pt 10pt' }}>
+                {st.headline && <div style={{ fontSize: '14pt', fontWeight: 800, lineHeight: 1.15 }}>{st.headline}</div>}
+                {st.subhead && <div style={{ marginTop: '4pt', fontSize: '10.5pt' }}>{st.subhead}</div>}
               </div>
-            </div>
-            <div style={{ marginTop: '0.22in', fontSize: '16pt', fontWeight: 700, lineHeight: 1.15 }}>
-              Workforce Solutions. Operational Excellence.
-            </div>
-            <div style={{ marginTop: '3pt', color: PAPER, fontSize: '10.5pt' }}>
-              Integrated Workforce Management &amp; Operational Solutions
-            </div>
+            )}
           </header>
 
-          <div style={{ flex: 1, display: 'grid', gridTemplateColumns: '1.5fr 1fr', minHeight: 0 }}>
-            <div style={{ padding: '0.34in 0.36in 0.3in 0.55in', display: 'grid', gap: '0.2in', alignContent: 'start' }}>
-              <Block title="Company Overview">
-                <div style={{ display: 'grid', gap: '5pt' }}>
-                  {OVERVIEW.map((text) => <p key={text}>{text}</p>)}
-                </div>
-              </Block>
+          {st.overview && <p>{st.overview}</p>}
 
-              <Block title="Our Service Models">
-                <div style={{ display: 'grid', gap: '7pt' }}>
-                  {MODELS.map(([name, text]) => (
-                    <div key={name} style={{ borderLeft: `3pt solid ${GREEN}`, paddingLeft: '8pt' }}>
-                      <p style={{ fontWeight: 700, color: GREEN }}>{name}</p>
-                      <p>{text}</p>
-                    </div>
-                  ))}
-                </div>
-              </Block>
+          {models.length > 0 && (
+            <Block title={`${NUMBERS[models.length] || models.length} Flexible Service Model${models.length > 1 ? 's' : ''}`}>
+              <div style={{ display: 'grid', gap: '5pt' }}>
+                {models.map((m) => <p key={m.title}><strong>{m.title}</strong>{m.description && <> — {m.description}</>}</p>)}
+              </div>
+            </Block>
+          )}
 
-              <Block title="Our Operating Approach">
-                <div style={{ display: 'grid', gap: '6pt' }}>
-                  {APPROACH.map(([name, text], i) => (
-                    <div key={name} style={{ display: 'grid', gridTemplateColumns: '17pt 1fr', gap: '7pt', alignItems: 'start' }}>
-                      <span style={{ width: '17pt', height: '17pt', borderRadius: '50%', background: GREEN, color: '#fff', fontSize: '8.5pt', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                        {i + 1}
-                      </span>
-                      <p><strong>{name}</strong> — {text}</p>
-                    </div>
-                  ))}
-                </div>
-              </Block>
+          {(st.visibility_title || st.visibility_text) && (
+            <Block title={st.visibility_title} className="pwl-cap-tint">
+              {st.visibility_text && <p>{st.visibility_text}</p>}
+              {st.visibility_closing && <p style={{ marginTop: '4pt', fontWeight: 700 }}>{st.visibility_closing}</p>}
+            </Block>
+          )}
 
-              <Block title="Leadership">
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10pt' }}>
-                  {LEADERS.map((leader) => (
-                    <div key={leader.name}>
-                      <p style={{ fontWeight: 700 }}>{leader.name}</p>
-                      <p style={{ color: MUTED }}>{leader.title}</p>
-                    </div>
-                  ))}
-                </div>
-              </Block>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.22in', alignItems: 'start' }}>
+            <Block title="Core Capabilities" style={{ borderRight: `1pt solid ${TINT}`, paddingRight: '0.18in' }}>
+              {ready
+                ? (
+                  <div style={{ display: 'grid', gap: '5pt' }}>
+                    {services.map(({ title, line }) => (
+                      <div key={title}>
+                        <p style={{ fontWeight: 700 }}>{title}</p>
+                        {line && <p>{line}</p>}
+                      </div>
+                    ))}
+                  </div>
+                )
+                : <Loader2 className="size-5 animate-spin" style={{ color: MUTED }} />}
+            </Block>
+
+            <div style={{ display: 'grid', gap: '0.13in' }}>
+              {st.differentiators?.length > 0 && (
+                <Block title="Competitive Differentiators">
+                  <ul>{st.differentiators.map((text) => <li key={text}>{text}</li>)}</ul>
+                </Block>
+              )}
+              {st.industries?.length > 0 && (
+                <Block title="Industries We Support">
+                  <p>{st.industries.join(' • ')}</p>
+                </Block>
+              )}
+              {(st.naics_primary || st.naics_additional || st.certifications_note) && (
+                <Block title="NAICS Classifications">
+                  {st.naics_primary && <p><strong>Primary:</strong> {st.naics_primary}</p>}
+                  {st.naics_additional && <p><strong>Additional:</strong> {st.naics_additional}</p>}
+                  {st.certifications_note && <p style={{ marginTop: '3pt' }}>{st.certifications_note}</p>}
+                </Block>
+              )}
             </div>
-
-            <aside style={{ background: PAPER, padding: '0.34in 0.5in 0.3in 0.32in', display: 'grid', gap: '0.2in', alignContent: 'start' }}>
-              <Block title="Core Capabilities">
-                {ready
-                  ? <ul>{services.map((title) => <li key={title}>{title}</li>)}</ul>
-                  : <Loader2 className="size-5 animate-spin" style={{ color: MUTED }} />}
-              </Block>
-
-              <Block title="Industries We Support">
-                <ul>{INDUSTRIES.map((name) => <li key={name}>{name}</li>)}</ul>
-              </Block>
-
-              <Block title="Contact">
-                <Contact company={company} />
-              </Block>
-            </aside>
           </div>
 
-          <footer style={{ background: GREEN, color: '#fff', padding: '0.14in 0.55in', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.3in', fontSize: '8.4pt' }}>
-            <span style={{ fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-              Georgia-Based&nbsp;&nbsp;|&nbsp;&nbsp;Woman-Owned&nbsp;&nbsp;|&nbsp;&nbsp;Minority-Owned
-            </span>
-            <span style={{ color: SAGE }}>{generated}</span>
-          </footer>
+          {st.approach?.length > 0 && (
+            <Block title="Our Operating Approach" className="pwl-cap-tint">
+              <p>{st.approach.join('  →  ')}</p>
+            </Block>
+          )}
+
+          {(contacts.length > 0 || address || website) && (
+            <Block title={shortName ? `Connect with ${shortName}` : 'Contact'} style={{ marginTop: 'auto' }}>
+              {contacts.length > 0 && (
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.22in' }}>
+                  {contacts.map((c) => (
+                    <div key={c.name}>
+                      <p style={{ fontWeight: 700 }}>{c.name}{c.title && <> | {c.title}</>}</p>
+                      <p>{[c.email, c.phone].filter(Boolean).join(' • ')}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+              {(address || website) && (
+                <p style={{ marginTop: '3pt' }}>
+                  {address}{address && website && <>&nbsp;|&nbsp;</>}{website && <strong>{website}</strong>}
+                </p>
+              )}
+            </Block>
+          )}
+
+          <span style={{ display: 'block', height: '3pt', background: LEAF }} />
         </article>
+        )}
       </div>
     </div>
   );
