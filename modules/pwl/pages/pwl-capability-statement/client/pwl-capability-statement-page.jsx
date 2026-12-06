@@ -10,8 +10,8 @@ import { Loader2, Printer } from 'lucide-react';
  * Corporate capability statement: a one-page Letter sheet the visitor saves
  * as PDF from the browser's print dialog. Everything on it is read live
  * (controller `statement` action): the wording, service models, strengths,
- * NAICS and contacts from the website's Capability Statement record (desk),
- * the core capabilities from the published services, and the logo, address
+ * NAICS, business registration and contacts from the website's Capability
+ * Statement record (desk), the core capabilities from the published services, and the logo, address
  * and website from Company. A section with nothing to show is left out.
  * Paper uses fixed brand colors: it looks the same in dark mode and on print.
  */
@@ -23,6 +23,15 @@ const INK = '#1f2a25';
 const MUTED = '#55625b';
 
 const NUMBERS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'];
+
+// Business registration lines, in order: [field, label].
+const REGISTRATION = [
+  ['sam_status', 'SAM.gov Registration'],
+  ['uei', 'UEI'],
+  ['cage_code', 'CAGE Code'],
+  ['duns', 'D-U-N-S Number'],
+  ['certifications_pending', 'Certifications Pending'],
+];
 
 /*
  * `.pwl-cap-*` sizes the paper; on print the site chrome is already hidden
@@ -44,6 +53,9 @@ const SHEET_CSS = `
 .pwl-cap-sheet li { position: relative; padding-left: 10pt; margin-bottom: 1.5pt; }
 .pwl-cap-sheet li::before { content: "•"; position: absolute; left: 0; color: ${GREEN}; font-weight: 700; }
 .pwl-cap-tint { background: ${TINT}; padding: 9pt 11pt; }
+.pwl-cap-flow { column-count: 2; column-gap: 0.4in; column-rule: 1pt solid ${TINT}; column-fill: balance; }
+.pwl-cap-flow > section { display: block; margin-bottom: 0.13in; }
+.pwl-cap-flow > section:last-child { margin-bottom: 0; }
 @media print {
   .pwl-cap-stage { overflow: visible; padding: 0; }
   /* Pinned to the page box: the sheet fills the paper exactly, whatever
@@ -148,8 +160,9 @@ function Statement() {
             </Block>
           )}
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.22in', alignItems: 'start' }}>
-            <Block title="Core Capabilities" style={{ borderRight: `1pt solid ${TINT}`, paddingRight: '0.18in' }}>
+          {/* One reading flow: the sections fill the left column, then the right. */}
+          <div className="pwl-cap-flow">
+            <Block title="Core Capabilities">
               {ready
                 ? (
                   <div style={{ display: 'grid', gap: '5pt' }}>
@@ -164,25 +177,35 @@ function Statement() {
                 : <Loader2 className="size-5 animate-spin" style={{ color: MUTED }} />}
             </Block>
 
-            <div style={{ display: 'grid', gap: '0.13in' }}>
-              {st.differentiators?.length > 0 && (
-                <Block title="Competitive Differentiators">
-                  <ul>{st.differentiators.map((text) => <li key={text}>{text}</li>)}</ul>
-                </Block>
-              )}
-              {st.industries?.length > 0 && (
-                <Block title="Industries We Support">
-                  <p>{st.industries.join(' • ')}</p>
-                </Block>
-              )}
-              {(st.naics_primary || st.naics_additional || st.certifications_note) && (
-                <Block title="NAICS Classifications">
-                  {st.naics_primary && <p><strong>Primary:</strong> {st.naics_primary}</p>}
-                  {st.naics_additional && <p><strong>Additional:</strong> {st.naics_additional}</p>}
-                  {st.certifications_note && <p style={{ marginTop: '3pt' }}>{st.certifications_note}</p>}
-                </Block>
-              )}
-            </div>
+            {st.differentiators?.length > 0 && (
+              <Block title="Competitive Differentiators">
+                <ul>{st.differentiators.map((text) => <li key={text}>{text}</li>)}</ul>
+              </Block>
+            )}
+            {st.industries?.length > 0 && (
+              <Block title="Industries We Support">
+                <p>{st.industries.join(' • ')}</p>
+              </Block>
+            )}
+            {(st.naics_primary || st.naics_additional?.length > 0 || st.certifications_note) && (
+              <Block title="NAICS Classifications">
+                {st.naics_primary && <p><strong>Primary:</strong> {st.naics_primary}</p>}
+                {st.naics_additional?.length > 0 && (
+                  <>
+                    <p><strong>Additional:</strong></p>
+                    {st.naics_additional.map((code) => <p key={code}>{code}</p>)}
+                  </>
+                )}
+                {st.certifications_note && <p style={{ marginTop: '3pt' }}>{st.certifications_note}</p>}
+              </Block>
+            )}
+            {REGISTRATION.some(([field]) => st[field]) && (
+              <Block title="Business Registration & Diversity">
+                {REGISTRATION.filter(([field]) => st[field]).map(([field, label]) => (
+                  <p key={field}><strong>{label}:</strong> {st[field]}</p>
+                ))}
+              </Block>
+            )}
           </div>
 
           {st.approach?.length > 0 && (

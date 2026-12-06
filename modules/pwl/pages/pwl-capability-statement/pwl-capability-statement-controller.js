@@ -11,9 +11,10 @@ const STATEMENT_FIELDS = [
     'visibility_title', 'visibility_text', 'visibility_closing',
     'differentiators', 'industries', 'approach',
     'naics_primary', 'naics_additional', 'certifications_note',
+    'sam_status', 'uei', 'cage_code', 'duns', 'certifications_pending',
 ];
 // Text fields that hold one item per line.
-const LISTS = ['differentiators', 'industries', 'approach'];
+const LISTS = ['differentiators', 'industries', 'approach', 'naics_additional'];
 
 const firstSrc = (files) => fileManager.getMappedFiles(files)[0]?.src || null;
 const lines = (text) => String(text || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
@@ -29,7 +30,7 @@ export default class PwlCapabilityStatementController extends PageController {
     /**
      * Everything the sheet shows, read live: the website's published
      * Capability Statement record (wording, service models, strengths,
-     * NAICS, contacts — edited in the desk), the services the site publishes
+     * NAICS, registration, contacts — edited in the desk), the services the site publishes
      * (its core capabilities, except those a service model links to) and the
      * Company record (address, website). Data endpoint: no `message` key, so
      * the client keeps the payload.

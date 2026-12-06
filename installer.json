@@ -185,6 +185,16 @@
           "router_only": 1,
           "document_parent_name": null,
           "__position__": 13
+        },
+        {
+          "parent_document": "App",
+          "name": "7UPb5qCKmdfQAOZ",
+          "page": "Meeting Room",
+          "link": "meet",
+          "parent_menu": null,
+          "router_only": 1,
+          "document_parent_name": null,
+          "__position__": 14
         }
       ],
       "menu_actions": [
@@ -730,12 +740,17 @@
       "visibility_title": "Real-Time Workforce Visibility & Performance Insights",
       "visibility_text": "Primstone’s secure client dashboard provides real-time visibility into staffing coverage, workforce activity and key performance indicators (KPIs). Available to clients across both service models, it supports informed decisions, proactive coordination and operational accountability.",
       "visibility_closing": "Greater visibility. Better coordination. Stronger accountability.",
-      "differentiators": "Real-time workforce visibility and KPI reporting\nPrimstone-led on-site supervision\nIntegrated workforce management and execution\nFlexible deployment and scalable service models\nSingle point of operational accountability",
+      "differentiators": "GPS-enabled attendance, real-time workforce visibility and KPI reporting\nPrimstone-led on-site supervision\nDirect W-2 employment model\nIntegrated workforce management and execution\nFlexible deployment and scalable service models\nSingle point of operational accountability",
       "industries": "Fleet & automotive\nTransportation & logistics\nAviation-related operations\nFacilities\nHospitality\nRetail",
       "approach": "Assess & Design\nMobilize & Prepare\nManage & Execute\nMeasure & Improve",
-      "naics_primary": "561210 — Facilities Support Services",
-      "naics_additional": "561990, 561320, 561110, 811192",
-      "certifications_note": "Business diversity certifications currently being pursued.",
+      "naics_primary": "561990 – All Other Support Services",
+      "naics_additional": "561210 – Facilities Support Services\n561320 – Temporary Help Services\n811192 – Car Washes (Vehicle Cleaning & Detailing)\n561110 – Office Administrative Services",
+      "certifications_note": "",
+      "sam_status": "Active – All Awards",
+      "uei": "N9QMEC9QHXL8",
+      "cage_code": "27ST2",
+      "duns": "152333262",
+      "certifications_pending": "WBE, MBE, WOSB and SBE",
       "contacts": [
         {
           "full_name": "Mercedes Grullon Colon",
