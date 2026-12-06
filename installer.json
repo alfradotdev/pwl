@@ -1,12 +1,9 @@
 {
   "App": {
     "name": "pwl",
-    "version": "1.13.0"
+    "version": "1.13.1"
   },
   "documents": {
-    "Builder:Page Builder": {
-      "__app__": "loopar"
-    },
     "Entity:Module": {
       "__app__": "loopar"
     },
@@ -16,7 +13,7 @@
     "App:pwl": {
       "name": "pwl",
       "description": "Primstone Workforce Logistics — website",
-      "version": "1.13.0",
+      "version": "1.13.1",
       "autor": "alfredrz2012@gmail.com",
       "icon": "Globe",
       "is_template": 0,
@@ -48,7 +45,7 @@
       "menu_items": [
         {
           "parent_document": "App",
-          "name": "v93AYdft9mJ3BSZ",
+          "name": "cfjXY7V5Zsy8CRT",
           "page": "Pwl Home",
           "link": "Home",
           "parent_menu": null,
@@ -58,7 +55,7 @@
         },
         {
           "parent_document": "App",
-          "name": "a3499spw18uIbZT",
+          "name": "I0c6QHbNx36Vw1v",
           "page": "Pwl Services",
           "link": "Solutions",
           "parent_menu": null,
@@ -68,7 +65,7 @@
         },
         {
           "parent_document": "App",
-          "name": "sHfuls9Ke1d2UV4",
+          "name": "c9sqCB7oM3f5DyZ",
           "page": "Pwl Industries",
           "link": "Industries",
           "parent_menu": null,
@@ -78,7 +75,7 @@
         },
         {
           "parent_document": "App",
-          "name": "HV5qrGo1Sf9dUZA",
+          "name": "bj2qQI6g3eNYTmy",
           "page": "Pwl About",
           "link": "About Us",
           "parent_menu": null,
@@ -88,7 +85,7 @@
         },
         {
           "parent_document": "App",
-          "name": "W9i117QvBsDLTa4",
+          "name": "g5t06Uvms971BXx",
           "page": "Pwl Workforce Readiness",
           "link": "Workforce Readiness",
           "parent_menu": null,
@@ -98,7 +95,7 @@
         },
         {
           "parent_document": "App",
-          "name": "eCkeU7F398xEYcb",
+          "name": "S9dOkh4yg2j6RbL",
           "page": "Pwl Careers",
           "link": "Careers",
           "parent_menu": null,
@@ -108,7 +105,7 @@
         },
         {
           "parent_document": "App",
-          "name": "JEOBVDP4XN5toJR",
+          "name": "R9WCFuO177ocYgG",
           "page": "Pwl Contact",
           "link": "Contact",
           "parent_menu": null,
@@ -118,7 +115,7 @@
         },
         {
           "parent_document": "App",
-          "name": "D8B7jl6t0Im3JW9",
+          "name": "TtlDe621sZP1LJA",
           "page": "Pwl About",
           "link": "About",
           "parent_menu": null,
@@ -128,7 +125,7 @@
         },
         {
           "parent_document": "App",
-          "name": "QPZ1Vn9igRT9ux8",
+          "name": "fZ7AfwvqP4138Im",
           "page": "Pwl Legal",
           "link": "legal",
           "parent_menu": null,
@@ -138,7 +135,7 @@
         },
         {
           "parent_document": "App",
-          "name": "KLNVJF0QabKn1s5",
+          "name": "Ue5wO3GvZrkl132",
           "page": "Document Signing",
           "link": "sign",
           "parent_menu": null,
@@ -148,7 +145,7 @@
         },
         {
           "parent_document": "App",
-          "name": "R911Qpt65kjCIHb",
+          "name": "P6020pmyxgikb1O",
           "page": "Employee Clock",
           "link": "clock",
           "parent_menu": null,
@@ -158,7 +155,7 @@
         },
         {
           "parent_document": "App",
-          "name": "R3b4aZMw4R37GnF",
+          "name": "rOoy062bKX7QWHD",
           "page": "Staffing Station Kiosk",
           "link": "station",
           "parent_menu": null,
@@ -168,7 +165,7 @@
         },
         {
           "parent_document": "App",
-          "name": "i7rh8TXoUkBqG5L",
+          "name": "e0TJulSm8LP5VKA",
           "page": "Pwl Services",
           "link": "Services",
           "parent_menu": null,
@@ -178,7 +175,7 @@
         },
         {
           "parent_document": "App",
-          "name": "FktHBm63gXjDYV1",
+          "name": "k0i3e1LnV24C15I",
           "page": "Pwl Capability Statement",
           "link": "Capability Statement",
           "parent_menu": null,
@@ -188,7 +185,7 @@
         },
         {
           "parent_document": "App",
-          "name": "7UPb5qCKmdfQAOZ",
+          "name": "YWfP2Ha7DcG8ur4",
           "page": "Meeting Room",
           "link": "meet",
           "parent_menu": null,
@@ -200,11 +197,11 @@
       "menu_actions": [
         {
           "parent_document": "App",
-          "name": "RSOHQXaNFKLBWVD",
+          "name": "n7t1u9or2w0y80J",
           "icon": "MessageSquare",
           "action": "/contact",
-          "__position__": 0,
-          "label": "Request a Business Consultation"
+          "label": "Request a Business Consultation",
+          "__position__": 0
         }
       ],
       "theme": "{\"theme\":\"custom\",\"darkMode\":\"auto\",\"darkIntensity\":0.15,\"darkCustomColor\":\"#0a0a0a\",\"includeTitles\":true,\"brand\":{\"primary\":\"#164a36\",\"accent\":\"#a8bda7\",\"background\":\"#f4f5f1\",\"foreground\":\"#343b37\"}}"
@@ -213,17 +210,36 @@
       "name": "pwl",
       "description": "Primstone Workforce Logistics website",
       "app_name": "pwl",
+      "app_description": "Primstone Workforce Logistics — website",
       "icon": "Globe",
       "in_sidebar": 1
     },
-    "Page Builder:Pwl About": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-about"
+    "Entity:Capability Statement": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement"
     },
     "Entity:Menu Item": {
       "__app__": "loopar"
     },
     "Entity:Menu Action": {
       "__app__": "loopar"
+    },
+    "Entity:Resources": {
+      "__app__": "loopar"
+    },
+    "Entity:Entity": {
+      "__app__": "loopar"
+    },
+    "Entity:Capability Statement Contact": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
+    },
+    "Entity:Capability Statement Model": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-model"
+    },
+    "Builder:Page Builder": {
+      "__app__": "loopar"
+    },
+    "Page Builder:Pwl About": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-about"
     },
     "Page Builder:Pwl Capability Statement": {
       "__root__": "/apps/pwl/modules/pwl/pages/pwl-capability-statement"
@@ -266,14 +282,19 @@
       "app": "pwl",
       "is_system_role": 1,
       "disabled": 0,
-      "description": "Full access to every document of the Pwl app, nothing else of the system."
+      "description": "Full access to every document of the Pwl app, nothing else of the system.",
+      "includes": []
+    },
+    "Entity:Role Include": {
+      "__app__": "loopar"
     },
     "Role:Pwl User": {
       "name": "Pwl User",
       "app": "pwl",
       "is_system_role": 1,
       "disabled": 0,
-      "description": "Reads everything in the Pwl app; creates and edits only its own records."
+      "description": "Reads everything in the Pwl app; creates and edits only its own records.",
+      "includes": []
     },
     "Entity:Announcement": {
       "__app__": "loopar"
@@ -302,7 +323,7 @@
       "app": "pwl",
       "published": 1,
       "effective_date": "2026-10-27",
-      "last_updated": "2026-11-13",
+      "last_updated": "2026-12-06",
       "summary": "",
       "description": "This Privacy Notice explains how Primstone Workforce Logistics LLC (\"Primstone\", \"we\", \"us\") collects and uses personal information through this website.\r\n\r\n## Information we collect\r\n\r\n**Information you give us.** When you submit a consultation request, we collect your name, company name, business email, phone number (optional), industry, business location, the service model and services you are interested in, and the description you provide.\r\n\r\nWhen you submit an expression of interest through the Careers page, we collect your name, email, phone number, city and state, areas of interest, relevant experience, availability and, if you choose to attach it, your résumé.\r\n\r\n**Information collected automatically.** Our website uses cookies that are necessary for it to work, such as keeping a session secure. Our servers also record basic technical information (IP address, browser type and the pages requested) to operate and protect the website.\r\n\r\n## How we use your information\r\n\r\n* To review and answer your consultation request.\r\n* To review your expression of interest and contact you about suitable opportunities.\r\n* To operate, maintain and protect our website.\r\n* To comply with legal obligations.\r\n\r\n## How we share your information\r\n\r\nWe do not sell your personal information. We share it only with service providers that help us operate our website and business (for example, hosting and email providers), under obligations to protect it, or when required by law.\r\n\r\n## How long we keep your information\r\n\r\nWe keep personal information only as long as needed for the purposes described above, or as required by law.\r\n\r\n## Security\r\n\r\nWe use reasonable administrative and technical measures to protect personal information. No method of transmission or storage is completely secure.\r\n\r\n## Your choices\r\n\r\nYou may ask us to access, correct or delete the personal information you submitted through this website by writing to the email address below.\r\n\r\n## Children\r\n\r\nThis website is not directed to children under 16, and we do not knowingly collect their personal information.\r\n\r\n## Changes to this notice\r\n\r\nWe may update this notice. The date at the top shows when it was last updated.\r\n\r\n## Contact us\r\n\r\nPrimstone Workforce Logistics LLC\r\n100 Hartsfield Centre Parkway, Suite 500\r\nAtlanta, GA 30354\r\n[mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)"
     },
@@ -313,18 +334,9 @@
       "app": "pwl",
       "published": 0,
       "effective_date": null,
-      "last_updated": "2026-10-27",
+      "last_updated": "2026-12-06",
       "summary": "",
       "description": "These Terms of Use govern your use of the website of Primstone Workforce Logistics LLC (\"Primstone\", \"we\", \"us\"). By using this website, you agree to these terms.\n\n## Use of the website\n\nYou may use this website to learn about our services and to contact us. You agree not to misuse it, interfere with its operation or attempt to access it in an unauthorized way.\n\n## Information you submit\n\nYou agree that the information you submit through our forms is accurate and that you are authorized to share it. Our handling of personal information is described in our [Privacy Notice](/legal/privacy-notice).\n\n## No offer or guarantee\n\nContent on this website is for general information. It is not an offer of services on specific terms; any services are provided under a separate written agreement. Submitting an expression of interest through the Careers page does not guarantee employment.\n\n## Intellectual property\n\nThe content of this website, including text, graphics and logos, belongs to Primstone or its licensors and may not be copied or used without permission.\n\n## Links to other websites\n\nThis website may link to websites we do not control. We are not responsible for their content or practices.\n\n## Disclaimer\n\nThis website is provided \"as is\". We do not warrant that it will be uninterrupted or error-free.\n\n## Limitation of liability\n\nTo the extent permitted by law, Primstone is not liable for damages arising from the use of, or inability to use, this website.\n\n## Governing law\n\nThese terms are governed by the laws of the State of Georgia, United States.\n\n## Changes to these terms\n\nWe may update these terms. The date at the top shows when they were last updated.\n\n## Contact us\n\nPrimstone Workforce Logistics LLC  \n100 Hartsfield Centre Parkway, Suite 500  \nAtlanta, GA 30354  \n[mgrullon@pwl.services](mailto:mgrullon@pwl.services)"
-    },
-    "Entity:Capability Statement Model": {
-      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-model"
-    },
-    "Entity:Capability Statement Contact": {
-      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
-    },
-    "Entity:Capability Statement": {
-      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement"
     },
     "Entity:Service": {
       "__app__": "loopar"
@@ -620,6 +632,7 @@
       "published": 1,
       "featured": 1,
       "order": 2,
+      "tagline": "Vehicle cleaning, preparation, staging, movement and inspection coordination.",
       "summary": "Keep vehicles ready for the next assignment with support for preparation, cleaning, staging, and inspection coordination.",
       "description": "From vehicle preparation to staging, Primstone helps fleets stay ready for daily demand. We provide staffing and managed teams for cleaning, readiness tasks, and inspection-related coordination.\n\nWhether you need extra hands during peak periods or a team to coordinate daily workflows, we help bring consistency to vehicle-related work.\n\n## How We Support Your Operations\n\n* Vehicle preparation and cleaning support\n* Vehicle staging and readiness coordination\n* Support for inspection-related workflows and documentation\n* Scheduling and coordination of fleet support teams\n\n## Fleet Support for Daily Demands\n\nChoose additional personnel for your existing fleet team or a Primstone-managed team with scheduling, supervision, and clear operational updates.",
       "icon": "Car",
@@ -630,8 +643,7 @@
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
       "seo_title": "Fleet & Vehicle Operations | Primstone Workforce Logistics",
-      "seo_description": "Staffing and managed team support for vehicle preparation, cleaning, staging, and fleet workflow coordination.",
-      "tagline": "Vehicle cleaning, preparation, staging, movement and inspection coordination."
+      "seo_description": "Staffing and managed team support for vehicle preparation, cleaning, staging, and fleet workflow coordination."
     },
     "Service:pwl-logistics-dispatch-coordination": {
       "name": "pwl-logistics-dispatch-coordination",
@@ -641,6 +653,7 @@
       "published": 1,
       "featured": 1,
       "order": 3,
+      "tagline": "Scheduling, assignments and dispatch communication.",
       "summary": "Coordinate schedules, assignments, and dispatch communications with flexible staffing and organized teams.",
       "description": "Bring clarity to schedules, assignments, and dispatch communications. Primstone provides staffing and managed team support for logistics and dispatch-related operations, helping businesses respond to busy days and changing demand.\n\nFrom workforce assignments to operational handoffs, we help teams share timely updates and manage daily priorities.\n\n## How We Support Your Operations\n\n* Scheduling and workforce assignment support\n* Dispatch-related administrative coordination\n* Daily communication and operational handoffs\n* Support for routine logistics workflows and reporting\n\n## Flexible Teams. Clear Handoffs.\n\nAdd people to your existing logistics operation or let Primstone coordinate and supervise a dedicated support team.",
       "icon": "Route",
@@ -651,8 +664,7 @@
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
       "seo_title": "Logistics & Dispatch | Primstone",
-      "seo_description": "Workforce and operational support for schedules, assignments, dispatch-related tasks, and daily logistics coordination.",
-      "tagline": "Scheduling, assignments and dispatch communication."
+      "seo_description": "Workforce and operational support for schedules, assignments, dispatch-related tasks, and daily logistics coordination."
     },
     "Service:pwl-customer-service-administrative-support": {
       "name": "pwl-customer-service-administrative-support",
@@ -662,6 +674,7 @@
       "published": 1,
       "featured": 1,
       "order": 4,
+      "tagline": "Front-line support and operational documentation.",
       "summary": "Give customers timely assistance and lighten administrative workloads with staffing and managed teams for service, documentation, and office tasks.",
       "description": "Make every customer interaction count while easing the administrative load. Primstone offers flexible staffing and managed teams for customer service, office support, documentation, and everyday administrative needs.\n\nWhether you are handling a busy period or need ongoing support, we help your team stay responsive and organized.\n\n## How We Support Your Operations\n\n* Customer service and front-line communication support\n* Administrative and clerical task assistance\n* Documentation, data entry, and routine record coordination\n* Scheduling, follow-up, and daily workflow support\n\n## Customer Service That Fits Your Workflow\n\nAdd staff to your existing team or choose a Primstone-managed group for coordinated customer service and administrative support.",
       "icon": "Headset",
@@ -672,8 +685,7 @@
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
       "seo_title": "Customer Service & Administration | Primstone",
-      "seo_description": "Flexible staffing and managed support for customer communication, administrative tasks, and everyday office workflows.",
-      "tagline": "Front-line support and operational documentation."
+      "seo_description": "Flexible staffing and managed support for customer communication, administrative tasks, and everyday office workflows."
     },
     "Service:pwl-site-facility-operations-support": {
       "name": "pwl-site-facility-operations-support",
@@ -683,6 +695,7 @@
       "published": 1,
       "featured": 1,
       "order": 5,
+      "tagline": "Site readiness, workforce coordination and daily support.",
       "summary": "Maintain site readiness and daily task coverage with personnel and coordinated teams for facility operations.",
       "description": "Give every site the people and coordination it needs. Primstone provides staffing and managed operational teams for everyday facility and site support.\n\nFrom routine task coverage to scheduling and activity updates, we help you manage priorities across busy work locations.\n\n## How We Support Your Operations\n\n* Personnel for general site and facility support activities\n* Site readiness and daily task coordination\n* Workforce scheduling and on-site team support\n* Communication, activity updates, and operational follow-up\n\n## Site Coverage With Clear Coordination\n\nChoose additional staff for your site team or a Primstone-managed team that brings supervision and daily coordination to routine operations.",
       "icon": "Building2",
@@ -693,8 +706,7 @@
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
       "seo_title": "Site & Facility Operations | Primstone Workforce Logistics",
-      "seo_description": "Staffing and managed team support for routine site responsibilities, facility activities, and operational coordination.",
-      "tagline": "Site readiness, workforce coordination and daily support."
+      "seo_description": "Staffing and managed team support for routine site responsibilities, facility activities, and operational coordination."
     },
     "Service:pwl-customized-workforce-solutions": {
       "name": "pwl-customized-workforce-solutions",
@@ -704,6 +716,7 @@
       "published": 1,
       "featured": 1,
       "order": 6,
+      "tagline": "Dedicated teams tailored to client requirements.",
       "summary": "Get staffing or managed-team support built around the way your business works.",
       "description": "Your business has its own challenges. Your workforce solution should fit them. Primstone works with you to understand your priorities and identify the right mix of staffing and managed-team support.\n\nWhether you need extra personnel, a coordinated team, or a combination, we help shape a practical approach around how your business operates.\n\n## How We Support Your Operations\n\n* Workforce needs assessment and service planning\n* Flexible staffing for daily business needs\n* Dedicated team coordination and supervision options\n* Communication and performance follow-up\n\n## An Approach Built Around You\n\nTell us what you are trying to accomplish. We will help you explore the right starting point—staffing directed by your team, a Primstone-managed team, or a combination.",
       "icon": "SlidersHorizontal",
@@ -714,60 +727,15 @@
       "cta_secondary_label": "Explore All Solutions",
       "cta_secondary_url": "/solutions",
       "seo_title": "Customized Operational Services | Primstone",
-      "seo_description": "Explore flexible staffing and managed team approaches built around your business priorities and operational needs.",
-      "tagline": "Dedicated teams tailored to client requirements."
-    },
-    "Capability Statement:pwl-capability-statement": {
-      "name": "pwl-capability-statement",
-      "app": "pwl",
-      "published": 1,
-      "headline": "Managed Workforce. Operational Excellence. Real-Time Accountability.",
-      "subhead": "Flexible workforce solutions that keep client operations moving.",
-      "ownership": "Woman-Owned • Minority-Owned",
-      "overview": "Primstone Workforce Logistics LLC provides workforce management and operational support across Metro Atlanta. We combine dedicated personnel, structured supervision and performance-focused execution to support service continuity, efficiency and workforce reliability at client locations.",
-      "models": [
-        {
-          "title": "Managed Workforce & Operational Solutions",
-          "description": "Primstone-led teams with on-site supervision, scheduling, daily coordination and performance monitoring, providing a single point of accountability for assigned operations.",
-          "service": null
-        },
-        {
-          "title": "Workforce Staffing Solutions",
-          "description": "Qualified personnel for temporary, seasonal, peak-demand and ongoing needs, with daily direction and supervision retained by the client.",
-          "service": "pwl-temporary-staffing"
-        }
-      ],
-      "visibility_title": "Real-Time Workforce Visibility & Performance Insights",
-      "visibility_text": "Primstone’s secure client dashboard provides real-time visibility into staffing coverage, workforce activity and key performance indicators (KPIs). Available to clients across both service models, it supports informed decisions, proactive coordination and operational accountability.",
-      "visibility_closing": "Greater visibility. Better coordination. Stronger accountability.",
-      "differentiators": "GPS-enabled attendance, real-time workforce visibility and KPI reporting\nPrimstone-led on-site supervision\nDirect W-2 employment model\nIntegrated workforce management and execution\nFlexible deployment and scalable service models\nSingle point of operational accountability",
-      "industries": "Fleet & automotive\nTransportation & logistics\nAviation-related operations\nFacilities\nHospitality\nRetail",
-      "approach": "Assess & Design\nMobilize & Prepare\nManage & Execute\nMeasure & Improve",
-      "naics_primary": "561990 – All Other Support Services",
-      "naics_additional": "561210 – Facilities Support Services\n561320 – Temporary Help Services\n811192 – Car Washes (Vehicle Cleaning & Detailing)\n561110 – Office Administrative Services",
-      "certifications_note": "",
-      "sam_status": "Active – All Awards",
-      "uei": "N9QMEC9QHXL8",
-      "cage_code": "27ST2",
-      "duns": "152333262",
-      "certifications_pending": "WBE, MBE, WOSB and SBE",
-      "contacts": [
-        {
-          "full_name": "Mercedes Grullon Colon",
-          "title": "Chief Executive Officer",
-          "email": "mgrullon@pwl.services",
-          "phone": "(978) 601-8880"
-        },
-        {
-          "full_name": "Haile M. Hernandez",
-          "title": "President",
-          "email": "hhernandez@pwl.services",
-          "phone": "(774) 339-1498"
-        }
-      ]
+      "seo_description": "Explore flexible staffing and managed team approaches built around your business priorities and operational needs."
     }
   },
   "postInstaller": {
-    "App:pwl": "link"
+    "App:pwl": "link",
+    "Entity:Capability Statement": "link",
+    "Entity:Capability Statement Contact": "link",
+    "Entity:Capability Statement Model": "link",
+    "Role:Pwl Manager": "link",
+    "Role:Pwl User": "link"
   }
 }
