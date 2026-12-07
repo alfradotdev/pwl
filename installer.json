@@ -1,7 +1,7 @@
 {
   "App": {
     "name": "pwl",
-    "version": "1.13.2"
+    "version": "1.13.4"
   },
   "documents": {
     "Entity:Module": {
@@ -13,7 +13,7 @@
     "App:pwl": {
       "name": "pwl",
       "description": "Primstone Workforce Logistics — website",
-      "version": "1.13.2",
+      "version": "1.13.4",
       "autor": "alfredrz2012@gmail.com",
       "icon": "Globe",
       "is_template": 0,
@@ -229,11 +229,72 @@
     "Entity:Entity": {
       "__app__": "loopar"
     },
-    "Entity:Capability Statement Contact": {
-      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
+    "Capability Statement:pwl-capability-statement": {
+      "name": "pwl-capability-statement",
+      "app": "pwl",
+      "published": 1,
+      "headline": "Managed Workforce. Operational Excellence. Real-Time Accountability.",
+      "subhead": "Flexible workforce solutions that keep client operations moving.",
+      "ownership": "Woman-Owned • Minority-Owned",
+      "overview": "Primstone Workforce Logistics LLC provides workforce management and operational support across Metro Atlanta. We combine dedicated personnel, structured supervision and performance-focused execution to support service continuity, efficiency and workforce reliability at client locations.",
+      "models": [
+        {
+          "__position__": 0,
+          "parent_document": "Capability Statement",
+          "name": "B2IOHsWf4NTMBVw",
+          "title": "Managed Workforce & Operational Solutions",
+          "description": "Primstone-led teams with on-site supervision, scheduling, daily coordination and performance monitoring, providing a single point of accountability for assigned operations.",
+          "service": null
+        },
+        {
+          "__position__": 1,
+          "parent_document": "Capability Statement",
+          "name": "CvVQ2hMAitYox61",
+          "title": "Workforce Staffing Solutions",
+          "description": "Qualified personnel for temporary, seasonal, peak-demand and ongoing needs, with daily direction and supervision retained by the client.",
+          "service": "pwl-temporary-staffing"
+        }
+      ],
+      "visibility_title": "Real-Time Workforce Visibility & Performance Insights",
+      "visibility_text": "Primstone’s secure client dashboard provides real-time visibility into staffing coverage, workforce activity and key performance indicators (KPIs). Available to clients across both service models, it supports informed decisions, proactive coordination and operational accountability.",
+      "visibility_closing": "Greater visibility. Better coordination. Stronger accountability.",
+      "differentiators": "GPS-enabled attendance, real-time workforce visibility and KPI reporting\nPrimstone-led on-site supervision\nDirect W-2 employment model\nIntegrated workforce management and execution\nFlexible deployment and scalable service models\nSingle point of operational accountability",
+      "industries": "Fleet & automotive\nTransportation & logistics\nAviation-related operations\nFacilities\nHospitality\nRetail",
+      "approach": "Assess & Design\nMobilize & Prepare\nManage & Execute\nMeasure & Improve",
+      "naics_primary": "561990 – All Other Support Services",
+      "naics_additional": "561210 – Facilities Support Services\n561320 – Temporary Help Services\n811192 – Car Washes (Vehicle Cleaning & Detailing)\n561110 – Office Administrative Services",
+      "certifications_note": "",
+      "sam_status": "Active – All Awards",
+      "uei": "N9QMEC9QHXL8",
+      "cage_code": "27ST2",
+      "duns": "152333262",
+      "certifications_pending": "WBE, MBE, WOSB and SBE",
+      "contacts": [
+        {
+          "__position__": 0,
+          "parent_document": "Capability Statement",
+          "name": "b7T1JGEaHSCWOKF",
+          "full_name": "Mercedes Grullon Colon",
+          "title": "Chief Executive Officer",
+          "email": "mgrullon@pwl.services",
+          "phone": "(978) 601-8880"
+        },
+        {
+          "__position__": 1,
+          "parent_document": "Capability Statement",
+          "name": "BobSv4tfmh5up9j",
+          "full_name": "Haile M. Hernandez",
+          "title": "President",
+          "email": "hhernandez@pwl.services",
+          "phone": "(774) 339-1498"
+        }
+      ]
     },
     "Entity:Capability Statement Model": {
       "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-model"
+    },
+    "Entity:Capability Statement Contact": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
     },
     "Builder:Page Builder": {
       "__app__": "loopar"
@@ -273,6 +334,32 @@
     },
     "Page Builder:Staffing Station Kiosk": {
       "__app__": "staffing"
+    },
+    "Entity:Service": {
+      "__app__": "loopar"
+    },
+    "Service:pwl-temporary-staffing": {
+      "name": "pwl-temporary-staffing",
+      "title": "Workforce Staffing Solutions",
+      "slug": "temporary-staffing",
+      "app": "pwl",
+      "published": 1,
+      "featured": 1,
+      "order": 1,
+      "summary": "Scale your team for busy periods, temporary gaps, and everyday coverage.",
+      "description": "When demand changes, your team needs people ready to step in. Primstone provides flexible staffing for short-term coverage, peak periods, and ongoing workforce needs.\n\nAdd support where you need it while keeping daily direction and supervision with your own team.\n\n## How We Support Your Operations\n\n* Temporary and supplemental workforce coverage\n* Support for changing schedules and peak-demand periods\n* People for everyday operational and administrative support\n* Workforce coordination and clear communication\n\n## Staffing That Works With Your Team\n\nYou stay in control of day-to-day work. If you also need a partner to schedule, coordinate, and supervise a dedicated team, explore our Managed Workforce & Operational Solutions.",
+      "icon": "Users",
+      "cover_image": "[{\"name\": \"lot.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1593280405106-e438ebe93f5b?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Discuss Your Staffing Needs",
+      "cta_url": "/contact?service=temporary-staffing",
+      "cta_secondary_label": "Explore All Solutions",
+      "cta_secondary_url": "/solutions",
+      "seo_title": "Workforce Staffing Solutions | Primstone",
+      "seo_description": "Flexible staffing support for temporary coverage, changing schedules, and everyday business needs."
+    },
+    "Entity:Service Category": {
+      "__app__": "loopar"
     },
     "Entity:Role": {
       "__app__": "loopar"
@@ -337,12 +424,6 @@
       "last_updated": "2026-12-06",
       "summary": "",
       "description": "These Terms of Use govern your use of the website of Primstone Workforce Logistics LLC (\"Primstone\", \"we\", \"us\"). By using this website, you agree to these terms.\n\n## Use of the website\n\nYou may use this website to learn about our services and to contact us. You agree not to misuse it, interfere with its operation or attempt to access it in an unauthorized way.\n\n## Information you submit\n\nYou agree that the information you submit through our forms is accurate and that you are authorized to share it. Our handling of personal information is described in our [Privacy Notice](/legal/privacy-notice).\n\n## No offer or guarantee\n\nContent on this website is for general information. It is not an offer of services on specific terms; any services are provided under a separate written agreement. Submitting an expression of interest through the Careers page does not guarantee employment.\n\n## Intellectual property\n\nThe content of this website, including text, graphics and logos, belongs to Primstone or its licensors and may not be copied or used without permission.\n\n## Links to other websites\n\nThis website may link to websites we do not control. We are not responsible for their content or practices.\n\n## Disclaimer\n\nThis website is provided \"as is\". We do not warrant that it will be uninterrupted or error-free.\n\n## Limitation of liability\n\nTo the extent permitted by law, Primstone is not liable for damages arising from the use of, or inability to use, this website.\n\n## Governing law\n\nThese terms are governed by the laws of the State of Georgia, United States.\n\n## Changes to these terms\n\nWe may update these terms. The date at the top shows when they were last updated.\n\n## Contact us\n\nPrimstone Workforce Logistics LLC  \n100 Hartsfield Centre Parkway, Suite 500  \nAtlanta, GA 30354  \n[mgrullon@pwl.services](mailto:mgrullon@pwl.services)"
-    },
-    "Entity:Service": {
-      "__app__": "loopar"
-    },
-    "Entity:Service Category": {
-      "__app__": "loopar"
     },
     "Service Category:Fleet Operations": {
       "name": "Fleet Operations",
@@ -604,26 +685,6 @@
       "cta_secondary_label": "See open jobs",
       "cta_secondary_url": "/careers"
     },
-    "Service:pwl-temporary-staffing": {
-      "name": "pwl-temporary-staffing",
-      "title": "Workforce Staffing Solutions",
-      "slug": "temporary-staffing",
-      "app": "pwl",
-      "published": 1,
-      "featured": 1,
-      "order": 1,
-      "summary": "Scale your team for busy periods, temporary gaps, and everyday coverage.",
-      "description": "When demand changes, your team needs people ready to step in. Primstone provides flexible staffing for short-term coverage, peak periods, and ongoing workforce needs.\n\nAdd support where you need it while keeping daily direction and supervision with your own team.\n\n## How We Support Your Operations\n\n* Temporary and supplemental workforce coverage\n* Support for changing schedules and peak-demand periods\n* People for everyday operational and administrative support\n* Workforce coordination and clear communication\n\n## Staffing That Works With Your Team\n\nYou stay in control of day-to-day work. If you also need a partner to schedule, coordinate, and supervise a dedicated team, explore our Managed Workforce & Operational Solutions.",
-      "icon": "Users",
-      "cover_image": "[{\"name\": \"lot.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1593280405106-e438ebe93f5b?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Discuss Your Staffing Needs",
-      "cta_url": "/contact?service=temporary-staffing",
-      "cta_secondary_label": "Explore All Solutions",
-      "cta_secondary_url": "/solutions",
-      "seo_title": "Workforce Staffing Solutions | Primstone",
-      "seo_description": "Flexible staffing support for temporary coverage, changing schedules, and everyday business needs."
-    },
     "Service:pwl-fleet-support-vehicle-preparation": {
       "name": "pwl-fleet-support-vehicle-preparation",
       "title": "Fleet & Vehicle Operations",
@@ -733,8 +794,9 @@
   "postInstaller": {
     "App:pwl": "link",
     "Entity:Capability Statement": "link",
-    "Entity:Capability Statement Contact": "link",
     "Entity:Capability Statement Model": "link",
+    "Capability Statement:pwl-capability-statement": "link",
+    "Entity:Capability Statement Contact": "link",
     "Role:Pwl Manager": "link",
     "Role:Pwl User": "link"
   }

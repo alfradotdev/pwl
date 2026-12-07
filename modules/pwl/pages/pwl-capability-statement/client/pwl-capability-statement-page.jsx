@@ -41,20 +41,20 @@ const SHEET_CSS = `
 @page { size: letter portrait; margin: 0; }
 .pwl-cap-stage { overflow-x: auto; padding: 1.5rem 1rem 3rem; }
 .lp-print-sheet.pwl-cap-sheet {
-  box-sizing: border-box; width: 8.5in; min-width: 8.5in; min-height: 11in; padding: 0.42in 0.6in 0.4in; margin: 0 auto;
-  display: flex; flex-direction: column; gap: 0.12in; overflow: hidden;
-  background: #fff; color: ${INK}; font-size: 9.4pt; line-height: 1.36;
+  box-sizing: border-box; width: 8.5in; min-width: 8.5in; min-height: 11in; padding: 0.35in 0.6in 0.3in; margin: 0 auto;
+  display: flex; flex-direction: column; gap: 0.09in; overflow: hidden;
+  background: #fff; color: ${INK}; font-size: 9.2pt; line-height: 1.28;
 }
 .pwl-cap-sheet p { margin: 0; color: ${INK}; font-size: inherit; }
 .pwl-cap-sheet h2 {
-  margin: 0 0 4pt; color: ${GREEN}; font-size: 10.8pt; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase;
+  margin: 0 0 3pt; color: ${GREEN}; font-size: 10.2pt; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase;
 }
 .pwl-cap-sheet ul { margin: 0; padding: 0; list-style: none; }
 .pwl-cap-sheet li { position: relative; padding-left: 10pt; margin-bottom: 1.5pt; }
 .pwl-cap-sheet li::before { content: "•"; position: absolute; left: 0; color: ${GREEN}; font-weight: 700; }
 .pwl-cap-tint { background: ${TINT}; padding: 9pt 11pt; }
 .pwl-cap-flow { column-count: 2; column-gap: 0.4in; column-rule: 1pt solid ${TINT}; column-fill: balance; }
-.pwl-cap-flow > section { display: block; margin-bottom: 0.13in; }
+.pwl-cap-flow > section { display: block; margin-bottom: 0.1in; }
 .pwl-cap-flow > section:last-child { margin-bottom: 0; }
 @media print {
   .pwl-cap-stage { overflow: visible; padding: 0; }
@@ -130,7 +130,7 @@ function Statement() {
         <article className="lp-print-sheet pwl-cap-sheet" data-print-sheet>
           <header>
             {logo
-              ? <img src={logo} alt={companyName} style={{ height: '0.85in', width: 'auto' }} />
+              ? <img src={logo} alt={companyName} style={{ height: '0.65in', width: 'auto' }} />
               : <div style={{ fontSize: '20pt', fontWeight: 800 }}>{companyName.toUpperCase()}</div>}
             <p style={{ marginTop: '9pt', color: GREEN, fontSize: '9pt', fontWeight: 700, letterSpacing: '0.02em', textTransform: 'uppercase' }}>
               Corporate Capability Statement{st.ownership && <>&nbsp;|&nbsp;{st.ownership}</>}
