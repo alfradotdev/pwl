@@ -2,7 +2,7 @@ import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import path from "node:path";
 import { loopar } from "loopar";
-import { bootTestTenant } from "loopar/testing.js";
+import { bootTestTenant } from "loopar/testing";
 
 /*
  * pwl capability statement: its wording lives in a Capability Statement
