@@ -1,9 +1,4 @@
-// The entity's definition, written by the Loopar designer. Loopar runs the
-// definition below; what comes before it is types only.
-import type CapabilityStatementContact from "./capability-statement-contact.ts";
-
-declare global { interface LooparDocuments { "Capability Statement Contact": CapabilityStatementContact } }
-
+// The entity's definition, written by the Loopar designer.
 export default defineEntity({
   name: "Capability Statement Contact",
   module: "pwl",
@@ -25,25 +20,17 @@ export default defineEntity({
     {
       node: "csc_1",
       element: INPUT,
-      data: { name: "parent_id", label: "Parent", type: "INTEGER", hidden: 1 },
+      data: { name: "parent_id", label: "Parent", hidden: 1, format: "int" },
     },
     {
       node: "csc_2",
       element: INPUT,
-      data: { name: "parent_document", label: "Parent document", type: "VARCHAR", hidden: 1 },
+      data: { name: "parent_document", label: "Parent document", hidden: 1 },
     },
     {
       node: "csc_3",
       element: INPUT,
-      data: {
-        name: "name",
-        label: "Name",
-        type: "VARCHAR",
-        required: 1,
-        unique: 1,
-        hidden: 1,
-        write_policy: "create_only",
-      },
+      data: { name: "name", label: "Name", required: 1, unique: 1, hidden: 1, write_policy: "create_only" },
     },
     {
       node: "csc_4",
