@@ -16,9 +16,9 @@ const STATEMENT_FIELDS = [
 // Text fields that hold one item per line.
 const LISTS = ['differentiators', 'industries', 'approach', 'naics_additional'];
 
-const firstSrc = (files) => fileManager.getMappedFiles(files)[0]?.src || null;
-const lines = (text) => String(text || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
-const childRows = async (entity, parentId, fields) => (parentId
+const firstSrc = (files?) => fileManager.getMappedFiles(files)[0]?.src || null;
+const lines = (text?) => String(text || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+const childRows = async (entity?, parentId?, fields?) => (parentId
     ? await loopar.db.getAll(entity, fields, { parent_document: STATEMENT, parent_id: parentId }, { orderBy: [{ column: 'id', order: 'asc' }] })
     : []);
 
@@ -36,11 +36,11 @@ export default class PwlCapabilityStatementController extends PageController {
      * the client keeps the payload.
      */
     async publicActionStatement() {
-        const webApp = loopar.webApp || {};
+        const webApp: Record<string, any> = loopar.webApp || {};
         const [company, rows, [record]] = await Promise.all([
             getCompany(),
             loopar.db.getAll('Service', ['name', 'title', 'tagline', 'summary', 'order'], { app: webApp.name, published: 1 }),
-            loopar.getRef(STATEMENT, false)
+            loopar.getRef(STATEMENT)
                 ? loopar.db.getAll(STATEMENT, ['id', 'name', ...STATEMENT_FIELDS], { app: webApp.name, published: 1 }, { orderBy: [{ column: 'id', order: 'asc' }] })
                 : [[]],
         ]);
@@ -49,7 +49,7 @@ export default class PwlCapabilityStatementController extends PageController {
             childRows('Capability Statement Model', record?.id, ['title', 'description', 'service']),
             childRows('Capability Statement Contact', record?.id, ['full_name', 'title', 'email', 'phone']),
         ]);
-        const modelServices = new Set(models.map((m) => m.service).filter(Boolean));
+        const modelServices = new Set<any>(models.map((m) => m.service).filter(Boolean));
 
         // Each other published service is a capability: its title and one
         // line (its tagline; the summary while it has none).

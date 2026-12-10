@@ -17,10 +17,10 @@ let t, Controller;
 before(async () => {
   t = await bootTestTenant({ apps: ["erp"] });
   for (const app of ["staffing", "pwl"]) {
-    const { default: Installer } = await imp(app, "installer.js");
+    const { default: Installer } = await imp(app, "installer.ts");
     await t.run(() => new Installer({ app_name: app }).install());
   }
-  ({ default: Controller } = await imp("pwl", "modules", "pwl", "pages", "pwl-capability-statement", "pwl-capability-statement-controller.js"));
+  ({ default: Controller } = await imp("pwl", "modules", "pwl", "pages", "pwl-capability-statement", "pwl-capability-statement-controller.ts"));
 });
 after(async () => { await t?.teardown(); });
 

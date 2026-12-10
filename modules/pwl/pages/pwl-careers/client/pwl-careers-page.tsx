@@ -7,23 +7,23 @@ import { Button } from '@cn/components/ui/button';
 import { Briefcase, ChevronDown, Clock, DollarSign, Loader2, MapPin } from 'lucide-react';
 import { cn } from '@cn/lib/utils';
 
-const money = (v) => {
+const money = (v?) => {
   const n = parseFloat(v);
   return Number.isFinite(n) && n > 0 ? `$${n.toFixed(2).replace(/\.00$/, '')}` : null;
 };
 
-const payRange = ({ pay_min, pay_max }) => {
+const payRange = ({ pay_min, pay_max }: Record<string, any>) => {
   const [from, to] = [money(pay_min), money(pay_max)];
   if (from && to && from !== to) return `${from} – ${to} / hour`;
   return from || to ? `${from || to} / hour` : null;
 };
 
-const scrollToApply = (e) => {
+const scrollToApply = (e?) => {
   e.preventDefault();
   document.getElementById('apply')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 };
 
-function Meta({ icon: Icon, children }) {
+function Meta({ icon: Icon, children }: Record<string, any>) {
   if (!children) return null;
   return (
     <span className="inline-flex items-center gap-1.5">
@@ -33,7 +33,7 @@ function Meta({ icon: Icon, children }) {
   );
 }
 
-function OpeningCard({ opening }) {
+function OpeningCard({ opening }: Record<string, any>) {
   const [open, setOpen] = useState(false);
   const pay = payRange(opening);
   const hasDetails = opening.description_html || opening.requirements_html;
@@ -85,7 +85,11 @@ function OpeningCard({ opening }) {
   );
 }
 
-/** Open, published Job Openings (erp hr). Loaded after mount so SSR and hydration match. */
+/**
+ * Open, published Job Openings (erp hr), the same ones the application form
+ * offers (it only shows while there is one). Loaded after mount so SSR and
+ * hydration match.
+ */
 function Openings() {
   const [openings, setOpenings] = useState(null);
 
@@ -110,9 +114,8 @@ function Openings() {
       <div className="rounded-xl border border-dashed p-8 text-center">
         <p className="font-medium">No open positions right now.</p>
         <p className="mt-1 text-sm text-muted-foreground">
-          We're always building teams for new sites — send your application and we'll reach out.
+          We're always building teams for new sites. Please check back soon.
         </p>
-        <Button className="mt-4" size="sm" onClick={scrollToApply}>Apply anyway</Button>
       </div>
     );
   }

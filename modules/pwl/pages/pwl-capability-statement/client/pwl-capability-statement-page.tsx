@@ -67,7 +67,7 @@ const SHEET_CSS = `
 }
 `;
 
-function Block({ title, children, className, style }) {
+function Block({ title, children, className, style }: Record<string, any>) {
   return (
     <section className={className} style={{ breakInside: 'avoid', ...style }}>
       <h2>{title}</h2>
@@ -77,7 +77,7 @@ function Block({ title, children, className, style }) {
 }
 
 /** Street, city and website of the Company record. */
-function addressLine(company = {}) {
+function addressLine(company: Record<string, any> = {}) {
   const street = String(company.address || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean).join(', ');
   const city = [[company.city, company.state].filter(Boolean).join(', '), company.postal_code].filter(Boolean).join(' ');
   const website = String(company.website || '').replace(/^https?:\/\//i, '').replace(/\/$/, '');
@@ -97,9 +97,9 @@ function Statement() {
   }, []);
 
   const ready = data !== null;
-  const { statement, services = [], company = {}, logo = null } = data || {};
+  const { statement, services = [], company = {}, logo = null }: Record<string, any> = data || {};
   const { address, website } = addressLine(company);
-  const st = statement || {};
+  const st: Record<string, any> = statement || {};
   const models = st.models || [];
   const contacts = st.contacts || [];
   const companyName = company.company_name || company.legal_name || '';
@@ -166,7 +166,7 @@ function Statement() {
               {ready
                 ? (
                   <div style={{ display: 'grid', gap: '5pt' }}>
-                    {services.map(({ title, line }) => (
+                    {services.map(({ title, line }: Record<string, any>) => (
                       <div key={title}>
                         <p style={{ fontWeight: 700 }}>{title}</p>
                         {line && <p>{line}</p>}

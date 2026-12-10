@@ -25,7 +25,7 @@ export default class installer extends CoreInstaller {
      */
     async #statementRows() {
         try {
-            if (!loopar.getRef(STATEMENT, false)) return;
+            if (!loopar.getRef(STATEMENT)) return;
             const { documents = {} } = JSON.parse(fs.readFileSync(new URL('./installer.json', import.meta.url), 'utf8'));
             for (const [key, data] of Object.entries(documents)) {
                 if (!key.startsWith(`${STATEMENT}:`)) continue;
