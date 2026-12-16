@@ -9,7 +9,7 @@ export default defineEntity({
       node: "9d30bbf6f",
       element: BANNER,
       data: {
-        text: "Let’s Discuss Your Workforce & Operational Needs",
+        text: "Let's Discuss Your Business Priorities.",
         class: "bg-black/20 min-h-[50vh]",
         background_image: [
           {
@@ -36,14 +36,14 @@ export default defineEntity({
               data: {
                 tag: "div",
                 class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
-                text: "CONTACT PRIMSTONE",
+                text: "CONNECT WITH PRIMSTONE",
               },
             },
             {
               node: "b324489c9",
               element: HEADING,
               data: {
-                text: "Let’s Discuss Your Workforce & Operational Needs",
+                text: "Let's Discuss Your Business Priorities.",
                 class: "mb-4 font-bold !text-white text-center",
                 level: "h1",
                 size: "display",
@@ -53,31 +53,33 @@ export default defineEntity({
               node: "e70948843",
               element: PARAGRAPH,
               data: {
-                text: "Need more staffing support—or a partner to manage a dedicated operational team?",
+                text: "Connect with our executive leadership team to explore workforce and operational solutions tailored to your business requirements and performance objectives.",
                 class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
               },
             },
-          ],
-        },
-      ],
-    },
-    {
-      node: "130b94b1b",
-      element: SECTION,
-      data: { label: "Intro", class: "pt-16 px-4" },
-      elements: [
-        {
-          node: "32d26ac83",
-          element: TEXT_BLOCK,
-          data: { class: "max-w-3xl mx-auto" },
-          elements: [
             {
-              node: "95bfc452a",
-              element: PARAGRAPH,
-              data: {
-                text: "Tell Primstone what your business is working toward. Whether you are responding to a busy season, strengthening day-to-day coverage, or looking for hands-on team management, we will help you explore a practical solution that fits your operation.",
-                class: "text-muted-foreground text-lg mb-4",
-              },
+              node: "952d4b648",
+              element: ROW,
+              data: { layout: "[100]", spacing: 4, class: "w-full max-w-xs mx-auto gap-4 justify-center" },
+              elements: [
+                {
+                  node: "779349af7",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "ac27ec219",
+                      element: LINK,
+                      data: {
+                        label: "Request a Business Consultation",
+                        to: "/contact#business-inquiry",
+                        variant: "secondary",
+                        class: "inline-block w-full text-center bg-[#F4F5F1] !text-[#164A36] hover:bg-white px-6 py-3 rounded-lg font-semibold",
+                      },
+                    },
+                  ],
+                },
+              ],
             },
           ],
         },
@@ -86,7 +88,7 @@ export default defineEntity({
     {
       node: "0f18b4cdd",
       element: SECTION,
-      data: { label: "Contact", class: "py-16 px-4" },
+      data: { label: "Contact", class: "py-16 px-4 scroll-mt-20", id: "business-inquiry" },
       elements: [
         {
           node: "84693c85b",
@@ -103,32 +105,16 @@ export default defineEntity({
                   element: MARKDOWN,
                   data: {
                     label: "ContactInfo",
-                    value: `## Request a Business Consultation
+                    value: `BUSINESS INQUIRIES
 
-Complete the form and our team will follow up to learn more about your business.
+## Request a Business Consultation
 
-***
+Share your business requirements with us. Our executive leadership team will connect with you to discuss tailored workforce and operational solutions.
 
-## Contact Information
+Your information will be handled in accordance with our [Privacy Notice](/legal/privacy-notice).
 
-**Primstone Workforce Logistics LLC**
-100 Hartsfield Centre Parkway, Suite 500
-Atlanta, GA 30354
-
-**Phone**
-Mercedes Grullon Colon: [(978) 601-8880](tel\\:+19786018880)  
-Haile M. Hernandez: [(774) 339-1498](tel\\:+17743391498)
-
-**Email**
-[mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)
-
-***
-
-## Career Inquiries
-
-Looking for work with Primstone? Job applications are handled separately on our Careers page.
-
-[Explore Career Opportunities](/careers)`,
+\\* Required fields`,
+                    class: "[&_p:first-child]:text-primary [&_p:first-child]:uppercase [&_p:first-child]:tracking-wider [&_p:first-child]:text-sm [&_p:first-child]:font-semibold",
                   },
                 },
               ],
@@ -139,11 +125,16 @@ Looking for work with Primstone? Job applications are handled separately on our 
               data: {},
               elements: [
                 {
+                  node: "f75aba3f3",
+                  element: HEADING,
+                  data: { text: "Business Inquiry Form", class: "mb-4 font-bold", level: "h3", size: "xl" },
+                },
+                {
                   node: "9b65ec533",
                   element: CONTACT_FORM,
                   data: {
                     entity: "Staffing Inquiry",
-                    button_text: "Request a Business Consultation",
+                    button_text: "Submit Business Inquiry",
                     success_message: "Thank you for contacting Primstone Workforce Logistics. We have received your inquiry and look forward to learning about your business and how we may be able to help.",
                   },
                 },
@@ -154,108 +145,120 @@ Looking for work with Primstone? Job applications are handled separately on our 
       ],
     },
     {
-      node: "pwlmapsec1",
+      node: "2fe98cc53",
       element: SECTION,
-      data: { class: "pb-16 px-4", label: "Location" },
+      data: { label: "ExecutiveContacts", class: "py-16 px-4 bg-secondary/25" },
       elements: [
         {
-          node: "pwlmapel01",
-          element: MAP,
-          data: {
-            address: "100 Hartsfield Centre Parkway, Suite 500, Atlanta, GA 30354",
-            label: "Primstone Workforce Logistics LLC",
-            latitude: "33.6575",
-            longitude: "-84.42",
-            zoom: "14",
-            height: "380",
-            class: "max-w-6xl mx-auto",
-          },
-        },
-      ],
-    },
-    {
-      node: "6cd03ba02",
-      element: SECTION,
-      data: { label: "ClientPortal", class: "pb-12 px-4" },
-      elements: [
-        {
-          node: "53ac7c0b2",
-          element: MARKDOWN,
-          data: {
-            label: "ClientPortalLink",
-            class: "max-w-6xl mx-auto text-center [&_p]:!text-sm [&_p]:text-muted-foreground [&_a]:text-primary [&_a]:font-semibold",
-            value: "Already a Primstone client? [Access your Client Portal](/portal).",
-          },
-        },
-      ],
-    },
-    {
-      node: "6528ec09a",
-      element: SECTION,
-      data: { label: "Closing", class: "py-16 px-4 bg-secondary/25" },
-      elements: [
-        {
-          node: "142ed1968",
+          node: "142bb20b2",
           element: TEXT_BLOCK,
           data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
           elements: [
             {
-              node: "9f88841cd",
+              node: "756f01ed4",
+              element: DIV,
+              data: {
+                tag: "div",
+                class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
+                text: "EXECUTIVE CONTACTS",
+              },
+            },
+            {
+              node: "b234747eb",
               element: HEADING,
               data: {
-                text: "Building Professional Business Relationships",
+                text: "Connect Directly with Our Leadership Team",
                 class: "mb-4 font-bold",
                 level: "h2",
                 size: "display",
               },
             },
-            {
-              node: "2cb4abdf6",
-              element: PARAGRAPH,
-              data: {
-                text: "We look forward to learning more about your business.",
-                class: "text-muted-foreground text-lg mb-4",
-              },
-            },
           ],
         },
         {
-          node: "ac47a62e7",
-          element: DIV,
-          data: { class: "max-w-3xl mx-auto mt-8 text-center" },
+          node: "884a509b3",
+          element: ROW,
+          data: { layout: "[50,50]", spacing: 4, class: "max-w-4xl mx-auto" },
           elements: [
             {
-              node: "1e878046e",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "font-bold tracking-wide uppercase",
-                text: "Primstone Workforce Logistics LLC",
-              },
+              node: "0f40cf21b",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "3f3dd0043",
+                  element: DIV,
+                  data: { tag: "div", class: "text-center p-6" },
+                  elements: [
+                    {
+                      node: "1cfc816fd",
+                      element: HEADING,
+                      data: { text: "Mercedes Grullon Colon", class: "text-xl font-bold mb-1", level: "h3", size: "xl" },
+                    },
+                    {
+                      node: "e3c857505",
+                      element: DIV,
+                      data: {
+                        tag: "div",
+                        class: "text-primary font-semibold text-sm uppercase tracking-wide mb-2",
+                        text: "Chief Executive Officer",
+                      },
+                    },
+                    {
+                      node: "777ae0bed",
+                      element: MARKDOWN,
+                      data: {
+                        label: "Email",
+                        class: "[&_a]:text-primary [&_a]:font-semibold [&_p]:!text-center",
+                        value: "[mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)",
+                      },
+                    },
+                  ],
+                },
+              ],
             },
             {
-              node: "4904f242b",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-primary text-sm font-semibold uppercase tracking-wider mt-1",
-                text: "Woman-Owned | Minority-Owned",
-              },
+              node: "4d7c8729e",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "9bc81ae1f",
+                  element: DIV,
+                  data: { tag: "div", class: "text-center p-6" },
+                  elements: [
+                    {
+                      node: "6904096fb",
+                      element: HEADING,
+                      data: { text: "Haile M. Hernandez", class: "text-xl font-bold mb-1", level: "h3", size: "xl" },
+                    },
+                    {
+                      node: "173db4c15",
+                      element: DIV,
+                      data: {
+                        tag: "div",
+                        class: "text-primary font-semibold text-sm uppercase tracking-wide mb-2",
+                        text: "President",
+                      },
+                    },
+                    {
+                      node: "8fc49dd7a",
+                      element: MARKDOWN,
+                      data: {
+                        label: "Email",
+                        class: "[&_a]:text-primary [&_a]:font-semibold [&_p]:!text-center",
+                        value: "[hhernandez@pwl.services](mailto\\:hhernandez@pwl.services)",
+                      },
+                    },
+                  ],
+                },
+              ],
             },
           ],
-        },
-        {
-          node: "b70ac3ec8",
-          element: DIV,
-          data: {
-            tag: "div",
-            class: "text-center font-semibold mt-2",
-            text: "Managed Workforce. Operational Excellence. Real-Time Accountability.",
-          },
         },
       ],
     },
   ],
   __ENTITY__: "Page Builder",
-  seo: "{\"title\":\"Contact Primstone | Workforce & Operations Consultation\",\"description\":\"Need staffing or managed team support? Tell Primstone about your operation and request a business consultation.\"}",
+  seo: "{\"title\":\"Contact Primstone | Request a Business Consultation\",\"description\":\"Connect with the Primstone Workforce Logistics executive leadership team to discuss managed workforce and operational solutions for your business.\"}",
 });

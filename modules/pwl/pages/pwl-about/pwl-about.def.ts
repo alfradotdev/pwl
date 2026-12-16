@@ -2,8 +2,9 @@
 export default defineEntity({
   name: "Pwl About",
   module: "pwl",
-  enable_history: "0",
-  enable_comments: "0",
+  enable_history: 0,
+  enable_comments: 0,
+  share_accept: "",
   doc_structure: [
     {
       node: "96a55caa7",
@@ -20,7 +21,6 @@ export default defineEntity({
         ],
         background_color: "{\"r\":0,\"g\":0,\"b\":0,\"a\":0.45}",
         background_blend_mode: "Multiply",
-        full_height: 0,
       },
       elements: [
         {
@@ -34,7 +34,6 @@ export default defineEntity({
               node: "d730b99ec",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
                 text: "ABOUT PRIMSTONE",
               },
@@ -50,10 +49,19 @@ export default defineEntity({
               },
             },
             {
+              node: "142f01bb8",
+              element: DIV,
+              data: {
+                tag: "div",
+                class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] max-w-3xl mx-auto mb-4 text-center",
+                text: "Strategic Leadership. Operational Excellence. Measurable Business Value.",
+              },
+            },
+            {
               node: "4d11ff4df",
               element: PARAGRAPH,
               data: {
-                text: "Primstone Workforce Logistics LLC is a woman-owned and minority-owned company providing workforce staffing and managed operational solutions across multiple industries.",
+                text: "Primstone Workforce Logistics LLC is a woman-owned and minority-owned business specializing in integrated workforce management and operational solutions that align people, processes and performance with clients' strategic business objectives.",
                 class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
               },
             },
@@ -75,7 +83,7 @@ export default defineEntity({
               node: "5225d39eb",
               element: PARAGRAPH,
               data: {
-                text: "We believe businesses deserve more than people to fill a shift. They need clear communication, thoughtful preparation, and the right level of operational support.",
+                text: "Our approach combines experienced executive leadership, disciplined operational management, financial acumen and technology-enabled performance oversight to support workforce productivity, cost efficiency, service excellence and operational continuity.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
@@ -83,7 +91,7 @@ export default defineEntity({
               node: "167e87247",
               element: PARAGRAPH,
               data: {
-                text: "That is why we offer two flexible ways to work with us: personnel who join your client-supervised team, or a dedicated team scheduled, coordinated, and supervised by Primstone.",
+                text: "Through our Managed Workforce & Operational Solutions and Workforce Staffing Solutions, we align service delivery with each client's operational priorities, business requirements and performance expectations.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
@@ -91,9 +99,135 @@ export default defineEntity({
               node: "951f97ce9",
               element: PARAGRAPH,
               data: {
-                text: "Our focus is straightforward: help clients stay staffed, organized, and confident in their day-to-day operations.",
+                text: "Our commitment extends beyond workforce deployment. We focus on delivering measurable business value, strengthening operational performance and fostering long-term commercial partnerships grounded in integrity, reliability and accountability.",
                 class: "text-muted-foreground text-lg mb-4",
               },
+            },
+            {
+              node: "44e52c773",
+              element: PARAGRAPH,
+              data: {
+                text: "Our business model supports clients' strategic sourcing and supplier diversity objectives while maintaining a focus on operational excellence, financial value and long-term commercial success.",
+                class: "text-muted-foreground text-lg mb-4",
+              },
+            },
+          ],
+        },
+        {
+          node: "e7f01e18d",
+          element: ROW,
+          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-5xl mx-auto mt-8" },
+          elements: [
+            {
+              node: "df2a5bb17",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "ed9062eba",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Strategic Leadership panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "a46b19738",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Strategic Leadership",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Compass",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "8a1487b0e",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "2241797e4",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Operational Excellence panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "9465b9306",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Operational Excellence",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Settings",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "129730237",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "6a8ba753e",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Performance Accountability panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "1fe832437",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Performance Accountability",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "ChartColumn",
+                      },
+                    },
+                  ],
+                },
+              ],
             },
           ],
         },
@@ -113,21 +247,41 @@ export default defineEntity({
               node: "fa86c9d7d",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
-                text: "OUR BUSINESS APPROACH",
+                text: "OUR BUSINESS PHILOSOPHY",
               },
             },
             {
               node: "788de76b4",
               element: HEADING,
-              data: { text: "Built Around Your Business", class: "mb-4 font-bold", level: "h2", size: "display" },
+              data: {
+                text: "Built Around Your Business. Driven by Your Success.",
+                class: "mb-4 font-bold",
+                level: "h2",
+                size: "display",
+              },
             },
             {
               node: "883458aab",
               element: PARAGRAPH,
               data: {
-                text: "We start with your goals, your workflows, and the challenges your team faces. Then we recommend the right mix of staffing or managed-team support—backed by clear communication and practical coordination.",
+                text: "At Primstone, we view workforce management as a strategic business function that directly influences operational performance, financial results and competitive advantage.",
+                class: "text-muted-foreground text-lg mb-4",
+              },
+            },
+            {
+              node: "898551490",
+              element: PARAGRAPH,
+              data: {
+                text: "Our business philosophy centers on understanding each client's commercial priorities, aligning resources with business objectives and delivering services through clearly defined responsibilities and transparent communication.",
+                class: "text-muted-foreground text-lg mb-4",
+              },
+            },
+            {
+              node: "02ff8e996",
+              element: PARAGRAPH,
+              data: {
+                text: "We believe the strongest commercial partnerships are built on mutual trust, responsiveness and accountability—creating lasting value through a shared commitment to business success.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
@@ -141,6 +295,22 @@ export default defineEntity({
       data: { label: "MissionVision", class: "py-16 px-4" },
       elements: [
         {
+          node: "eaed77492",
+          element: TEXT_BLOCK,
+          data: { class: "text-center mb-6 max-w-3xl mx-auto [&_*]:!text-center" },
+          elements: [
+            {
+              node: "18bcdace4",
+              element: DIV,
+              data: {
+                tag: "div",
+                class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
+                text: "OUR PURPOSE & DIRECTION",
+              },
+            },
+          ],
+        },
+        {
           node: "4f9666563",
           element: ROW,
           data: { layout: "[50,50]", spacing: 3, class: "max-w-5xl mx-auto mb-6", vertical_alignment: "stretch" },
@@ -148,7 +318,7 @@ export default defineEntity({
             {
               node: "7d6e12ac8",
               element: COL,
-              data: { animation: "fade-up", animation_delay: "0" },
+              data: { animation: "fade-up" },
               elements: [
                 {
                   node: "6ef26acaa",
@@ -170,7 +340,7 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "Target",
-                        text: "To deliver integrated workforce and operational solutions that help businesses coordinate people, manage service requirements, and address the demands of daily operations.",
+                        text: "To deliver integrated workforce and operational solutions that strengthen operational and financial performance, elevate service standards and create lasting value for our clients, employees and business partners.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
@@ -207,7 +377,7 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "Eye",
-                        text: "To establish Primstone Workforce Logistics as a respected business partner recognized for professional execution, operational accountability, responsible leadership, and lasting client relationships.",
+                        text: "To set the standard for excellence in workforce management and operational service delivery, distinguished by innovation, exceptional service and measurable business outcomes.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
@@ -224,227 +394,9 @@ export default defineEntity({
       ],
     },
     {
-      node: "8b535099d",
-      element: SECTION,
-      data: { label: "Values", class: "py-16 px-4 bg-secondary/25" },
-      elements: [
-        {
-          node: "7e8a0ba63",
-          element: TEXT_BLOCK,
-          data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
-          elements: [
-            {
-              node: "97f5a74cc",
-              element: HEADING,
-              data: { text: "Our Core Values", class: "mb-4 font-bold", level: "h2", size: "display" },
-            },
-          ],
-        },
-        {
-          node: "b1bbad8de",
-          element: ROW,
-          data: { layout: "[33,33,33]", spacing: 3, class: "max-w-6xl mx-auto mb-6", vertical_alignment: "stretch" },
-          elements: [
-            {
-              node: "3764adab8",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "0" },
-              elements: [
-                {
-                  node: "8f61103d4",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Integrity panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "97ada5b09",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "ShieldCheck",
-                        text: "We believe ethical conduct, transparency, and honesty are fundamental to every business relationship.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Integrity",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "65535b58f",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "150" },
-              elements: [
-                {
-                  node: "497e98adf",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Accountability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "41338be09",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "ClipboardCheck",
-                        text: "We value clearly defined responsibilities, ownership of commitments, and professional follow-through.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Accountability",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "6c6d361e4",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "300" },
-              elements: [
-                {
-                  node: "76974442a",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Professionalism panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "79abc555c",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "Briefcase",
-                        text: "We strive to maintain high standards in communication, leadership, and service execution.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Professionalism",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        {
-          node: "217e22113",
-          element: ROW,
-          data: { layout: "[50,50]", spacing: 3, class: "max-w-4xl mx-auto mb-6", vertical_alignment: "stretch" },
-          elements: [
-            {
-              node: "9df217707",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "0" },
-              elements: [
-                {
-                  node: "f2fe4e854",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Operational Readiness panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "75e81f97d",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "Gauge",
-                        text: "We recognize the importance of preparation, coordination, and understanding assignment requirements.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Operational Readiness",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "7cf61de8a",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "150" },
-              elements: [
-                {
-                  node: "09d676c6c",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Partnership panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "3963d2a9b",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "Handshake",
-                        text: "We approach every client relationship with collaboration, respect, and an understanding of shared business objectives.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Partnership",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-      ],
-    },
-    {
       node: "d40a1697f",
       element: SECTION,
-      data: { label: "Leadership", class: "py-16 px-4" },
+      data: { label: "Leadership", class: "py-16 px-4 bg-secondary/25 scroll-mt-20", id: "leadership" },
       elements: [
         {
           node: "7ba661131",
@@ -455,19 +407,34 @@ export default defineEntity({
               node: "4da21b355",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
-                text: "LEADERSHIP",
+                text: "EXECUTIVE LEADERSHIP",
               },
             },
             {
               node: "f2315402a",
               element: HEADING,
               data: {
-                text: "Strategic Direction. Operational Experience.",
+                text: "Strategic Direction. Operational Expertise.",
                 class: "mb-4 font-bold",
                 level: "h2",
                 size: "display",
+              },
+            },
+            {
+              node: "bf22c869d",
+              element: PARAGRAPH,
+              data: {
+                text: "Primstone's executive leadership brings together extensive professional experience in business management, workforce operations, financial oversight, enterprise strategy and organizational performance.",
+                class: "text-muted-foreground text-lg mb-4",
+              },
+            },
+            {
+              node: "187ee3534",
+              element: PARAGRAPH,
+              data: {
+                text: "Under the direction of Chief Executive Officer Mercedes Grullon Colon, our leadership combines strategic business acumen with practical operational expertise, providing the executive direction and management discipline that guide our commercial operations.",
+                class: "text-muted-foreground text-lg mb-4",
               },
             },
           ],
@@ -480,7 +447,7 @@ export default defineEntity({
             {
               node: "7cfb5219d",
               element: COL,
-              data: { animation: "fade-up", animation_delay: "0" },
+              data: { animation: "fade-up" },
               elements: [
                 {
                   node: "14cc306d7",
@@ -507,8 +474,11 @@ export default defineEntity({
                           element: IMAGE,
                           data: {
                             class: "rounded-full overflow-hidden bg-muted ring-4 ring-primary/15",
+                            animation_duration: 1000,
                             aspect_ratio: "1:1",
-                            background_position: "top",
+                            background_image: [
+                              { name: "1796764746788.jpeg", size: 182610, type: "image/jpeg" },
+                            ],
                             alt: "Mercedes Grullon Colon, Primstone Workforce Logistics",
                           },
                         },
@@ -523,7 +493,6 @@ export default defineEntity({
                       node: "11b21db2b",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-primary font-semibold text-sm uppercase tracking-wide mb-4",
                         text: "Chief Executive Officer",
                       },
@@ -532,7 +501,7 @@ export default defineEntity({
                       node: "01a534e83",
                       element: PARAGRAPH,
                       data: {
-                        text: "Mercedes Grullon Colon is an entrepreneur and business leader with more than a decade of experience in operational leadership, multi-location management, and business development.",
+                        text: "Mercedes Grullon Colon is an entrepreneur and business transformation leader who combines human capital management, financial acumen and technological innovation. Her professional accomplishments span business modernization, workforce development and the implementation of technology solutions across multiple business locations.",
                         class: "text-muted-foreground text-sm leading-relaxed mb-3",
                       },
                     },
@@ -540,15 +509,7 @@ export default defineEntity({
                       node: "87b3f594f",
                       element: PARAGRAPH,
                       data: {
-                        text: "Her experience combines strategic business development with practical operational management, emphasizing organizational growth, client relationships, service delivery, and sustainable business development.",
-                        class: "text-muted-foreground text-sm leading-relaxed mb-3",
-                      },
-                    },
-                    {
-                      node: "a2b825c6a",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "As Chief Executive Officer, Mercedes leads Primstone’s corporate direction, organizational development, business relationships, and long-term growth strategy.",
+                        text: "As Chief Executive Officer of Primstone Workforce Logistics, Mercedes directs the company's strategic vision, commercial growth and operational direction. Her leadership integrates people, processes and technology to align workforce performance with clients' strategic business objectives, optimize operational efficiency and strengthen profitability.",
                         class: "text-muted-foreground text-sm leading-relaxed mb-3",
                       },
                     },
@@ -586,8 +547,11 @@ export default defineEntity({
                           element: IMAGE,
                           data: {
                             class: "rounded-full overflow-hidden bg-muted ring-4 ring-primary/15",
+                            animation_duration: 1000,
                             aspect_ratio: "1:1",
-                            background_position: "top",
+                            background_image: [
+                              { name: "1796755159289.jpeg", size: 178406, type: "image/jpeg" },
+                            ],
                             alt: "Haile M. Hernandez, Primstone Workforce Logistics",
                           },
                         },
@@ -601,17 +565,13 @@ export default defineEntity({
                     {
                       node: "945c611f2",
                       element: DIV,
-                      data: {
-                        tag: "div",
-                        class: "text-primary font-semibold text-sm uppercase tracking-wide mb-4",
-                        text: "President",
-                      },
+                      data: { class: "text-primary font-semibold text-sm uppercase tracking-wide mb-4", text: "President" },
                     },
                     {
                       node: "6d13a1929",
                       element: PARAGRAPH,
                       data: {
-                        text: "Haile M. Hernandez brings executive experience in enterprise strategy, operations, organizational leadership, and performance improvement.",
+                        text: "Haile M. Hernandez is a business strategist and operations executive whose expertise lies in transforming complex operations into efficient, scalable and financially sustainable business solutions. His leadership experience spans complex, multi-state operations, large-scale workforce initiatives and multimillion-dollar resource management, with process improvements generating more than $3 million in administrative savings.",
                         class: "text-muted-foreground text-sm leading-relaxed mb-3",
                       },
                     },
@@ -619,16 +579,263 @@ export default defineEntity({
                       node: "5d233e2ba",
                       element: PARAGRAPH,
                       data: {
-                        text: "His background includes leading cross-functional initiatives, translating business requirements into actionable strategies, and aligning people and processes with organizational objectives.",
+                        text: "At Primstone Workforce Logistics, Haile focuses on strategic commercial partnerships and the development of scalable operational solutions that translate clients' business priorities into measurable performance and sustainable business value.",
                         class: "text-muted-foreground text-sm leading-relaxed mb-3",
                       },
                     },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "8b535099d",
+      element: SECTION,
+      data: { label: "Values", class: "py-16 px-4" },
+      elements: [
+        {
+          node: "7e8a0ba63",
+          element: TEXT_BLOCK,
+          data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
+          elements: [
+            {
+              node: "97f5a74cc",
+              element: HEADING,
+              data: { text: "Our Core Values", class: "mb-4 font-bold", level: "h2", size: "display" },
+            },
+          ],
+        },
+        {
+          node: "3ba76ff4c",
+          element: ROW,
+          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          elements: [
+            {
+              node: "719f0d067",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "caf203a22",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Integrity panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
                     {
-                      node: "1fa754516",
-                      element: PARAGRAPH,
+                      node: "3126d41d6",
+                      element: FEATURE_CARD,
                       data: {
-                        text: "As President, Haile contributes to Primstone’s strategic development, operational planning, client engagement, service design, workforce coordination, and business growth.",
-                        class: "text-muted-foreground text-sm leading-relaxed mb-3",
+                        title: "Integrity",
+                        text: "Conducting business with honesty, transparency and ethical responsibility in every professional relationship.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "ShieldCheck",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "9f7e94947",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "f713c5f32",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Accountability panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "396cc96d3",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Accountability",
+                        text: "Taking ownership of our commitments, decisions and performance.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "ClipboardCheck",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "838f9b3eb",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "7780c171d",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Professional Excellence panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "dd84c0488",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Professional Excellence",
+                        text: "Upholding high standards of professionalism, quality and continuous improvement.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Award",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          node: "b1a61eed8",
+          element: ROW,
+          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          elements: [
+            {
+              node: "bf9b4af8f",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "853777428",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Operational Discipline panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "2b9182038",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Operational Discipline",
+                        text: "Applying consistency, precision and sound judgment to the execution of our responsibilities.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Target",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "ba03d586a",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "209d5e026",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Respect & Opportunity panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "f35cc1e0c",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Respect & Opportunity",
+                        text: "Valuing individuals, fostering professional growth and promoting meaningful workforce opportunities.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "HeartHandshake",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "3b4ad11bf",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "64c95be82",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Partnership panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "9909448d7",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Partnership",
+                        text: "Building lasting business relationships through mutual trust, responsiveness and shared commitment to success.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Handshake",
                       },
                     },
                   ],
@@ -658,7 +865,6 @@ export default defineEntity({
               node: "cabe206a5",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
                 text: "OUR FOUNDATION",
               },
@@ -677,63 +883,93 @@ export default defineEntity({
               node: "3673eb588",
               element: PARAGRAPH,
               data: {
-                text: "Our values are grounded in faith, integrity, responsibility, and respect.",
+                text: "Grounded in faith, integrity, respect and responsibility, Primstone upholds these principles through ethical business practices, professional excellence and accountability in every commercial relationship.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
+          ],
+        },
+      ],
+    },
+    {
+      node: "5c1cf916d",
+      element: SECTION,
+      data: { label: "FinalCta", class: "py-20 px-4" },
+      elements: [
+        {
+          node: "098c67e4d",
+          element: PANEL,
+          data: {
+            label: "FinalPanel",
+            class: "max-w-5xl mx-auto rounded-2xl shadow-xl text-center p-10 md:p-12 bg-[#164A36] text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-center [&_p]:!text-lg",
+            variant: "glass",
+            rounded: "none",
+            padding: "none",
+            bg_color: "none",
+            backdrop_blur: false,
+            border_color: "none",
+            hoverable: false,
+            focusable: false,
+          },
+          elements: [
             {
-              node: "4334f46e7",
-              element: PARAGRAPH,
+              node: "807ae82c1",
+              element: DIV,
               data: {
-                text: "These principles guide our leadership, influence our professional relationships, and shape the way we approach business commitments.",
-                class: "text-muted-foreground text-lg",
+                tag: "div",
+                class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
+                text: "CONNECT WITH OUR LEADERSHIP",
               },
             },
-          ],
-        },
-        {
-          node: "ae299cc3f",
-          element: ROW,
-          data: { class: "w-full max-w-sm mx-auto mt-6 gap-4 justify-center", layout: "[100]", spacing: 2 },
-          elements: [
             {
-              node: "b5b702a68",
-              element: COL,
-              data: { class: "text-center" },
-              elements: [
-                {
-                  node: "fe11e0155",
-                  element: LINK,
-                  data: {
-                    label: "Connect With Our Leadership Team",
-                    to: "/contact",
-                    variant: "primary",
-                    class: "inline-block w-full text-center bg-primary text-primary-foreground hover:bg-primary/90 px-6 py-3 rounded-lg font-semibold",
-                  },
-                },
-              ],
+              node: "159af249d",
+              element: HEADING,
+              data: {
+                text: "Building Strategic Business Partnerships",
+                class: "mb-4 font-bold !text-white text-center",
+                level: "h2",
+                size: "display",
+              },
             },
-          ],
-        },
-        {
-          node: "aee7fd502",
-          element: ROW,
-          data: { class: "w-full max-w-sm mx-auto mt-3 gap-4 justify-center", layout: "[100]", spacing: 2 },
-          elements: [
             {
-              node: "9c9ba924b",
-              element: COL,
-              data: { class: "text-center" },
+              node: "06bd4a942",
+              element: PARAGRAPH,
+              data: {
+                text: "Connect directly with our executive leadership team to discuss your business priorities, operational requirements and opportunities for a strategic commercial partnership.",
+                class: "text-lg mb-6 max-w-2xl mx-auto text-primary-foreground/90",
+              },
+            },
+            {
+              node: "36ad72805",
+              element: ROW,
+              data: { layout: "[100]", spacing: 4, class: "w-full max-w-md mx-auto mt-2 gap-4 justify-center" },
               elements: [
                 {
-                  node: "16fcabda6",
-                  element: LINK,
-                  data: {
-                    label: "Download Our Corporate Capability Statement",
-                    to: "/capability-statement",
-                    variant: "secondary",
-                    class: "inline-block w-full text-center border border-primary text-primary hover:bg-primary/10 px-6 py-3 rounded-lg font-semibold",
-                  },
+                  node: "664edb84b",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "fe11e0155",
+                      element: LINK,
+                      data: {
+                        label: "Request a Business Consultation",
+                        to: "/contact#business-inquiry",
+                        variant: "secondary",
+                        class: "inline-block w-full text-center bg-background text-primary hover:bg-background/90 px-6 py-3 rounded-lg font-semibold",
+                      },
+                    },
+                    {
+                      node: "16fcabda6",
+                      element: LINK,
+                      data: {
+                        label: "Download Our Corporate Capability Statement",
+                        to: "/capability-statement",
+                        variant: "ghost",
+                        class: "inline-block w-full text-center border border-white/60 !text-white hover:bg-white/10 px-6 py-3 rounded-lg font-semibold mt-3",
+                      },
+                    },
+                  ],
                 },
               ],
             },
@@ -742,6 +978,7 @@ export default defineEntity({
       ],
     },
   ],
+  seo: "{\"title\":\"About Primstone Workforce Logistics | Executive Leadership\",\"description\":\"Primstone Workforce Logistics LLC is a woman-owned and minority-owned business specializing in integrated workforce management and operational solutions.\"}",
+  __version__: 3,
   __ENTITY__: "Page Builder",
-  seo: "{\"title\":\"About Primstone | Workforce & Operational Solutions\",\"description\":\"Learn about Primstone Workforce Logistics, a woman-owned and minority-owned business offering staffing and managed operational services.\"}",
 });

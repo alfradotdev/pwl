@@ -9,7 +9,7 @@ export default defineEntity({
       node: "95e6bf736",
       element: BANNER,
       data: {
-        text: "Opportunities to Contribute. A Workforce Built on Professionalism.",
+        text: "Build Your Career. Be Part of Operational Excellence.",
         class: "bg-black/20 min-h-[50vh]",
         background_image: [
           {
@@ -43,7 +43,7 @@ export default defineEntity({
               node: "7b8b65e66",
               element: HEADING,
               data: {
-                text: "Opportunities to Contribute. A Workforce Built on Professionalism.",
+                text: "Build Your Career. Be Part of Operational Excellence.",
                 class: "mb-4 font-bold !text-white text-center",
                 level: "h1",
                 size: "display",
@@ -53,39 +53,509 @@ export default defineEntity({
               node: "403f84545",
               element: PARAGRAPH,
               data: {
-                text: "At Primstone Workforce Logistics, we recognize that people play an essential role in effective business operations.",
+                text: "At Primstone Workforce Logistics, we believe exceptional service begins with exceptional people. We welcome motivated individuals who value professionalism, teamwork and accountability and are committed to delivering quality service.",
                 class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
               },
+            },
+            {
+              node: "8459a1d57",
+              element: PARAGRAPH,
+              data: {
+                text: "Explore opportunities to contribute your talents, develop your skills and grow professionally across diverse industries.",
+                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
+              },
+            },
+            {
+              node: "927dcef74",
+              element: ROW,
+              data: { layout: "[100]", spacing: 4, class: "w-full max-w-xs mx-auto gap-4 justify-center" },
+              elements: [
+                {
+                  node: "9a4ff2e9b",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "6a5ff347b",
+                      element: LINK,
+                      data: {
+                        label: "Explore Career Opportunities",
+                        to: "/careers#career-paths",
+                        variant: "secondary",
+                        class: "inline-block w-full text-center bg-[#F4F5F1] !text-[#164A36] hover:bg-white px-6 py-3 rounded-lg font-semibold",
+                      },
+                    },
+                  ],
+                },
+              ],
             },
           ],
         },
       ],
     },
     {
-      node: "483e6f30a",
+      node: "28ddcba3e",
       element: SECTION,
-      data: { label: "Intro", class: "py-16 px-4" },
+      data: { label: "CareerPaths", class: "py-16 px-4 scroll-mt-20", id: "career-paths" },
       elements: [
         {
-          node: "13f961ec6",
+          node: "905ae3ed2",
           element: TEXT_BLOCK,
-          data: { class: "max-w-3xl mx-auto" },
+          data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
           elements: [
             {
-              node: "c8d266fa4",
-              element: PARAGRAPH,
+              node: "6edce8b4a",
+              element: DIV,
               data: {
-                text: "We welcome interest from individuals seeking potential opportunities in workforce services, fleet-related activities, logistics coordination, customer service, administrative functions, and other operational assignments.",
-                class: "text-muted-foreground text-lg mb-4",
+                tag: "div",
+                class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
+                text: "CAREER OPPORTUNITIES",
               },
             },
             {
-              node: "9691c2232",
+              node: "2177b9e35",
+              element: HEADING,
+              data: { text: "Explore Career Paths", class: "mb-4 font-bold", level: "h2", size: "display" },
+            },
+            {
+              node: "49a18fc3d",
               element: PARAGRAPH,
               data: {
-                text: "Our objective is to connect individuals with opportunities that reflect their experience, availability, and applicable assignment requirements.",
+                text: "Discover opportunities aligned with your skills, experience and professional interests.",
                 class: "text-muted-foreground text-lg mb-4",
               },
+            },
+          ],
+        },
+        {
+          node: "6efe67a15",
+          element: ROW,
+          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          elements: [
+            {
+              node: "ff2d21188",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "26068d9cc",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Fleet & Vehicle Operations panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "2aa8eccb4",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Fleet & Vehicle Operations",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Car",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "ee4c5208e",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "a1e6c3b53",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Logistics & Dispatch Coordination panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "6659d4bda",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Logistics & Dispatch Coordination",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Truck",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "239969d5f",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "8a38343e6",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Customer & Guest Services panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "095180887",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Customer & Guest Services",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "ConciergeBell",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          node: "fcffb19d9",
+          element: ROW,
+          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          elements: [
+            {
+              node: "99df419c1",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "1652142bf",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Administrative Support panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "5ec2a4d3c",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Administrative Support",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "ClipboardList",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "b69d57f15",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "652a58cbc",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Site & Facility Operations panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "3a62e69c4",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Site & Facility Operations",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Building2",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "29a8e9990",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "46e32da4d",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Workforce Supervision & Team Leadership panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "0a22c89c2",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Workforce Supervision & Team Leadership",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Users",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "234cb7750",
+      element: SECTION,
+      data: { label: "Culture", class: "py-16 px-4 bg-secondary/25" },
+      elements: [
+        {
+          node: "dbe9a9437",
+          element: TEXT_BLOCK,
+          data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
+          elements: [
+            {
+              node: "2ce604aa0",
+              element: DIV,
+              data: {
+                tag: "div",
+                class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
+                text: "OUR WORKFORCE CULTURE",
+              },
+            },
+            {
+              node: "67f1a7009",
+              element: HEADING,
+              data: {
+                text: "A Culture of Professional Excellence",
+                class: "mb-4 font-bold",
+                level: "h2",
+                size: "display",
+              },
+            },
+            {
+              node: "6538c953c",
+              element: PARAGRAPH,
+              data: {
+                text: "We believe individual commitment drives collective success. Our workforce culture is grounded in four principles that shape how we work, serve our clients and support one another.",
+                class: "text-muted-foreground text-lg mb-4",
+              },
+            },
+          ],
+        },
+        {
+          node: "1f557dfec",
+          element: ROW,
+          data: { layout: "[25,25,25,25]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          elements: [
+            {
+              node: "fb6bc2771",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "06e26e983",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Professionalism & Integrity panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "8b09f4df2",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Professionalism & Integrity",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "ShieldCheck",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "9c25cde5c",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "529687b7b",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Reliability & Accountability panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "e1e6fc585",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Reliability & Accountability",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "ClipboardCheck",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "72edd8289",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "28bf3d16e",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Teamwork & Respect panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "02c620d0b",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Teamwork & Respect",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Users",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "bd863dbcc",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "c658050c4",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Safety & Quality panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "6aff87b12",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Safety & Quality",
+                        text: "",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "HardHat",
+                      },
+                    },
+                  ],
+                },
+              ],
             },
           ],
         },
@@ -94,7 +564,7 @@ export default defineEntity({
     {
       node: "eed315d3e",
       element: SECTION,
-      data: { label: "Opportunities", class: "py-16 px-4 bg-secondary/25" },
+      data: { label: "JoinOurTeam", class: "py-16 px-4 scroll-mt-20", id: "open-positions" },
       elements: [
         {
           node: "d9d5698d4",
@@ -102,19 +572,84 @@ export default defineEntity({
           data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
           elements: [
             {
-              node: "92a523390",
-              element: HEADING,
-              data: { text: "Open Positions", class: "mb-4 font-bold", level: "h2", size: "display" },
+              node: "42a30532d",
+              element: DIV,
+              data: {
+                tag: "div",
+                class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
+                text: "JOIN OUR TEAM",
+              },
             },
             {
-              node: "dff7794a9",
+              node: "7ac15a0be",
+              element: HEADING,
+              data: {
+                text: "Take the Next Step with Primstone.",
+                class: "mb-4 font-bold",
+                level: "h2",
+                size: "display",
+              },
+            },
+            {
+              node: "d143764dc",
               element: PARAGRAPH,
               data: {
-                text: "Current openings at Primstone. Choose the ones that fit you when you apply below.",
+                text: "Explore current job openings or submit your employment interest to be considered for future opportunities aligned with your skills, experience and professional aspirations.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
+            {
+              node: "e1b67861f",
+              element: ROW,
+              data: { layout: "[50,50]", spacing: 4, class: "w-full max-w-xl mx-auto mt-2 gap-4" },
+              elements: [
+                {
+                  node: "2c404cc7a",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "3c3ecf79e",
+                      element: LINK,
+                      data: {
+                        label: "View Open Positions",
+                        to: "/careers#open-positions",
+                        variant: "primary",
+                        class: "inline-block w-full text-center bg-primary text-primary-foreground hover:bg-primary/90 px-6 py-3 rounded-lg font-semibold",
+                      },
+                    },
+                  ],
+                },
+                {
+                  node: "abac3c121",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "0a4ec3f45",
+                      element: LINK,
+                      data: {
+                        label: "Submit Your Employment Interest",
+                        to: "/careers#apply",
+                        variant: "outline",
+                        class: "inline-block w-full text-center border border-primary text-primary hover:bg-primary/10 px-6 py-3 rounded-lg font-semibold",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
           ],
+        },
+        {
+          node: "87cb18838",
+          element: DIV,
+          data: {
+            tag: "div",
+            id: "open-positions-list",
+            class: "max-w-5xl mx-auto mb-4 scroll-mt-24 text-sm font-semibold uppercase tracking-wider text-primary",
+            text: "Open Positions",
+          },
         },
         {
           node: "opn7k2slt",
@@ -124,227 +659,9 @@ export default defineEntity({
       ],
     },
     {
-      node: "234cb7750",
-      element: SECTION,
-      data: { label: "Values", class: "py-16 px-4" },
-      elements: [
-        {
-          node: "dfa91ae1b",
-          element: TEXT_BLOCK,
-          data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
-          elements: [
-            {
-              node: "7eee621f7",
-              element: HEADING,
-              data: { text: "What We Value", class: "mb-4 font-bold", level: "h2", size: "display" },
-            },
-          ],
-        },
-        {
-          node: "e46e9ee4d",
-          element: ROW,
-          data: { layout: "[33,33,33]", spacing: 3, class: "max-w-6xl mx-auto mb-6", vertical_alignment: "stretch" },
-          elements: [
-            {
-              node: "6cdb9ea24",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "0" },
-              elements: [
-                {
-                  node: "756c541fb",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Professionalism panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "40823eb99",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "Briefcase",
-                        text: "A respectful and responsible approach to the workplace.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Professionalism",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "274b0a8d2",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "150" },
-              elements: [
-                {
-                  node: "ff680374f",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Reliability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "777e5e34e",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "CalendarCheck",
-                        text: "Commitment to assigned responsibilities and schedules.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Reliability",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "4b16a1a1c",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "300" },
-              elements: [
-                {
-                  node: "bf31df0b4",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Communication panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "c1b47194b",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "MessagesSquare",
-                        text: "The ability to communicate clearly and appropriately.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Communication",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-        {
-          node: "6453c923c",
-          element: ROW,
-          data: { layout: "[50,50]", spacing: 3, class: "max-w-4xl mx-auto mb-6", vertical_alignment: "stretch" },
-          elements: [
-            {
-              node: "c4afe0764",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "0" },
-              elements: [
-                {
-                  node: "e58359c9c",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Adaptability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "5554a0317",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "RefreshCw",
-                        text: "A willingness to learn and respond to changing operational requirements.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Adaptability",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "e3dc676bd",
-              element: COL,
-              data: { animation: "fade-up", animation_delay: "150" },
-              elements: [
-                {
-                  node: "72e1aa857",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Teamwork panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "73060d4cf",
-                      element: FEATURE_CARD,
-                      data: {
-                        icon: "Users",
-                        text: "The ability to work collaboratively within an established operation.",
-                        class: "text-left",
-                        variant: "plain",
-                        align: "start",
-                        icon_size: "md",
-                        title: "Teamwork",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-      ],
-    },
-    {
       node: "aeaccecb0",
       element: SECTION,
-      data: { label: "Interest", class: "py-16 px-4 bg-secondary/25", id: "apply" },
+      data: { label: "Interest", class: "py-16 px-4 bg-secondary/25 scroll-mt-20", id: "apply" },
       elements: [
         {
           node: "cce210b8a",
@@ -361,15 +678,13 @@ export default defineEntity({
                   element: MARKDOWN,
                   data: {
                     label: "InterestText",
-                    value: `## Build Your Career With Primstone
+                    value: `## Submit Your Employment Interest
 
-Looking for an opportunity to contribute to the work that keeps businesses moving? Primstone welcomes applicants interested in staffing and operational support roles across a range of industries. Opportunities may include customer service, administration, site support, fleet services, and logistics coordination, depending on available assignments.
+No matching opening right now? Share your skills, experience and availability to be considered for future opportunities aligned with your professional interests.
 
-Share your skills, interests, and availability below.
+Your information will be handled in accordance with our [Privacy Notice](/legal/privacy-notice).
 
-*Submitting your interest does not guarantee an assignment or employment offer.*
-
-Read our [Privacy Notice](/legal/privacy-notice) to learn how we handle the information you share.`,
+*Primstone Workforce Logistics LLC is an equal opportunity employer committed to a professional, respectful and inclusive workplace.*`,
                   },
                 },
               ],
@@ -397,5 +712,5 @@ Read our [Privacy Notice](/legal/privacy-notice) to learn how we handle the info
     },
   ],
   __ENTITY__: "Page Builder",
-  seo: "{\"title\":\"Careers & Job Opportunities | Primstone Workforce Logistics\",\"description\":\"Explore workforce and operational service opportunities with Primstone. Share your experience, interests, and availability.\"}",
+  seo: "{\"title\":\"Careers at Primstone Workforce Logistics\",\"description\":\"Build your career with Primstone. Explore career paths, current job openings and submit your employment interest.\"}",
 });

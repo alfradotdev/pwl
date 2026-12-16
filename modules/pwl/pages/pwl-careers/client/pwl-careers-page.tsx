@@ -114,8 +114,9 @@ function Openings() {
       <div className="rounded-xl border border-dashed p-8 text-center">
         <p className="font-medium">No open positions right now.</p>
         <p className="mt-1 text-sm text-muted-foreground">
-          We're always building teams for new sites. Please check back soon.
+          Submit your employment interest to be considered for future opportunities aligned with your skills and experience.
         </p>
+        <a href="#apply" className="mt-4 inline-block font-semibold text-primary hover:underline">Submit Your Employment Interest</a>
       </div>
     );
   }

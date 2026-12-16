@@ -1,9 +1,12 @@
 {
   "App": {
     "name": "pwl",
-    "version": "1.13.5"
+    "version": "1.14.2"
   },
   "documents": {
+    "Builder:Page Builder": {
+      "__app__": "loopar"
+    },
     "Entity:Module": {
       "__app__": "loopar"
     },
@@ -13,7 +16,7 @@
     "App:pwl": {
       "name": "pwl",
       "description": "Primstone Workforce Logistics — website",
-      "version": "1.13.5",
+      "version": "1.14.2",
       "autor": "alfredrz2012@gmail.com",
       "icon": "Globe",
       "is_template": 0,
@@ -33,7 +36,7 @@
       "gap": "",
       "col_padding": "",
       "has_footer": 1,
-      "footer": "<div style=\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px 10px; color: inherit; gap: 30px;\">\r\n  <div style=\"flex: 1.4; min-width: 260px;\">\r\n    ### Primstone Workforce Logistics LLC\r\n\r\n    <span style=\"color: hsl(var(--primary)); font-size: 0.8em; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;\">Woman-Owned | Minority-Owned</span>\r\n\r\n    **Managed Workforce. Operational Excellence. Real-Time Accountability.**\r\n\r\n    Flexible staffing and managed operational teams for businesses across industries.\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 200px;\">\r\n    ### Contact\r\n\r\n    100 Hartsfield Centre Parkway, Suite 500\r\n    Atlanta, GA 30354\r\n\r\n    [mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)\r\n\r\n    Mercedes Grullon Colon: [(978) 601-8880](tel\\:+19786018880)  \r\n    Haile M. Hernandez: [(774) 339-1498](tel\\:+17743391498)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 180px;\">\r\n    ### Links\r\n\r\n    * [Home](/)\r\n    * [Solutions](/solutions)\r\n    * [Industries](/industries)\r\n    * [About Us](/about-us)\r\n    * [Workforce Readiness](/workforce-readiness)\r\n    * [Careers](/careers)\r\n    * [Contact](/contact)\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 160px;\">\r\n    ### Policies\r\n\r\n    * [Privacy Notice](/legal/privacy-notice)\r\n    * [Terms of Use](/legal/terms-of-use)\r\n  </div>\r\n</div>",
+      "footer": "<div style=\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px 10px; color: inherit; gap: 30px;\">\n  <div style=\"flex: 1.4; min-width: 260px;\">\n    ### Primstone Workforce Logistics LLC\n\n    <span style=\"color: hsl(var(--primary)); font-size: 0.8em; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;\">Woman-Owned | Minority-Owned</span>\n\n    **Managed Workforce. Operational Excellence. Real-Time Accountability.**\n\n    Delivering managed workforce and operational solutions and flexible workforce staffing services with a focus on operational excellence, service reliability and measurable performance.\n  </div>\n\n  <div style=\"flex: 1; min-width: 200px;\">\n    ### Corporate Contact\n\n    100 Hartsfield Centre Parkway, Suite 500\n    Atlanta, GA 30354\n\n    Serving Metro Atlanta\n\n    [mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)\n  </div>\n\n  <div style=\"flex: 1; min-width: 180px;\">\n    ### Corporate Navigation\n\n    * [Home](/)\n    * [Solutions](/solutions)\n    * [Industries](/industries)\n    * [About Us](/about-us)\n    * [Workforce Readiness](/workforce-readiness)\n    * [Careers](/careers)\n    * [Contact](/contact)\n  </div>\n\n  <div style=\"flex: 1; min-width: 180px;\">\n    ### Business Resources\n\n    * [Corporate Capability Statement](/capability-statement)\n    * [Request a Business Consultation](/contact#business-inquiry)\n    * [Client Portal](/portal)\n\n    ### Policies\n\n    * [Privacy Notice](/legal/privacy-notice)\n    * [Terms of Use](/legal/terms-of-use)\n  </div>\n</div>",
       "has_copyright": 1,
       "copyright": "<div style=\"text-align: center; padding: 20px; border-top: 1px solid rgba(128,128,128,0.3); color: inherit; font-size: 0.9em;\">\r\n  *Faith in Our Foundation. Excellence in Our Execution.*\r\n\r\n  © 2026 **Primstone Workforce Logistics LLC**. All rights reserved.\r\n\r\n  <span style=\"opacity: 0.6; font-size: 0.85em;\">Powered by </span><a href=\"https://loopar.build\" target=\"_blank\" style=\"color: inherit;\">Loopar</a>\r\n</div>",
       "fixed": 1,
@@ -214,8 +217,8 @@
       "icon": "Globe",
       "in_sidebar": 1
     },
-    "Entity:Capability Statement": {
-      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement"
+    "Page Builder:Pwl Industries": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-industries"
     },
     "Entity:Menu Item": {
       "__app__": "loopar"
@@ -223,20 +226,53 @@
     "Entity:Menu Action": {
       "__app__": "loopar"
     },
-    "Entity:Resources": {
-      "__app__": "loopar"
+    "Page Builder:Pwl Capability Statement": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-capability-statement"
+    },
+    "Page Builder:Pwl Legal": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-legal"
+    },
+    "Page Builder:Pwl Careers": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-careers"
+    },
+    "Page Builder:Pwl About": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-about"
+    },
+    "Page Builder:Pwl Home": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-home"
+    },
+    "Page Builder:Pwl Workforce Readiness": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-workforce-readiness"
+    },
+    "Page Builder:Pwl Contact": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-contact"
+    },
+    "Page Builder:Pwl Services": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-services"
+    },
+    "Entity:Capability Statement Contact": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
     },
     "Entity:Entity": {
       "__app__": "loopar"
+    },
+    "Entity:Resources": {
+      "__app__": "loopar"
+    },
+    "Entity:Capability Statement Model": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-model"
+    },
+    "Entity:Capability Statement": {
+      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement"
     },
     "Capability Statement:pwl-capability-statement": {
       "name": "pwl-capability-statement",
       "app": "pwl",
       "published": 1,
       "headline": "Managed Workforce. Operational Excellence. Real-Time Accountability.",
-      "subhead": "Flexible workforce solutions that keep client operations moving.",
+      "subhead": "",
       "ownership": "Woman-Owned • Minority-Owned",
-      "overview": "Primstone Workforce Logistics LLC provides workforce management and operational support across Metro Atlanta. We combine dedicated personnel, structured supervision and performance-focused execution to support service continuity, efficiency and workforce reliability at client locations.",
+      "overview": "Primstone Workforce Logistics LLC delivers managed workforce and operational solutions across Metro Atlanta, integrating dedicated workforce teams, operational leadership and technology-enabled performance oversight to support workforce productivity, operating cost efficiency and service excellence.",
       "models": [
         {
           "__position__": 0,
@@ -256,10 +292,10 @@
         }
       ],
       "visibility_title": "Real-Time Workforce Visibility & Performance Insights",
-      "visibility_text": "Primstone’s secure client dashboard provides real-time visibility into staffing coverage, workforce activity and key performance indicators (KPIs). Available to clients across both service models, it supports informed decisions, proactive coordination and operational accountability.",
-      "visibility_closing": "Greater visibility. Better coordination. Stronger accountability.",
-      "differentiators": "GPS-enabled attendance, real-time workforce visibility and KPI reporting\nPrimstone-led on-site supervision\nDirect W-2 employment model\nIntegrated workforce management and execution\nFlexible deployment and scalable service models\nSingle point of operational accountability",
-      "industries": "Fleet & automotive\nTransportation & logistics\nAviation-related operations\nFacilities\nHospitality\nRetail",
+      "visibility_text": "Primstone's secure client dashboard integrates GPS-enabled attendance tracking, workforce coverage and key performance indicators (KPIs). Available across both service models, the platform provides real-time workforce visibility to support informed business decisions and measurable performance accountability.",
+      "visibility_closing": "",
+      "differentiators": "GPS-enabled attendance, real-time workforce visibility and KPI reporting\nDedicated on-site operational leadership\nSingle point of operational accountability\nDirect W-2 employment model\nClient-specific workforce preparation\nDemand-based deployment and scalable service delivery",
+      "industries": "Fleet & Automotive Operations\nTransportation & Logistics\nAviation-Related Operations\nFacilities & Site Services\nHospitality & Customer Service\nRetail Operations",
       "approach": "Assess & Design\nMobilize & Prepare\nManage & Execute\nMeasure & Improve",
       "naics_primary": "561990 – All Other Support Services",
       "naics_additional": "561210 – Facilities Support Services\n561320 – Temporary Help Services\n811192 – Car Washes (Vehicle Cleaning & Detailing)\n561110 – Office Administrative Services",
@@ -277,7 +313,7 @@
           "full_name": "Mercedes Grullon Colon",
           "title": "Chief Executive Officer",
           "email": "mgrullon@pwl.services",
-          "phone": "(978) 601-8880"
+          "phone": ""
         },
         {
           "__position__": 1,
@@ -286,45 +322,9 @@
           "full_name": "Haile M. Hernandez",
           "title": "President",
           "email": "hhernandez@pwl.services",
-          "phone": "(774) 339-1498"
+          "phone": ""
         }
       ]
-    },
-    "Entity:Capability Statement Model": {
-      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-model"
-    },
-    "Entity:Capability Statement Contact": {
-      "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
-    },
-    "Builder:Page Builder": {
-      "__app__": "loopar"
-    },
-    "Page Builder:Pwl About": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-about"
-    },
-    "Page Builder:Pwl Capability Statement": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-capability-statement"
-    },
-    "Page Builder:Pwl Careers": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-careers"
-    },
-    "Page Builder:Pwl Contact": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-contact"
-    },
-    "Page Builder:Pwl Home": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-home"
-    },
-    "Page Builder:Pwl Industries": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-industries"
-    },
-    "Page Builder:Pwl Legal": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-legal"
-    },
-    "Page Builder:Pwl Services": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-services"
-    },
-    "Page Builder:Pwl Workforce Readiness": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-workforce-readiness"
     },
     "Page Builder:Document Signing": {
       "__app__": "loopar"
@@ -345,18 +345,16 @@
       "app": "pwl",
       "published": 1,
       "featured": 1,
-      "order": 1,
-      "summary": "Scale your team for busy periods, temporary gaps, and everyday coverage.",
-      "description": "When demand changes, your team needs people ready to step in. Primstone provides flexible staffing for short-term coverage, peak periods, and ongoing workforce needs.\n\nAdd support where you need it while keeping daily direction and supervision with your own team.\n\n## How We Support Your Operations\n\n* Temporary and supplemental workforce coverage\n* Support for changing schedules and peak-demand periods\n* People for everyday operational and administrative support\n* Workforce coordination and clear communication\n\n## Staffing That Works With Your Team\n\nYou stay in control of day-to-day work. If you also need a partner to schedule, coordinate, and supervise a dedicated team, explore our Managed Workforce & Operational Solutions.",
+      "order": 6,
+      "summary": "Qualified personnel aligned with business demand, seasonal requirements and ongoing workforce needs, supporting operational continuity and labor flexibility.",
+      "description": "## Strategic Workforce Flexibility. Responsive Business Support.\n\nPrimstone delivers flexible workforce staffing solutions that align qualified personnel with business demand, operational requirements and productivity objectives.\n\nFrom seasonal fluctuations and peak-demand periods to ongoing workforce requirements, our staffing solutions enable businesses to scale workforce capacity, optimize labor utilization and maintain operational continuity while retaining direct control of daily assignments and supervision.\n\n## Core Service Capabilities\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Temporary &amp; Supplemental Staffing</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Seasonal &amp; Peak-Demand Workforce Coverage</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Ongoing Workforce Support</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Role-Specific Recruitment &amp; Workforce Screening</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Workforce Onboarding &amp; Deployment</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Attendance Monitoring &amp; Workforce Reporting</div></div>\n\n## Driving Commercial & Operational Value\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Workforce Flexibility</strong><br/>Adapt workforce capacity to changing business volumes, seasonal demand and operational requirements.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Labor Cost Management</strong><br/>Align staffing levels with workload requirements to support efficient labor expenditure.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Workforce Reliability</strong><br/>Reinforce consistent workforce coverage through structured personnel selection, preparation and attendance monitoring.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Workforce Visibility</strong><br/>Access workforce attendance, staffing coverage and agreed performance indicators to support informed management decisions.</div></div>\n\n## The Right Workforce for Your Business\n\nPartner with Primstone to align workforce capacity with your operational needs and commercial objectives.",
       "icon": "Users",
       "cover_image": "[{\"name\": \"lot.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1593280405106-e438ebe93f5b?auto=format&fit=crop&w=1200&q=80\"}]",
       "pricing_model": "hidden",
-      "cta_label": "Discuss Your Staffing Needs",
-      "cta_url": "/contact?service=temporary-staffing",
-      "cta_secondary_label": "Explore All Solutions",
-      "cta_secondary_url": "/solutions",
+      "cta_label": "Request a Business Consultation",
+      "cta_url": "/contact?service=temporary-staffing#business-inquiry",
       "seo_title": "Workforce Staffing Solutions | Primstone",
-      "seo_description": "Flexible staffing support for temporary coverage, changing schedules, and everyday business needs."
+      "seo_description": "Qualified personnel aligned with business demand, seasonal requirements and ongoing workforce needs, supporting operational continuity and labor flexibility."
     },
     "Entity:Service Category": {
       "__app__": "loopar"
@@ -383,36 +381,48 @@
       "description": "Reads everything in the Pwl app; creates and edits only its own records.",
       "includes": []
     },
-    "Entity:Announcement": {
-      "__app__": "loopar"
-    },
-    "Announcement:pwl-ownership": {
-      "name": "pwl-ownership",
-      "headline": "WOMAN-OWNED | MINORITY-OWNED",
-      "message": "Flexible Staffing. Managed Teams. Operational Accountability.",
-      "link_label": "",
-      "link_url": "",
+    "Service Category:Fleet Operations": {
+      "name": "Fleet Operations",
+      "title": "Fleet Operations",
+      "slug": "fleet-operations",
       "app": "pwl",
-      "published": 1,
-      "starts_on": null,
-      "ends_on": null,
-      "variant": "primary",
-      "priority": 0,
-      "dismissible": 0
+      "icon": "Bus",
+      "description": ""
+    },
+    "Service Category:Vehicle Care": {
+      "name": "Vehicle Care",
+      "title": "Vehicle Care",
+      "slug": "vehicle-care",
+      "app": "pwl",
+      "icon": "Sparkles",
+      "description": ""
+    },
+    "Service Category:Facility Services": {
+      "name": "Facility Services",
+      "title": "Facility Services",
+      "slug": "facility-services",
+      "app": "pwl",
+      "icon": "SprayCan",
+      "description": ""
+    },
+    "Service Category:Site Management": {
+      "name": "Site Management",
+      "title": "Site Management",
+      "slug": "site-management",
+      "app": "pwl",
+      "icon": "ClipboardCheck",
+      "description": ""
+    },
+    "Service Category:Business Support": {
+      "name": "Business Support",
+      "title": "Business Support",
+      "slug": "business-support",
+      "app": "pwl",
+      "icon": "Headset",
+      "description": ""
     },
     "Entity:Legal Notice": {
       "__app__": "loopar"
-    },
-    "Legal Notice:pwl-privacy-notice": {
-      "name": "pwl-privacy-notice",
-      "title": "Privacy Notice",
-      "slug": "privacy-notice",
-      "app": "pwl",
-      "published": 1,
-      "effective_date": "2026-10-27",
-      "last_updated": "2026-12-06",
-      "summary": "",
-      "description": "This Privacy Notice explains how Primstone Workforce Logistics LLC (\"Primstone\", \"we\", \"us\") collects and uses personal information through this website.\r\n\r\n## Information we collect\r\n\r\n**Information you give us.** When you submit a consultation request, we collect your name, company name, business email, phone number (optional), industry, business location, the service model and services you are interested in, and the description you provide.\r\n\r\nWhen you submit an expression of interest through the Careers page, we collect your name, email, phone number, city and state, areas of interest, relevant experience, availability and, if you choose to attach it, your résumé.\r\n\r\n**Information collected automatically.** Our website uses cookies that are necessary for it to work, such as keeping a session secure. Our servers also record basic technical information (IP address, browser type and the pages requested) to operate and protect the website.\r\n\r\n## How we use your information\r\n\r\n* To review and answer your consultation request.\r\n* To review your expression of interest and contact you about suitable opportunities.\r\n* To operate, maintain and protect our website.\r\n* To comply with legal obligations.\r\n\r\n## How we share your information\r\n\r\nWe do not sell your personal information. We share it only with service providers that help us operate our website and business (for example, hosting and email providers), under obligations to protect it, or when required by law.\r\n\r\n## How long we keep your information\r\n\r\nWe keep personal information only as long as needed for the purposes described above, or as required by law.\r\n\r\n## Security\r\n\r\nWe use reasonable administrative and technical measures to protect personal information. No method of transmission or storage is completely secure.\r\n\r\n## Your choices\r\n\r\nYou may ask us to access, correct or delete the personal information you submitted through this website by writing to the email address below.\r\n\r\n## Children\r\n\r\nThis website is not directed to children under 16, and we do not knowingly collect their personal information.\r\n\r\n## Changes to this notice\r\n\r\nWe may update this notice. The date at the top shows when it was last updated.\r\n\r\n## Contact us\r\n\r\nPrimstone Workforce Logistics LLC\r\n100 Hartsfield Centre Parkway, Suite 500\r\nAtlanta, GA 30354\r\n[mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)"
     },
     "Legal Notice:pwl-terms-of-use": {
       "name": "pwl-terms-of-use",
@@ -425,81 +435,16 @@
       "summary": "",
       "description": "These Terms of Use govern your use of the website of Primstone Workforce Logistics LLC (\"Primstone\", \"we\", \"us\"). By using this website, you agree to these terms.\n\n## Use of the website\n\nYou may use this website to learn about our services and to contact us. You agree not to misuse it, interfere with its operation or attempt to access it in an unauthorized way.\n\n## Information you submit\n\nYou agree that the information you submit through our forms is accurate and that you are authorized to share it. Our handling of personal information is described in our [Privacy Notice](/legal/privacy-notice).\n\n## No offer or guarantee\n\nContent on this website is for general information. It is not an offer of services on specific terms; any services are provided under a separate written agreement. Submitting an expression of interest through the Careers page does not guarantee employment.\n\n## Intellectual property\n\nThe content of this website, including text, graphics and logos, belongs to Primstone or its licensors and may not be copied or used without permission.\n\n## Links to other websites\n\nThis website may link to websites we do not control. We are not responsible for their content or practices.\n\n## Disclaimer\n\nThis website is provided \"as is\". We do not warrant that it will be uninterrupted or error-free.\n\n## Limitation of liability\n\nTo the extent permitted by law, Primstone is not liable for damages arising from the use of, or inability to use, this website.\n\n## Governing law\n\nThese terms are governed by the laws of the State of Georgia, United States.\n\n## Changes to these terms\n\nWe may update these terms. The date at the top shows when they were last updated.\n\n## Contact us\n\nPrimstone Workforce Logistics LLC  \n100 Hartsfield Centre Parkway, Suite 500  \nAtlanta, GA 30354  \n[mgrullon@pwl.services](mailto:mgrullon@pwl.services)"
     },
-    "Service Category:Fleet Operations": {
-      "name": "Fleet Operations",
-      "title": "Fleet Operations",
-      "slug": "fleet-operations",
+    "Legal Notice:pwl-privacy-notice": {
+      "name": "pwl-privacy-notice",
+      "title": "Privacy Notice",
+      "slug": "privacy-notice",
       "app": "pwl",
-      "icon": "Bus",
-      "description": ""
-    },
-    "Service:staffing-shuttle-drivers": {
-      "name": "staffing-shuttle-drivers",
-      "title": "Shuttle Drivers",
-      "slug": "shuttle-drivers",
-      "category": "Fleet Operations",
-      "app": "pwl",
-      "published": 0,
-      "featured": 0,
-      "order": 1,
-      "tagline": "Safe, on-time loops",
-      "summary": "Licensed, background-checked drivers for shuttles, vehicle relocation and transfers between lots and branches.",
-      "description": "### What's included\n\n- CDL and non-CDL drivers, matched to your vehicles\n- Vehicle shuttling, relocation and branch-to-branch transfers\n- Pre-shift vehicle inspections and safety checklists\n- Route and schedule discipline for on-time loops\n- Customer-friendly drivers trained for airport traffic",
-      "icon": "Bus",
-      "cover_image": "[{\"name\": \"bus2.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Request Staffing",
-      "cta_url": "/contact?service=shuttle-drivers",
-      "cta_secondary_label": "See open jobs",
-      "cta_secondary_url": "/careers"
-    },
-    "Service:staffing-lot-porters-vehicle-movers": {
-      "name": "staffing-lot-porters-vehicle-movers",
-      "title": "Lot Porters & Vehicle Movers",
-      "slug": "lot-porters-vehicle-movers",
-      "category": "Fleet Operations",
-      "app": "pwl",
-      "published": 0,
-      "featured": 0,
-      "order": 2,
-      "tagline": "Cars where you need them",
-      "summary": "Porters who move, stage and return vehicles so your lot runs on time, every turn.",
-      "description": "### What's included\n\n- Staging, shuttling and returns between lots\n- Key control and damage walk-arounds\n- Fuel and EV charging runs\n- Peak-hour surge crews for holidays and events",
-      "icon": "Car",
-      "cover_image": "[{\"name\": \"sedan.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1773063250524-38ac5eebd3c5?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Request Staffing",
-      "cta_url": "/contact?service=lot-porters-vehicle-movers",
-      "cta_secondary_label": "See open jobs",
-      "cta_secondary_url": "/careers"
-    },
-    "Service Category:Vehicle Care": {
-      "name": "Vehicle Care",
-      "title": "Vehicle Care",
-      "slug": "vehicle-care",
-      "app": "pwl",
-      "icon": "Sparkles",
-      "description": ""
-    },
-    "Service:staffing-car-wash-detailing": {
-      "name": "staffing-car-wash-detailing",
-      "title": "Car Wash & Detailing",
-      "slug": "car-wash-detailing",
-      "category": "Vehicle Care",
-      "app": "pwl",
-      "published": 0,
-      "featured": 0,
-      "order": 3,
-      "tagline": "Fast turns, clean cars",
-      "summary": "Wash and detail crews that turn vehicles fast without cutting corners.",
-      "description": "### What's included\n\n- Exterior wash and interior cleaning to your checklist\n- Ready-line inspection before release\n- Productivity tracked per shift\n- Supplies and process training on day one",
-      "icon": "Sparkles",
-      "cover_image": "[{\"name\": \"wash.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Request Staffing",
-      "cta_url": "/contact?service=car-wash-detailing",
-      "cta_secondary_label": "See open jobs",
-      "cta_secondary_url": "/careers"
+      "published": 1,
+      "effective_date": "2026-10-27",
+      "last_updated": "2026-12-06",
+      "summary": "",
+      "description": "This Privacy Notice explains how Primstone Workforce Logistics LLC (\"Primstone\", \"we\", \"us\") collects and uses personal information through this website.\r\n\r\n## Information we collect\r\n\r\n**Information you give us.** When you submit a consultation request, we collect your name, company name, business email, phone number (optional), industry, business location, the service model and services you are interested in, and the description you provide.\r\n\r\nWhen you submit an expression of interest through the Careers page, we collect your name, email, phone number, city and state, areas of interest, relevant experience, availability and, if you choose to attach it, your résumé.\r\n\r\n**Information collected automatically.** Our website uses cookies that are necessary for it to work, such as keeping a session secure. Our servers also record basic technical information (IP address, browser type and the pages requested) to operate and protect the website.\r\n\r\n## How we use your information\r\n\r\n* To review and answer your consultation request.\r\n* To review your expression of interest and contact you about suitable opportunities.\r\n* To operate, maintain and protect our website.\r\n* To comply with legal obligations.\r\n\r\n## How we share your information\r\n\r\nWe do not sell your personal information. We share it only with service providers that help us operate our website and business (for example, hosting and email providers), under obligations to protect it, or when required by law.\r\n\r\n## How long we keep your information\r\n\r\nWe keep personal information only as long as needed for the purposes described above, or as required by law.\r\n\r\n## Security\r\n\r\nWe use reasonable administrative and technical measures to protect personal information. No method of transmission or storage is completely secure.\r\n\r\n## Your choices\r\n\r\nYou may ask us to access, correct or delete the personal information you submitted through this website by writing to the email address below.\r\n\r\n## Children\r\n\r\nThis website is not directed to children under 16, and we do not knowingly collect their personal information.\r\n\r\n## Changes to this notice\r\n\r\nWe may update this notice. The date at the top shows when it was last updated.\r\n\r\n## Contact us\r\n\r\nPrimstone Workforce Logistics LLC\r\n100 Hartsfield Centre Parkway, Suite 500\r\nAtlanta, GA 30354\r\n[mgrullon@pwl.services](mailto\\:mgrullon@pwl.services)"
     },
     "Service:staffing-fleet-prep-support": {
       "name": "staffing-fleet-prep-support",
@@ -521,42 +466,6 @@
       "cta_secondary_label": "See open jobs",
       "cta_secondary_url": "/careers"
     },
-    "Service Category:Facility Services": {
-      "name": "Facility Services",
-      "title": "Facility Services",
-      "slug": "facility-services",
-      "app": "pwl",
-      "icon": "SprayCan",
-      "description": ""
-    },
-    "Service:staffing-cleaning-crews": {
-      "name": "staffing-cleaning-crews",
-      "title": "Cleaning Crews",
-      "slug": "cleaning-crews",
-      "category": "Facility Services",
-      "app": "pwl",
-      "published": 0,
-      "featured": 0,
-      "order": 5,
-      "tagline": "Spotless counters and lots",
-      "summary": "Facility and terminal cleaning crews for counters, offices, break rooms and lots.",
-      "description": "### What's included\n\n- Day, night and weekend schedules\n- Restroom, counter and office cleaning\n- Lot and curb litter control\n- Supervisor walk-throughs every shift",
-      "icon": "SprayCan",
-      "cover_image": "[{\"name\": \"janitor.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1741543821138-471a53f147f2?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Request Staffing",
-      "cta_url": "/contact?service=cleaning-crews",
-      "cta_secondary_label": "See open jobs",
-      "cta_secondary_url": "/careers"
-    },
-    "Service Category:Site Management": {
-      "name": "Site Management",
-      "title": "Site Management",
-      "slug": "site-management",
-      "app": "pwl",
-      "icon": "ClipboardCheck",
-      "description": ""
-    },
     "Service:staffing-on-site-supervision": {
       "name": "staffing-on-site-supervision",
       "title": "On-Site Supervision",
@@ -574,34 +483,6 @@
       "pricing_model": "hidden",
       "cta_label": "Request Staffing",
       "cta_url": "/contact?service=on-site-supervision",
-      "cta_secondary_label": "See open jobs",
-      "cta_secondary_url": "/careers"
-    },
-    "Service Category:Business Support": {
-      "name": "Business Support",
-      "title": "Business Support",
-      "slug": "business-support",
-      "app": "pwl",
-      "icon": "Headset",
-      "description": ""
-    },
-    "Service:pwl-customer-service-call-center": {
-      "name": "pwl-customer-service-call-center",
-      "title": "Customer Service & Call Center",
-      "slug": "customer-service-call-center",
-      "category": "Business Support",
-      "app": "pwl",
-      "published": 0,
-      "featured": 0,
-      "order": 7,
-      "tagline": "Friendly voices, every channel",
-      "summary": "Counter agents and call center support for reservations, returns and customer questions.",
-      "description": "### What's included\n\n- Rental counter and customer service agents\n- Inbound and outbound call center support\n- Reservation, return and billing questions\n- Scripts, quality monitoring and daily reporting",
-      "icon": "Headset",
-      "cover_image": "[{\"name\": \"customer-service-call-center.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1626863905121-3b0c0ed7b94c?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Request Staffing",
-      "cta_url": "/contact?service=customer-service-call-center",
       "cta_secondary_label": "See open jobs",
       "cta_secondary_url": "/careers"
     },
@@ -665,6 +546,85 @@
       "cta_secondary_label": "See open jobs",
       "cta_secondary_url": "/careers"
     },
+    "Service:staffing-lot-porters-vehicle-movers": {
+      "name": "staffing-lot-porters-vehicle-movers",
+      "title": "Lot Porters & Vehicle Movers",
+      "slug": "lot-porters-vehicle-movers",
+      "category": "Fleet Operations",
+      "app": "pwl",
+      "published": 0,
+      "featured": 0,
+      "order": 2,
+      "tagline": "Cars where you need them",
+      "summary": "Porters who move, stage and return vehicles so your lot runs on time, every turn.",
+      "description": "### What's included\n\n- Staging, shuttling and returns between lots\n- Key control and damage walk-arounds\n- Fuel and EV charging runs\n- Peak-hour surge crews for holidays and events",
+      "icon": "Car",
+      "cover_image": "[{\"name\": \"sedan.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1773063250524-38ac5eebd3c5?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request Staffing",
+      "cta_url": "/contact?service=lot-porters-vehicle-movers",
+      "cta_secondary_label": "See open jobs",
+      "cta_secondary_url": "/careers"
+    },
+    "Service:staffing-car-wash-detailing": {
+      "name": "staffing-car-wash-detailing",
+      "title": "Car Wash & Detailing",
+      "slug": "car-wash-detailing",
+      "category": "Vehicle Care",
+      "app": "pwl",
+      "published": 0,
+      "featured": 0,
+      "order": 3,
+      "tagline": "Fast turns, clean cars",
+      "summary": "Wash and detail crews that turn vehicles fast without cutting corners.",
+      "description": "### What's included\n\n- Exterior wash and interior cleaning to your checklist\n- Ready-line inspection before release\n- Productivity tracked per shift\n- Supplies and process training on day one",
+      "icon": "Sparkles",
+      "cover_image": "[{\"name\": \"wash.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request Staffing",
+      "cta_url": "/contact?service=car-wash-detailing",
+      "cta_secondary_label": "See open jobs",
+      "cta_secondary_url": "/careers"
+    },
+    "Service:staffing-cleaning-crews": {
+      "name": "staffing-cleaning-crews",
+      "title": "Cleaning Crews",
+      "slug": "cleaning-crews",
+      "category": "Facility Services",
+      "app": "pwl",
+      "published": 0,
+      "featured": 0,
+      "order": 5,
+      "tagline": "Spotless counters and lots",
+      "summary": "Facility and terminal cleaning crews for counters, offices, break rooms and lots.",
+      "description": "### What's included\n\n- Day, night and weekend schedules\n- Restroom, counter and office cleaning\n- Lot and curb litter control\n- Supervisor walk-throughs every shift",
+      "icon": "SprayCan",
+      "cover_image": "[{\"name\": \"janitor.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1741543821138-471a53f147f2?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request Staffing",
+      "cta_url": "/contact?service=cleaning-crews",
+      "cta_secondary_label": "See open jobs",
+      "cta_secondary_url": "/careers"
+    },
+    "Service:pwl-logistics-dispatch-coordination": {
+      "name": "pwl-logistics-dispatch-coordination",
+      "title": "Logistics & Dispatch",
+      "slug": "logistics-dispatch-coordination",
+      "app": "pwl",
+      "published": 1,
+      "featured": 1,
+      "order": 2,
+      "tagline": "Dispatch coordination, workforce scheduling, resource allocation and workflow management.",
+      "summary": "Scheduling, dispatch coordination and workforce assignments designed to support operational flow, resource utilization and timely service execution.",
+      "description": "## Managed Workforce Solutions. Optimized Operational Performance.\n\nPrimstone delivers managed workforce and operational solutions that integrate dispatch coordination, resource planning and on-site leadership to enhance operational throughput, labor efficiency and service reliability.\n\nBy assuming responsibility for defined operational functions, our managed workforce teams enable clients to streamline daily execution and focus on their core business priorities. Complementary workforce staffing solutions provide additional capacity to meet evolving business demands.\n\n## Core Service Capabilities\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Managed Dispatch &amp; Assignment Coordination</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Movement &amp; Workflow Management</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Workforce Scheduling &amp; Resource Allocation</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">On-Site Supervision &amp; Operational Oversight</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Demand-Based Workforce Deployment</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Exception Management &amp; Performance Reporting</div></div>\n\n## Driving Commercial & Operational Value\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Operational Throughput</strong><br/>Streamline task execution and workforce coordination to minimize bottlenecks and improve workflow efficiency.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Operating Cost Efficiency</strong><br/>Align labor resources with business volumes and productivity requirements to support disciplined operating costs.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Operational Continuity</strong><br/>Maintain consistent service delivery through proactive workforce planning, coordinated execution and responsive issue resolution.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Performance Accountability</strong><br/>Monitor assignment completion, response times, labor utilization and workflow efficiency against client-defined performance objectives.</div></div>\n\n## Your Strategic Partner in Operational Efficiency\n\nPartner with Primstone to transform workforce management into a driver of operational efficiency and sustainable business performance.",
+      "icon": "Route",
+      "cover_image": "[{\"name\": \"warehouse2.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request a Business Consultation",
+      "cta_url": "/contact?service=logistics-dispatch-coordination#business-inquiry",
+      "seo_title": "Logistics & Dispatch | Primstone",
+      "seo_description": "Scheduling, dispatch coordination and workforce assignments designed to support operational flow, resource utilization and timely service execution."
+    },
     "Service:pwl-quality-control-reporting": {
       "name": "pwl-quality-control-reporting",
       "title": "Quality Control & Operational Reporting",
@@ -685,48 +645,6 @@
       "cta_secondary_label": "See open jobs",
       "cta_secondary_url": "/careers"
     },
-    "Service:pwl-fleet-support-vehicle-preparation": {
-      "name": "pwl-fleet-support-vehicle-preparation",
-      "title": "Fleet & Vehicle Operations",
-      "slug": "fleet-support-vehicle-preparation",
-      "app": "pwl",
-      "published": 1,
-      "featured": 1,
-      "order": 2,
-      "tagline": "Vehicle cleaning, preparation, staging, movement and inspection coordination.",
-      "summary": "Keep vehicles ready for the next assignment with support for preparation, cleaning, staging, and inspection coordination.",
-      "description": "From vehicle preparation to staging, Primstone helps fleets stay ready for daily demand. We provide staffing and managed teams for cleaning, readiness tasks, and inspection-related coordination.\n\nWhether you need extra hands during peak periods or a team to coordinate daily workflows, we help bring consistency to vehicle-related work.\n\n## How We Support Your Operations\n\n* Vehicle preparation and cleaning support\n* Vehicle staging and readiness coordination\n* Support for inspection-related workflows and documentation\n* Scheduling and coordination of fleet support teams\n\n## Fleet Support for Daily Demands\n\nChoose additional personnel for your existing fleet team or a Primstone-managed team with scheduling, supervision, and clear operational updates.",
-      "icon": "Car",
-      "cover_image": "[{\"name\": \"sedan.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1773063250524-38ac5eebd3c5?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Discuss Your Fleet Support Needs",
-      "cta_url": "/contact?service=fleet-support-vehicle-preparation",
-      "cta_secondary_label": "Explore All Solutions",
-      "cta_secondary_url": "/solutions",
-      "seo_title": "Fleet & Vehicle Operations | Primstone Workforce Logistics",
-      "seo_description": "Staffing and managed team support for vehicle preparation, cleaning, staging, and fleet workflow coordination."
-    },
-    "Service:pwl-logistics-dispatch-coordination": {
-      "name": "pwl-logistics-dispatch-coordination",
-      "title": "Logistics & Dispatch",
-      "slug": "logistics-dispatch-coordination",
-      "app": "pwl",
-      "published": 1,
-      "featured": 1,
-      "order": 3,
-      "tagline": "Scheduling, assignments and dispatch communication.",
-      "summary": "Coordinate schedules, assignments, and dispatch communications with flexible staffing and organized teams.",
-      "description": "Bring clarity to schedules, assignments, and dispatch communications. Primstone provides staffing and managed team support for logistics and dispatch-related operations, helping businesses respond to busy days and changing demand.\n\nFrom workforce assignments to operational handoffs, we help teams share timely updates and manage daily priorities.\n\n## How We Support Your Operations\n\n* Scheduling and workforce assignment support\n* Dispatch-related administrative coordination\n* Daily communication and operational handoffs\n* Support for routine logistics workflows and reporting\n\n## Flexible Teams. Clear Handoffs.\n\nAdd people to your existing logistics operation or let Primstone coordinate and supervise a dedicated support team.",
-      "icon": "Route",
-      "cover_image": "[{\"name\": \"warehouse2.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Discuss Your Logistics Needs",
-      "cta_url": "/contact?service=logistics-dispatch-coordination",
-      "cta_secondary_label": "Explore All Solutions",
-      "cta_secondary_url": "/solutions",
-      "seo_title": "Logistics & Dispatch | Primstone",
-      "seo_description": "Workforce and operational support for schedules, assignments, dispatch-related tasks, and daily logistics coordination."
-    },
     "Service:pwl-customer-service-administrative-support": {
       "name": "pwl-customer-service-administrative-support",
       "title": "Customer Service & Administration",
@@ -734,40 +652,17 @@
       "app": "pwl",
       "published": 1,
       "featured": 1,
-      "order": 4,
-      "tagline": "Front-line support and operational documentation.",
-      "summary": "Give customers timely assistance and lighten administrative workloads with staffing and managed teams for service, documentation, and office tasks.",
-      "description": "Make every customer interaction count while easing the administrative load. Primstone offers flexible staffing and managed teams for customer service, office support, documentation, and everyday administrative needs.\n\nWhether you are handling a busy period or need ongoing support, we help your team stay responsive and organized.\n\n## How We Support Your Operations\n\n* Customer service and front-line communication support\n* Administrative and clerical task assistance\n* Documentation, data entry, and routine record coordination\n* Scheduling, follow-up, and daily workflow support\n\n## Customer Service That Fits Your Workflow\n\nAdd staff to your existing team or choose a Primstone-managed group for coordinated customer service and administrative support.",
+      "order": 3,
+      "tagline": "Customer-facing services, administrative operations and service coordination.",
+      "summary": "Frontline customer service, administrative coordination and operational documentation that support service quality, responsiveness and business efficiency.",
+      "description": "## Elevating Customer Experience. Optimizing Administrative Performance.\n\nPrimstone delivers managed workforce and operational solutions that integrate customer-facing services, administrative operations and dedicated leadership to enhance service quality, organizational productivity and cost efficiency.\n\nBy assuming responsibility for defined service functions, we help businesses streamline administrative workflows, optimize internal resources and focus on revenue-generating activities and strategic business priorities. Complementary workforce staffing solutions provide additional capacity to meet evolving business demands.\n\n## Core Service Capabilities\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Frontline Customer &amp; Guest Services</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Customer Inquiry &amp; Service Coordination</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Administrative &amp; Back-Office Operations</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Documentation &amp; Records Management</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Scheduling &amp; Administrative Workflow Coordination</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">On-Site Supervision &amp; Service Quality Oversight</div></div>\n\n## Driving Commercial & Operational Value\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Customer Experience</strong><br/>Deliver responsive, professional and consistent customer interactions aligned with client-defined service standards.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Administrative Productivity</strong><br/>Streamline administrative workflows to improve task efficiency, documentation accuracy and resource utilization.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Operating Cost Efficiency</strong><br/>Optimize workforce utilization and reduce internal administrative and supervisory demands through managed service delivery.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Performance Accountability</strong><br/>Monitor service response times, task completion, documentation accuracy and service quality against client-defined performance objectives.</div></div>\n\n## Your Strategic Partner in Service Excellence\n\nPartner with Primstone to elevate service performance and create lasting commercial value.",
       "icon": "Headset",
       "cover_image": "[{\"name\": \"team.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1516216628859-9bccecab13ca?auto=format&fit=crop&w=1200&q=80\"}]",
       "pricing_model": "hidden",
-      "cta_label": "Discuss Your Administrative Support Needs",
-      "cta_url": "/contact?service=customer-service-administrative-support",
-      "cta_secondary_label": "Explore All Solutions",
-      "cta_secondary_url": "/solutions",
+      "cta_label": "Request a Business Consultation",
+      "cta_url": "/contact?service=customer-service-administrative-support#business-inquiry",
       "seo_title": "Customer Service & Administration | Primstone",
-      "seo_description": "Flexible staffing and managed support for customer communication, administrative tasks, and everyday office workflows."
-    },
-    "Service:pwl-site-facility-operations-support": {
-      "name": "pwl-site-facility-operations-support",
-      "title": "Site & Facility Operations",
-      "slug": "site-facility-operations-support",
-      "app": "pwl",
-      "published": 1,
-      "featured": 1,
-      "order": 5,
-      "tagline": "Site readiness, workforce coordination and daily support.",
-      "summary": "Maintain site readiness and daily task coverage with personnel and coordinated teams for facility operations.",
-      "description": "Give every site the people and coordination it needs. Primstone provides staffing and managed operational teams for everyday facility and site support.\n\nFrom routine task coverage to scheduling and activity updates, we help you manage priorities across busy work locations.\n\n## How We Support Your Operations\n\n* Personnel for general site and facility support activities\n* Site readiness and daily task coordination\n* Workforce scheduling and on-site team support\n* Communication, activity updates, and operational follow-up\n\n## Site Coverage With Clear Coordination\n\nChoose additional staff for your site team or a Primstone-managed team that brings supervision and daily coordination to routine operations.",
-      "icon": "Building2",
-      "cover_image": "[{\"name\": \"warehouse.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1586528116022-aeda1613c63d?auto=format&fit=crop&w=1200&q=80\"}]",
-      "pricing_model": "hidden",
-      "cta_label": "Discuss Your Site & Facility Needs",
-      "cta_url": "/contact?service=site-facility-operations-support",
-      "cta_secondary_label": "Explore All Solutions",
-      "cta_secondary_url": "/solutions",
-      "seo_title": "Site & Facility Operations | Primstone Workforce Logistics",
-      "seo_description": "Staffing and managed team support for routine site responsibilities, facility activities, and operational coordination."
+      "seo_description": "Frontline customer service, administrative coordination and operational documentation that support service quality, responsiveness and business efficiency."
     },
     "Service:pwl-customized-workforce-solutions": {
       "name": "pwl-customized-workforce-solutions",
@@ -776,27 +671,120 @@
       "app": "pwl",
       "published": 1,
       "featured": 1,
-      "order": 6,
-      "tagline": "Dedicated teams tailored to client requirements.",
-      "summary": "Get staffing or managed-team support built around the way your business works.",
-      "description": "Your business has its own challenges. Your workforce solution should fit them. Primstone works with you to understand your priorities and identify the right mix of staffing and managed-team support.\n\nWhether you need extra personnel, a coordinated team, or a combination, we help shape a practical approach around how your business operates.\n\n## How We Support Your Operations\n\n* Workforce needs assessment and service planning\n* Flexible staffing for daily business needs\n* Dedicated team coordination and supervision options\n* Communication and performance follow-up\n\n## An Approach Built Around You\n\nTell us what you are trying to accomplish. We will help you explore the right starting point—staffing directed by your team, a Primstone-managed team, or a combination.",
+      "order": 5,
+      "tagline": "Managed operational programs aligned with client-specific business requirements.",
+      "summary": "Customized service programs structured around client-specific operational requirements, workforce capacity, service standards and performance objectives.",
+      "description": "## Tailored Operational Solutions. Strategic Business Value.\n\nPrimstone designs and delivers customized managed workforce and operational solutions that align service delivery, resource utilization and performance management with each client's strategic business objectives.\n\nBy integrating dedicated workforce teams, operational leadership and client-specific service requirements, we assume responsibility for defined operational functions, enabling businesses to optimize operating costs, strengthen service performance and focus on growth.\n\n## Core Service Capabilities\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Customized Operational Program Design</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Integrated Workforce &amp; Resource Planning</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Managed Operational Service Delivery</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Client-Specific Workflow Integration</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Scalable Workforce &amp; Service Deployment</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Customized Performance Management &amp; Reporting</div></div>\n\n## Driving Commercial & Operational Value\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Strategic Alignment</strong><br/>Structure operational solutions around client-specific business priorities, service requirements and commercial objectives.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Financial Efficiency</strong><br/>Optimize resource allocation and service delivery to support cost-effective operations and sustainable business performance.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Business Scalability</strong><br/>Adapt service capacity and operational resources to accommodate changing demand, business expansion and evolving market conditions.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Measurable Business Performance</strong><br/>Establish defined service expectations and customized performance indicators aligned with agreed operational and financial objectives.</div></div>\n\n## Your Business. Your Objectives. Our Operational Solutions.\n\nPartner with Primstone to develop a managed operational solution aligned with your strategic vision and commercial priorities.",
       "icon": "SlidersHorizontal",
       "cover_image": "[{\"name\": \"vest.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1622612023350-b15f063eabe6?auto=format&fit=crop&w=1200&q=80\"}]",
       "pricing_model": "hidden",
-      "cta_label": "Discuss a Customized Solution",
-      "cta_url": "/contact?service=customized-workforce-solutions",
-      "cta_secondary_label": "Explore All Solutions",
-      "cta_secondary_url": "/solutions",
+      "cta_label": "Request a Business Consultation",
+      "cta_url": "/contact?service=customized-workforce-solutions#business-inquiry",
       "seo_title": "Customized Operational Services | Primstone",
-      "seo_description": "Explore flexible staffing and managed team approaches built around your business priorities and operational needs."
+      "seo_description": "Customized service programs structured around client-specific operational requirements, workforce capacity, service standards and performance objectives."
+    },
+    "Service:staffing-shuttle-drivers": {
+      "name": "staffing-shuttle-drivers",
+      "title": "Shuttle Drivers",
+      "slug": "shuttle-drivers",
+      "category": "Fleet Operations",
+      "app": "pwl",
+      "published": 0,
+      "featured": 0,
+      "order": 1,
+      "tagline": "Safe, on-time loops",
+      "summary": "Licensed, background-checked drivers for shuttles, vehicle relocation and transfers between lots and branches.",
+      "description": "### What's included\n\n- CDL and non-CDL drivers, matched to your vehicles\n- Vehicle shuttling, relocation and branch-to-branch transfers\n- Pre-shift vehicle inspections and safety checklists\n- Route and schedule discipline for on-time loops\n- Customer-friendly drivers trained for airport traffic",
+      "icon": "Bus",
+      "cover_image": "[{\"name\": \"bus2.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request Staffing",
+      "cta_url": "/contact?service=shuttle-drivers",
+      "cta_secondary_label": "See open jobs",
+      "cta_secondary_url": "/careers"
+    },
+    "Service:pwl-customer-service-call-center": {
+      "name": "pwl-customer-service-call-center",
+      "title": "Customer Service & Call Center",
+      "slug": "customer-service-call-center",
+      "category": "Business Support",
+      "app": "pwl",
+      "published": 0,
+      "featured": 0,
+      "order": 7,
+      "tagline": "Friendly voices, every channel",
+      "summary": "Counter agents and call center support for reservations, returns and customer questions.",
+      "description": "### What's included\n\n- Rental counter and customer service agents\n- Inbound and outbound call center support\n- Reservation, return and billing questions\n- Scripts, quality monitoring and daily reporting",
+      "icon": "Headset",
+      "cover_image": "[{\"name\": \"customer-service-call-center.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1626863905121-3b0c0ed7b94c?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request Staffing",
+      "cta_url": "/contact?service=customer-service-call-center",
+      "cta_secondary_label": "See open jobs",
+      "cta_secondary_url": "/careers"
+    },
+    "Service:pwl-fleet-support-vehicle-preparation": {
+      "name": "pwl-fleet-support-vehicle-preparation",
+      "title": "Fleet & Vehicle Operations",
+      "slug": "fleet-support-vehicle-preparation",
+      "app": "pwl",
+      "published": 1,
+      "featured": 1,
+      "order": 1,
+      "tagline": "Vehicle cleaning, preparation, staging, movement and inspection coordination.",
+      "summary": "Vehicle preparation, cleaning, staging, movement and inspection coordination designed to support fleet readiness, efficient turnaround and consistent service standards.",
+      "description": "## Optimizing Fleet Performance Through Managed Workforce Solutions\n\nPrimstone delivers integrated workforce and operational solutions designed to support fleet productivity, accelerate vehicle turnaround and optimize labor utilization across vehicle rental, fleet management and automotive operations.\n\nOur service delivery models combine dedicated workforce teams, on-site operational leadership under our managed-service model and flexible staffing capacity to align workforce performance with business demand and commercial objectives.\n\n## Core Service Capabilities\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Vehicle Cleaning &amp; Preparation</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Vehicle Movement &amp; Staging</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Fleet Readiness &amp; Turnaround Coordination</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Vehicle Inspection Support &amp; Documentation</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Workforce Scheduling &amp; Deployment</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">On-Site Supervision &amp; Quality Oversight</div></div>\n\n## Driving Commercial & Operational Value\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Fleet Productivity</strong><br/>Support vehicle availability and operational throughput through coordinated workforce execution.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Operating Cost Efficiency</strong><br/>Align labor utilization with fleet volumes, business demand and productivity requirements.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Management Efficiency</strong><br/>Reduce day-to-day supervisory demands through dedicated operational leadership under our managed-service model.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Performance Accountability</strong><br/>Monitor workforce productivity, vehicle turnaround, service quality and labor utilization against client-defined performance objectives.</div></div>\n\n## Your Strategic Fleet Operations Partner\n\nPartner with Primstone to align workforce performance with your fleet operations and commercial objectives.",
+      "icon": "Car",
+      "cover_image": "[{\"name\": \"sedan.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1773063250524-38ac5eebd3c5?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request a Business Consultation",
+      "cta_url": "/contact?service=fleet-support-vehicle-preparation#business-inquiry",
+      "seo_title": "Fleet & Vehicle Operations | Primstone Workforce Logistics",
+      "seo_description": "Vehicle preparation, cleaning, staging, movement and inspection coordination designed to support fleet readiness, efficient turnaround and consistent service standards."
+    },
+    "Service:pwl-site-facility-operations-support": {
+      "name": "pwl-site-facility-operations-support",
+      "title": "Site & Facility Operations",
+      "slug": "site-facility-operations-support",
+      "app": "pwl",
+      "published": 1,
+      "featured": 1,
+      "order": 4,
+      "tagline": "Site readiness, facility service coordination and operational oversight.",
+      "summary": "Dedicated workforce support for site readiness, task coordination and daily facility operations, reinforcing service continuity and consistent execution.",
+      "description": "## Managed Site Operations. Consistent Service Excellence.\n\nPrimstone delivers managed workforce and operational solutions that integrate dedicated site teams, on-site leadership and structured service oversight to strengthen facility readiness, workforce productivity and operational reliability.\n\nBy assuming responsibility for defined site functions, we help businesses simplify daily management, optimize operating resources and maintain consistent service standards. Complementary workforce staffing solutions provide additional capacity to accommodate changing operational demands.\n\n## Core Service Capabilities\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Site Readiness &amp; Operational Support</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Daily Facility Service Coordination</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Workforce Scheduling &amp; Shift Management</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">On-Site Supervision &amp; Task Oversight</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Site Service Standards &amp; Quality Monitoring</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card)); font-weight: 600;\">Operational Issue Resolution &amp; Reporting</div></div>\n\n## Driving Commercial & Operational Value\n\n<div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px;\"><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Site Readiness</strong><br/>Maintain organized, service-ready operating environments aligned with business requirements.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Operating Cost Efficiency</strong><br/>Align workforce resources and service activities with site demands to support disciplined labor expenditure.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Management Efficiency</strong><br/>Simplify daily site management through a single point of operational accountability, dedicated supervision and coordinated service execution.</div><div style=\"border: 1px solid hsl(var(--border)); border-radius: 12px; padding: 14px 16px; background: hsl(var(--card));\"><strong>Performance Accountability</strong><br/>Monitor site readiness, task completion, service quality and issue resolution against client-defined performance objectives.</div></div>\n\n## Your Strategic Partner in Site Performance\n\nPartner with Primstone to strengthen the reliability, efficiency and performance of your operating environments.",
+      "icon": "Building2",
+      "cover_image": "[{\"name\": \"warehouse.jpg\", \"type\": \"image\", \"src\": \"https://images.unsplash.com/photo-1586528116022-aeda1613c63d?auto=format&fit=crop&w=1200&q=80\"}]",
+      "pricing_model": "hidden",
+      "cta_label": "Request a Business Consultation",
+      "cta_url": "/contact?service=site-facility-operations-support#business-inquiry",
+      "seo_title": "Site & Facility Operations | Primstone Workforce Logistics",
+      "seo_description": "Dedicated workforce support for site readiness, task coordination and daily facility operations, reinforcing service continuity and consistent execution."
+    },
+    "Entity:Announcement": {
+      "__app__": "loopar"
+    },
+    "Announcement:pwl-ownership": {
+      "name": "pwl-ownership",
+      "headline": "WOMAN-OWNED | MINORITY-OWNED",
+      "message": "Managed Workforce | Operational Solutions | Performance Accountability",
+      "link_label": "",
+      "link_url": "",
+      "app": "pwl",
+      "published": 1,
+      "starts_on": null,
+      "ends_on": null,
+      "variant": "primary",
+      "priority": 0,
+      "dismissible": 0
     }
   },
   "postInstaller": {
     "App:pwl": "link",
-    "Entity:Capability Statement": "link",
-    "Entity:Capability Statement Model": "link",
-    "Capability Statement:pwl-capability-statement": "link",
     "Entity:Capability Statement Contact": "link",
+    "Entity:Capability Statement Model": "link",
+    "Entity:Capability Statement": "link",
+    "Capability Statement:pwl-capability-statement": "link",
     "Role:Pwl Manager": "link",
     "Role:Pwl User": "link"
   }

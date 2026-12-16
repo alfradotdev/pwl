@@ -22,7 +22,6 @@ const TINT = '#E7F0E3';
 const INK = '#1f2a25';
 const MUTED = '#55625b';
 
-const NUMBERS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'];
 
 // Business registration lines, in order: [field, label].
 const REGISTRATION = [
@@ -103,7 +102,6 @@ function Statement() {
   const models = st.models || [];
   const contacts = st.contacts || [];
   const companyName = company.company_name || company.legal_name || '';
-  const shortName = companyName.split(/\s+/)[0] || '';
 
   return (
     <div>
@@ -146,7 +144,7 @@ function Statement() {
           {st.overview && <p>{st.overview}</p>}
 
           {models.length > 0 && (
-            <Block title={`${NUMBERS[models.length] || models.length} Flexible Service Model${models.length > 1 ? 's' : ''}`}>
+            <Block title="Service Delivery Models">
               <div style={{ display: 'grid', gap: '5pt' }}>
                 {models.map((m) => <p key={m.title}><strong>{m.title}</strong>{m.description && <> — {m.description}</>}</p>)}
               </div>
@@ -214,23 +212,21 @@ function Statement() {
             </Block>
           )}
 
-          {(contacts.length > 0 || address || website) && (
-            <Block title={shortName ? `Connect with ${shortName}` : 'Contact'} style={{ marginTop: 'auto' }}>
+          {(contacts.length > 0 || website) && (
+            <Block title="Connect with Our Leadership" style={{ marginTop: 'auto' }}>
               {contacts.length > 0 && (
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.22in' }}>
                   {contacts.map((c) => (
                     <div key={c.name}>
                       <p style={{ fontWeight: 700 }}>{c.name}{c.title && <> | {c.title}</>}</p>
-                      <p>{[c.email, c.phone].filter(Boolean).join(' • ')}</p>
+                      <p>{c.email && <a href={`mailto:${c.email}`}>{c.email}</a>}{c.email && c.phone && ' • '}{c.phone}</p>
                     </div>
                   ))}
                 </div>
               )}
-              {(address || website) && (
-                <p style={{ marginTop: '3pt' }}>
-                  {address}{address && website && <>&nbsp;|&nbsp;</>}{website && <strong>{website}</strong>}
-                </p>
-              )}
+              <p style={{ marginTop: '3pt' }}>
+                {website && <><strong><a href={`https://${String(website).replace(/^https?:\/\//, '')}`}>{String(website).replace(/^https?:\/\//, '')}</a></strong>&nbsp;|&nbsp;</>}Serving Metro Atlanta
+              </p>
             </Block>
           )}
 

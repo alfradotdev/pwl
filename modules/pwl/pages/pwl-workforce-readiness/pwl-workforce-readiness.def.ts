@@ -9,7 +9,7 @@ export default defineEntity({
       node: "29c74fbf7",
       element: BANNER,
       data: {
-        text: "Workforce Readiness & Operational Preparation",
+        text: "Workforce Readiness & Deployment Standards",
         class: "bg-black/20 min-h-[50vh]",
         background_image: [
           {
@@ -43,7 +43,7 @@ export default defineEntity({
               node: "cf45b38db",
               element: HEADING,
               data: {
-                text: "Workforce Readiness & Operational Preparation",
+                text: "Workforce Readiness & Deployment Standards",
                 class: "mb-4 font-bold !text-white text-center",
                 level: "h1",
                 size: "display",
@@ -53,8 +53,8 @@ export default defineEntity({
               node: "ef1317038",
               element: PARAGRAPH,
               data: {
-                text: "Great service starts with a prepared team.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
+                text: "Qualified Personnel. Professional Standards. Operational Reliability.",
+                class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] max-w-3xl mx-auto mb-4 text-center",
               },
             },
           ],
@@ -75,7 +75,7 @@ export default defineEntity({
               node: "a76920aa3",
               element: PARAGRAPH,
               data: {
-                text: "Primstone helps personnel understand their assignments, workplace expectations, communication practices, and the importance of professional conduct.",
+                text: "Workforce readiness is integral to operational performance. At Primstone, personnel selection, professional preparation and deployment standards are aligned with the specific demands of each client's operating environment.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
@@ -83,7 +83,15 @@ export default defineEntity({
               node: "cc0ac4c7c",
               element: PARAGRAPH,
               data: {
-                text: "For managed teams, we also prepare supervisors and align day-to-day workflows so teams can start with clarity and stay coordinated.",
+                text: "Our approach emphasizes role-specific qualifications, workplace safety, professional conduct and adherence to client-defined operating procedures, supporting workforce reliability, service consistency and operational continuity.",
+                class: "text-muted-foreground text-lg mb-4",
+              },
+            },
+            {
+              node: "41bb3e1e1",
+              element: PARAGRAPH,
+              data: {
+                text: "Across our Managed Workforce & Operational Solutions and Workforce Staffing Solutions, we apply structured workforce readiness standards that reinforce individual responsibility, service quality and performance accountability.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
@@ -102,9 +110,31 @@ export default defineEntity({
           data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
           elements: [
             {
+              node: "1bddc6d84",
+              element: DIV,
+              data: {
+                tag: "div",
+                class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
+                text: "WORKFORCE PREPARATION",
+              },
+            },
+            {
               node: "f2f81056a",
               element: HEADING,
-              data: { text: "Our Training Approach", class: "mb-4 font-bold", level: "h2", size: "display" },
+              data: {
+                text: "Workforce Preparation & Training Standards",
+                class: "mb-4 font-bold",
+                level: "h2",
+                size: "display",
+              },
+            },
+            {
+              node: "b45301ff6",
+              element: PARAGRAPH,
+              data: {
+                text: "Primstone's workforce preparation framework establishes the knowledge, skills and professional standards necessary for consistent performance across diverse operating environments.",
+                class: "text-muted-foreground text-lg mb-4",
+              },
             },
           ],
         },
@@ -129,7 +159,7 @@ export default defineEntity({
                     backdrop_blur: false,
                     padding: "none",
                     rounded: "none",
-                    label: "Role & Assignment Preparation panel",
+                    label: "Role-Specific Workforce Preparation panel",
                     class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                   },
                   elements: [
@@ -138,12 +168,12 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "UserCheck",
-                        text: "An understanding of assigned responsibilities, job expectations, and the requirements of the work to be performed.",
+                        text: "Align personnel qualifications, practical skills and assignment-specific training with the technical and operational demands of each role.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
                         icon_size: "md",
-                        title: "Role & Assignment Preparation",
+                        title: "Role-Specific Workforce Preparation",
                       },
                     },
                   ],
@@ -166,7 +196,7 @@ export default defineEntity({
                     backdrop_blur: false,
                     padding: "none",
                     rounded: "none",
-                    label: "Client Procedures & Standards panel",
+                    label: "Client-Specific Operational Standards panel",
                     class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                   },
                   elements: [
@@ -175,12 +205,12 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "BookOpenCheck",
-                        text: "Familiarization with relevant client-provided procedures, workplace guidelines, and operational instructions.",
+                        text: "Integrate client-defined workflows, operating procedures, quality requirements and site protocols into workforce preparation.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
                         icon_size: "md",
-                        title: "Client Procedures & Standards",
+                        title: "Client-Specific Operational Standards",
                       },
                     },
                   ],
@@ -203,7 +233,7 @@ export default defineEntity({
                     backdrop_blur: false,
                     padding: "none",
                     rounded: "none",
-                    label: "Communication & Reporting panel",
+                    label: "Communication & Escalation Protocols panel",
                     class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                   },
                   elements: [
@@ -212,12 +242,12 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "MessagesSquare",
-                        text: "Preparation around designated communication channels, reporting responsibilities, and escalation procedures.",
+                        text: "Establish clear reporting responsibilities, communication channels and escalation procedures to support timely issue resolution and operational coordination.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
                         icon_size: "md",
-                        title: "Communication & Reporting",
+                        title: "Communication & Escalation Protocols",
                       },
                     },
                   ],
@@ -247,7 +277,7 @@ export default defineEntity({
                     backdrop_blur: false,
                     padding: "none",
                     rounded: "none",
-                    label: "Safety & Operational Awareness panel",
+                    label: "Workplace Safety & Compliance panel",
                     class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                   },
                   elements: [
@@ -256,12 +286,12 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "HardHat",
-                        text: "Incorporation of relevant safety expectations and operational considerations associated with the assignment.",
+                        text: "Reinforce safe work practices, hazard recognition, incident reporting and adherence to applicable regulatory and site-specific requirements.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
                         icon_size: "md",
-                        title: "Safety & Operational Awareness",
+                        title: "Workplace Safety & Compliance",
                       },
                     },
                   ],
@@ -284,7 +314,7 @@ export default defineEntity({
                     backdrop_blur: false,
                     padding: "none",
                     rounded: "none",
-                    label: "Professional Conduct panel",
+                    label: "Professional Conduct & Service Excellence panel",
                     class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                   },
                   elements: [
@@ -293,12 +323,12 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "Briefcase",
-                        text: "An emphasis on workplace professionalism, accountability, communication, and appropriate client interaction.",
+                        text: "Uphold standards of professionalism, punctuality, workplace integrity, respectful interactions and customer service excellence.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
                         icon_size: "md",
-                        title: "Professional Conduct",
+                        title: "Professional Conduct & Service Excellence",
                       },
                     },
                   ],
@@ -321,7 +351,7 @@ export default defineEntity({
                     backdrop_blur: false,
                     padding: "none",
                     rounded: "none",
-                    label: "Ongoing Adaptation panel",
+                    label: "Continuous Workforce Development panel",
                     class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                   },
                   elements: [
@@ -330,12 +360,12 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         icon: "RefreshCw",
-                        text: "Training content may be adjusted as assignment requirements, client procedures, and operating conditions evolve.",
+                        text: "Strengthen workforce capabilities through performance feedback, targeted skills development and ongoing training aligned with evolving business needs.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
                         icon_size: "md",
-                        title: "Ongoing Adaptation",
+                        title: "Continuous Workforce Development",
                       },
                     },
                   ],
@@ -352,85 +382,51 @@ export default defineEntity({
       data: { label: "ManagedTeams", class: "py-16 px-4" },
       elements: [
         {
-          node: "93ad69172",
+          node: "19a6e6943",
           element: TEXT_BLOCK,
-          data: { class: "max-w-3xl mx-auto" },
+          data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
           elements: [
             {
-              node: "0c50bad68",
+              node: "ec0129259",
               element: DIV,
               data: {
                 tag: "div",
                 class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
-                text: "MANAGED TEAMS",
+                text: "MANAGED WORKFORCE LEADERSHIP",
               },
             },
             {
-              node: "22c55f45f",
+              node: "3b22b7e04",
               element: HEADING,
               data: {
-                text: "Preparing for Managed Operational Delivery",
+                text: "On-Site Leadership. Accountable Operations.",
                 class: "mb-4 font-bold",
                 level: "h2",
                 size: "display",
               },
             },
             {
-              node: "e2993be3d",
+              node: "357e312d2",
               element: PARAGRAPH,
               data: {
-                text: "For Primstone-managed teams, we focus on clear roles, supervisor readiness, daily workflows, communication, and performance follow-up—so everyone understands how the work gets done.",
+                text: "Through our Managed Workforce & Operational Solutions, Primstone integrates on-site leadership, labor management and quality oversight to support workforce productivity, cost efficiency and consistent service delivery—allowing clients to focus on their core business priorities.",
                 class: "text-muted-foreground text-lg mb-4",
               },
             },
           ],
         },
-      ],
-    },
-    {
-      node: "576dac69e",
-      element: SECTION,
-      data: { label: "ServiceArea", class: "py-16 px-4 bg-secondary/25" },
-      elements: [
         {
-          node: "c75e15974",
+          node: "5070d9f00",
           element: ROW,
-          data: { layout: "[55,45]", spacing: 4, class: "max-w-6xl mx-auto items-center" },
+          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
           elements: [
             {
-              node: "1f1cc144e",
+              node: "ec5856b2d",
               element: COL,
               data: {},
               elements: [
                 {
-                  node: "a14fba0fe",
-                  element: TEXT_BLOCK,
-                  data: {},
-                  elements: [
-                    {
-                      node: "937546ec7",
-                      element: HEADING,
-                      data: { text: "Service Area", class: "mb-4 font-bold", level: "h2", size: "display" },
-                    },
-                    {
-                      node: "b54753a2b",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Primstone focuses on Atlanta and surrounding areas, with service opportunities throughout Georgia depending on client requirements, workforce availability, and operational capacity.",
-                        class: "text-muted-foreground text-lg mb-4",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "84abf869c",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "3f8f7a609",
+                  node: "fbaa77466",
                   element: PANEL,
                   data: {
                     bg_color: "none",
@@ -440,21 +436,95 @@ export default defineEntity({
                     backdrop_blur: false,
                     padding: "none",
                     rounded: "none",
-                    label: "Atlanta, Georgia panel",
+                    label: "Operational Control panel",
                     class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                   },
                   elements: [
                     {
-                      node: "60416a070",
+                      node: "a5c984913",
                       element: FEATURE_CARD,
                       data: {
-                        icon: "MapPin",
-                        text: "100 Hartsfield Centre Parkway, Suite 500, Atlanta, GA 30354",
+                        title: "Operational Control",
+                        text: "Coordinated workforce teams and disciplined daily execution.",
                         class: "text-left",
                         variant: "plain",
                         align: "start",
                         icon_size: "md",
-                        title: "Atlanta, Georgia",
+                        icon: "Settings",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "96ea9328d",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "6f50559e6",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Labor Efficiency panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "4a534b9b5",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Labor Efficiency",
+                        text: "Effective workforce utilization aligned with business demand.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "Gauge",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "74e13cadb",
+              element: COL,
+              data: {},
+              elements: [
+                {
+                  node: "3e41c4d7e",
+                  element: PANEL,
+                  data: {
+                    bg_color: "none",
+                    border_color: "none",
+                    hoverable: false,
+                    focusable: false,
+                    backdrop_blur: false,
+                    padding: "none",
+                    rounded: "none",
+                    label: "Service Accountability panel",
+                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                  },
+                  elements: [
+                    {
+                      node: "8f4e1e7d3",
+                      element: FEATURE_CARD,
+                      data: {
+                        title: "Service Accountability",
+                        text: "Quality oversight, performance monitoring and responsive management.",
+                        class: "text-left",
+                        variant: "plain",
+                        align: "start",
+                        icon_size: "md",
+                        icon: "BadgeCheck",
                       },
                     },
                   ],
@@ -466,44 +536,92 @@ export default defineEntity({
       ],
     },
     {
-      node: "709591881",
+      node: "12785b230",
       element: SECTION,
-      data: { label: "Discuss", class: "py-16 px-4" },
+      data: { label: "FinalCta", class: "py-20 px-4 bg-secondary/25" },
       elements: [
         {
-          node: "21d75d248",
-          element: TEXT_BLOCK,
-          data: { class: "text-center mb-10 max-w-3xl mx-auto [&_*]:!text-center [&_p]:!text-lg" },
+          node: "a9a32aac5",
+          element: PANEL,
+          data: {
+            label: "FinalPanel",
+            class: "max-w-5xl mx-auto rounded-2xl shadow-xl text-center p-10 md:p-12 bg-[#164A36] text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-center [&_p]:!text-lg",
+            variant: "glass",
+            rounded: "none",
+            padding: "none",
+            bg_color: "none",
+            backdrop_blur: false,
+            border_color: "none",
+            hoverable: false,
+            focusable: false,
+          },
           elements: [
             {
-              node: "372736611",
-              element: PARAGRAPH,
+              node: "0ff1688b3",
+              element: DIV,
               data: {
-                text: "Let’s talk about the roles, procedures, and preparation that matter to your operation.",
-                class: "text-muted-foreground text-lg mb-4",
+                tag: "div",
+                class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
+                text: "COMMERCIAL PARTNERSHIPS",
               },
             },
-          ],
-        },
-        {
-          node: "5a1df28c4",
-          element: ROW,
-          data: { class: "w-full max-w-sm mx-auto gap-4 justify-center", layout: "[100]", spacing: 2 },
-          elements: [
             {
-              node: "2385b0b1f",
-              element: COL,
-              data: { class: "text-center" },
+              node: "8c30dff86",
+              element: HEADING,
+              data: {
+                text: "Workforce Solutions Aligned with Your Business",
+                class: "mb-4 font-bold !text-white text-center",
+                level: "h2",
+                size: "display",
+              },
+            },
+            {
+              node: "9c9b700b2",
+              element: PARAGRAPH,
+              data: {
+                text: "Serving the Metro Atlanta market, Primstone delivers workforce and operational solutions aligned with your business requirements, service standards and performance objectives.",
+                class: "text-lg mb-4 max-w-2xl mx-auto",
+              },
+            },
+            {
+              node: "619b66181",
+              element: PARAGRAPH,
+              data: {
+                text: "Connect with our executive leadership team to discuss your operational needs and commercial partnership opportunities.",
+                class: "text-lg mb-6 max-w-2xl mx-auto",
+              },
+            },
+            {
+              node: "89d8ea683",
+              element: ROW,
+              data: { layout: "[100]", spacing: 4, class: "w-full max-w-md mx-auto mt-2 gap-4 justify-center" },
               elements: [
                 {
-                  node: "5638b12bd",
-                  element: LINK,
-                  data: {
-                    label: "Request a Business Consultation",
-                    to: "/contact",
-                    variant: "primary",
-                    class: "inline-block w-full text-center bg-primary text-primary-foreground hover:bg-primary/90 px-6 py-3 rounded-lg font-semibold",
-                  },
+                  node: "f3281e4e2",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "5638b12bd",
+                      element: LINK,
+                      data: {
+                        label: "Request a Business Consultation",
+                        to: "/contact#business-inquiry",
+                        variant: "secondary",
+                        class: "inline-block w-full text-center bg-background text-primary hover:bg-background/90 px-6 py-3 rounded-lg font-semibold",
+                      },
+                    },
+                    {
+                      node: "9b85b1932",
+                      element: LINK,
+                      data: {
+                        label: "Download Our Corporate Capability Statement",
+                        to: "/capability-statement",
+                        variant: "ghost",
+                        class: "inline-block w-full text-center border border-white/60 !text-white hover:bg-white/10 px-6 py-3 rounded-lg font-semibold mt-3",
+                      },
+                    },
+                  ],
                 },
               ],
             },
@@ -513,5 +631,5 @@ export default defineEntity({
     },
   ],
   __ENTITY__: "Page Builder",
-  seo: "{\"title\":\"Workforce Readiness & Team Preparation | Primstone\",\"description\":\"See how Primstone approaches workforce preparation, communication, professional conduct, and readiness for staffing and managed team assignments.\"}",
+  seo: "{\"title\":\"Workforce Readiness & Deployment Standards | Primstone\",\"description\":\"Role-specific preparation, workplace safety, professional conduct and client-defined operating standards that support workforce reliability and service consistency.\"}",
 });
