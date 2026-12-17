@@ -2,8 +2,9 @@
 export default defineEntity({
   name: "Pwl Services",
   module: "pwl",
-  enable_history: "0",
-  enable_comments: "0",
+  enable_history: 0,
+  enable_comments: 0,
+  share_accept: "",
   doc_structure: [
     {
       node: "b970f337a",
@@ -20,7 +21,6 @@ export default defineEntity({
         ],
         background_color: "{\"r\":0,\"g\":0,\"b\":0,\"a\":0.45}",
         background_blend_mode: "Multiply",
-        full_height: 0,
       },
       elements: [
         {
@@ -34,7 +34,6 @@ export default defineEntity({
               node: "7b5ce28a0",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
                 text: "SOLUTIONS",
               },
@@ -53,7 +52,6 @@ export default defineEntity({
               node: "2839c5407",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] max-w-3xl mx-auto mb-4 text-center",
                 text: "Strategic Workforce Management. Accountable Operational Execution.",
               },
@@ -100,7 +98,6 @@ export default defineEntity({
               node: "2c761b7ae",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
                 text: "SERVICE DELIVERY MODELS",
               },
@@ -169,7 +166,6 @@ export default defineEntity({
                       node: "e57a68e45",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-lg font-semibold mb-3",
                         text: "Dedicated Teams. Managed Operations. Measurable Accountability.",
                       },
@@ -194,7 +190,6 @@ export default defineEntity({
                       node: "66c7f0361",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Service Capabilities",
                       },
@@ -217,12 +212,12 @@ export default defineEntity({
                     {
                       node: "62bc6ba31",
                       element: DIV,
-                      data: { tag: "div", class: "mt-4 rounded-lg border-l-4 border-primary bg-primary/5 p-4" },
+                      data: { class: "mt-4 rounded-lg border-l-4 border-primary bg-primary/5 p-4" },
                       elements: [
                         {
                           node: "59f5fbeb9",
                           element: DIV,
-                          data: { tag: "div", class: "font-semibold mb-1", text: "Operational Accountability" },
+                          data: { class: "font-semibold mb-1", text: "Operational Accountability" },
                         },
                         {
                           node: "4d3c60faa",
@@ -241,7 +236,7 @@ export default defineEntity({
             {
               node: "b57c2295d",
               element: COL,
-              data: { animation: "fade-up", animation_delay: "0" },
+              data: { animation: "fade-up" },
               elements: [
                 {
                   node: "ce77e6c6e",
@@ -273,7 +268,6 @@ export default defineEntity({
                       node: "20e4cfe6b",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-lg font-semibold mb-3",
                         text: "Qualified Personnel. Flexible Capacity. Reliable Workforce Coverage.",
                       },
@@ -298,7 +292,6 @@ export default defineEntity({
                       node: "816ecbb2a",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Service Capabilities",
                       },
@@ -321,12 +314,12 @@ export default defineEntity({
                     {
                       node: "ea632e1cd",
                       element: DIV,
-                      data: { tag: "div", class: "mt-4 rounded-lg border-l-4 border-primary bg-primary/5 p-4" },
+                      data: { class: "mt-4 rounded-lg border-l-4 border-primary bg-primary/5 p-4" },
                       elements: [
                         {
                           node: "1d54ab757",
                           element: DIV,
-                          data: { tag: "div", class: "font-semibold mb-1", text: "Workforce Accountability" },
+                          data: { class: "font-semibold mb-1", text: "Workforce Accountability" },
                         },
                         {
                           node: "b0f269bfa",
@@ -421,7 +414,6 @@ export default defineEntity({
                       node: "fac4f0b25",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-lg font-semibold mb-3",
                         text: "Fleet Readiness. Efficient Turnaround. Service Consistency.",
                       },
@@ -438,7 +430,6 @@ export default defineEntity({
                       node: "43948546c",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Capabilities",
                       },
@@ -515,7 +506,6 @@ export default defineEntity({
                       node: "6430d8c6d",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-lg font-semibold mb-3",
                         text: "Coordinated Workflows. Efficient Resource Utilization.",
                       },
@@ -532,7 +522,6 @@ export default defineEntity({
                       node: "5c0cd1d53",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Capabilities",
                       },
@@ -615,11 +604,7 @@ export default defineEntity({
                     {
                       node: "721896e69",
                       element: DIV,
-                      data: {
-                        tag: "div",
-                        class: "text-lg font-semibold mb-3",
-                        text: "Service Excellence. Administrative Efficiency.",
-                      },
+                      data: { class: "text-lg font-semibold mb-3", text: "Service Excellence. Administrative Efficiency." },
                     },
                     {
                       node: "a7bf8cb83",
@@ -633,7 +618,6 @@ export default defineEntity({
                       node: "7004d801c",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Capabilities",
                       },
@@ -709,11 +693,7 @@ export default defineEntity({
                     {
                       node: "9cd5cd7f4",
                       element: DIV,
-                      data: {
-                        tag: "div",
-                        class: "text-lg font-semibold mb-3",
-                        text: "Site Readiness. Reliable Daily Execution.",
-                      },
+                      data: { class: "text-lg font-semibold mb-3", text: "Site Readiness. Reliable Daily Execution." },
                     },
                     {
                       node: "92307ba41",
@@ -727,7 +707,6 @@ export default defineEntity({
                       node: "4b7c9b4b9",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Capabilities",
                       },
@@ -811,7 +790,6 @@ export default defineEntity({
                       node: "6e6c547af",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-lg font-semibold mb-3",
                         text: "Tailored Service Programs. Defined Business Outcomes.",
                       },
@@ -828,7 +806,6 @@ export default defineEntity({
                       node: "ffbb7aa67",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Capabilities",
                       },
@@ -904,11 +881,7 @@ export default defineEntity({
                     {
                       node: "1494a4df1",
                       element: DIV,
-                      data: {
-                        tag: "div",
-                        class: "text-lg font-semibold mb-3",
-                        text: "Qualified Personnel. Flexible Workforce Capacity.",
-                      },
+                      data: { class: "text-lg font-semibold mb-3", text: "Qualified Personnel. Flexible Workforce Capacity." },
                     },
                     {
                       node: "c2b85caae",
@@ -922,7 +895,6 @@ export default defineEntity({
                       node: "a03471350",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Core Capabilities",
                       },
@@ -971,11 +943,7 @@ export default defineEntity({
             {
               node: "7676c2e02",
               element: DIV,
-              data: {
-                tag: "div",
-                class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
-                text: "HOW WE WORK",
-              },
+              data: { class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2", text: "HOW WE WORK" },
             },
             {
               node: "378b35a92",
@@ -986,7 +954,6 @@ export default defineEntity({
               node: "42121ac1d",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-lg font-semibold mb-3",
                 text: "Structured Implementation. Disciplined Execution. Continuous Improvement.",
               },
@@ -1039,7 +1006,7 @@ export default defineEntity({
                     {
                       node: "a19657f48",
                       element: DIV,
-                      data: { tag: "div", class: "text-lg font-semibold mb-3", text: "Operational Assessment & Service Design" },
+                      data: { class: "text-lg font-semibold mb-3", text: "Operational Assessment & Service Design" },
                     },
                     {
                       node: "44d910614",
@@ -1053,7 +1020,6 @@ export default defineEntity({
                       node: "281a6dde3",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Key Activities",
                       },
@@ -1103,11 +1069,7 @@ export default defineEntity({
                     {
                       node: "47765ad77",
                       element: DIV,
-                      data: {
-                        tag: "div",
-                        class: "text-lg font-semibold mb-3",
-                        text: "Workforce Readiness & Service Implementation",
-                      },
+                      data: { class: "text-lg font-semibold mb-3", text: "Workforce Readiness & Service Implementation" },
                     },
                     {
                       node: "2dbc0b362",
@@ -1121,7 +1083,6 @@ export default defineEntity({
                       node: "2daedc279",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Key Activities",
                       },
@@ -1178,11 +1139,7 @@ export default defineEntity({
                     {
                       node: "ebeab10c2",
                       element: DIV,
-                      data: {
-                        tag: "div",
-                        class: "text-lg font-semibold mb-3",
-                        text: "Service Delivery & Operational Management",
-                      },
+                      data: { class: "text-lg font-semibold mb-3", text: "Service Delivery & Operational Management" },
                     },
                     {
                       node: "9262c4845",
@@ -1196,7 +1153,6 @@ export default defineEntity({
                       node: "3816353c7",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Key Activities",
                       },
@@ -1250,11 +1206,7 @@ export default defineEntity({
                     {
                       node: "6ad1524b8",
                       element: DIV,
-                      data: {
-                        tag: "div",
-                        class: "text-lg font-semibold mb-3",
-                        text: "Performance Management & Continuous Improvement",
-                      },
+                      data: { class: "text-lg font-semibold mb-3", text: "Performance Management & Continuous Improvement" },
                     },
                     {
                       node: "4aeaa9523",
@@ -1276,7 +1228,6 @@ export default defineEntity({
                       node: "d4fd62ee5",
                       element: DIV,
                       data: {
-                        tag: "div",
                         class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
                         text: "Key Activities",
                       },
@@ -1315,7 +1266,6 @@ export default defineEntity({
               node: "b287abbb4",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
                 text: "MANAGEMENT & ACCOUNTABILITY",
               },
@@ -1378,7 +1328,7 @@ export default defineEntity({
                     {
                       node: "84e59c093",
                       element: DIV,
-                      data: { tag: "div", class: "text-lg font-semibold mb-3", text: "Primstone-Led Operational Management" },
+                      data: { class: "text-lg font-semibold mb-3", text: "Primstone-Led Operational Management" },
                     },
                     {
                       node: "298086757",
@@ -1428,7 +1378,7 @@ export default defineEntity({
                     {
                       node: "6b2852800",
                       element: DIV,
-                      data: { tag: "div", class: "text-lg font-semibold mb-3", text: "Client-Led Operational Management" },
+                      data: { class: "text-lg font-semibold mb-3", text: "Client-Led Operational Management" },
                     },
                     {
                       node: "a8b1b0cb7",
@@ -1499,9 +1449,9 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         title: "Defined Service & Performance Standards",
-                        text: "",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "wrap",
                         align: "start",
                         icon_size: "md",
                         icon: "Target",
@@ -1536,9 +1486,9 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         title: "Proactive Client Communication",
-                        text: "",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "wrap",
                         align: "start",
                         icon_size: "md",
                         icon: "MessagesSquare",
@@ -1573,9 +1523,9 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         title: "Transparent Performance Reporting",
-                        text: "",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "wrap",
                         align: "start",
                         icon_size: "md",
                         icon: "ChartColumn",
@@ -1617,9 +1567,9 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         title: "Workforce Reliability & Professionalism",
-                        text: "",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "wrap",
                         align: "start",
                         icon_size: "md",
                         icon: "UserCheck",
@@ -1654,9 +1604,9 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         title: "Service Quality & Accountability",
-                        text: "",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "wrap",
                         align: "start",
                         icon_size: "md",
                         icon: "BadgeCheck",
@@ -1691,9 +1641,9 @@ export default defineEntity({
                       element: FEATURE_CARD,
                       data: {
                         title: "Continuous Performance Improvement",
-                        text: "",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "wrap",
                         align: "start",
                         icon_size: "md",
                         icon: "TrendingUp",
@@ -1765,7 +1715,6 @@ export default defineEntity({
               node: "f9a40da92",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-primary uppercase tracking-wider text-sm font-semibold mb-2",
                 text: "CLIENT DASHBOARD",
               },
@@ -1784,7 +1733,6 @@ export default defineEntity({
               node: "1a16afa31",
               element: DIV,
               data: {
-                tag: "div",
                 class: "text-lg font-semibold mb-3",
                 text: "Integrated Technology. Actionable Insights. Measurable Accountability.",
               },
@@ -1852,8 +1800,9 @@ export default defineEntity({
                         text: "Verify workforce attendance at designated work locations, reinforcing labor accountability, accurate attendance reporting and effective workforce oversight.",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "inline",
                         align: "start",
-                        icon_size: "md",
+                        icon_size: "lg",
                         icon: "MapPin",
                       },
                     },
@@ -1889,8 +1838,9 @@ export default defineEntity({
                         text: "Monitor staffing coverage, workforce assignments and deployment against scheduled requirements to identify coverage gaps and support efficient resource utilization.",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "inline",
                         align: "start",
-                        icon_size: "md",
+                        icon_size: "lg",
                         icon: "Users",
                       },
                     },
@@ -1926,8 +1876,9 @@ export default defineEntity({
                         text: "Track client-defined performance indicators against agreed service standards, supporting measurable accountability and timely management decisions.",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "inline",
                         align: "start",
-                        icon_size: "md",
+                        icon_size: "lg",
                         icon: "Gauge",
                       },
                     },
@@ -1970,8 +1921,9 @@ export default defineEntity({
                         text: "Monitor service activity and operational performance to identify emerging service delivery issues, reinforce quality standards and support operational continuity.",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "inline",
                         align: "start",
-                        icon_size: "md",
+                        icon_size: "lg",
                         icon: "Eye",
                       },
                     },
@@ -2007,8 +1959,9 @@ export default defineEntity({
                         text: "Access structured performance data to evaluate trends, identify improvement opportunities and support informed operational and financial decisions.",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "inline",
                         align: "start",
-                        icon_size: "md",
+                        icon_size: "lg",
                         icon: "ChartColumn",
                       },
                     },
@@ -2044,8 +1997,9 @@ export default defineEntity({
                         text: "Access client-specific workforce and performance information through a secure, centralized platform, strengthening transparency and reducing reliance on manual reporting.",
                         class: "text-left",
                         variant: "plain",
+                        icon_position: "inline",
                         align: "start",
-                        icon_size: "md",
+                        icon_size: "lg",
                         icon: "ShieldCheck",
                       },
                     },
@@ -2200,6 +2154,7 @@ export default defineEntity({
       ],
     },
   ],
-  __ENTITY__: "Page Builder",
   seo: "{\"title\":\"Workforce & Operational Solutions | Primstone Workforce Logistics\",\"description\":\"Managed Workforce & Operational Solutions and Workforce Staffing Solutions that support labor productivity, cost efficiency, service quality and business continuity.\"}",
+  __version__: 7,
+  __ENTITY__: "Page Builder",
 });
