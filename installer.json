@@ -1,7 +1,7 @@
 {
   "App": {
     "name": "pwl",
-    "version": "1.14.5"
+    "version": "1.14.6"
   },
   "documents": {
     "Builder:Page Builder": {
@@ -16,7 +16,7 @@
     "App:pwl": {
       "name": "pwl",
       "description": "Primstone Workforce Logistics — website",
-      "version": "1.14.5",
+      "version": "1.14.6",
       "autor": "alfredrz2012@gmail.com",
       "icon": "Globe",
       "is_template": 0,
