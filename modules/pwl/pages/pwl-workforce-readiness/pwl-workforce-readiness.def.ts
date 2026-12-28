@@ -10,16 +10,23 @@ export default defineEntity({
       element: BANNER,
       data: {
         text: "Workforce Readiness & Deployment Standards",
-        class: "bg-black/20 min-h-[50vh]",
+        class: "min-h-[50vh] bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-r md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
         background_image: [
           {
-            name: "vest.jpg",
+            name: "16_Readiness_Banner.webp",
+            size: 79884,
             type: "image",
-            src: "https://images.unsplash.com/photo-1622612023350-b15f063eabe6?auto=format&fit=crop&w=1600&q=80",
+            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480857/loopar/dev/pwl/public/16_Readiness_Banner_a04u8l.webp",
+            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480857/loopar/dev/pwl/public/16_Readiness_Banner_a04u8l.webp",
           },
         ],
-        background_color: "{\"r\":0,\"g\":0,\"b\":0,\"a\":0.45}",
-        background_blend_mode: "Multiply",
+        background_class: "max-md:[&>*]:![background-position:72%_center]",
+        background_color: "{\"r\":13,\"g\":43,\"b\":32,\"a\":1}",
+        background_blend_mode: "normal",
+        background_size: "cover",
+        background_position: "20% 12%",
+        animation: "drift-right",
+        animation_duration: "2500",
         full_height: 0,
       },
       elements: [
@@ -27,35 +34,58 @@ export default defineEntity({
           node: "dfd86f974",
           element: DIV,
           data: {
-            class: "flex flex-col justify-center bg-[#164A36]/70 backdrop-blur-md border border-white/15 shadow-xl text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-center [&_p]:!text-lg w-full p-8 md:p-10 rounded-xl max-w-4xl mx-auto text-center my-10 md:my-14",
+            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg",
           },
           elements: [
             {
-              node: "a29e5aae2",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
-                text: "WORKFORCE READINESS",
-              },
-            },
-            {
-              node: "cf45b38db",
-              element: HEADING,
-              data: {
-                text: "Workforce Readiness & Deployment Standards",
-                class: "mb-4 font-bold !text-white text-center",
-                level: "h1",
-                size: "display",
-              },
-            },
-            {
-              node: "ef1317038",
-              element: PARAGRAPH,
-              data: {
-                text: "Qualified Personnel. Professional Standards. Operational Reliability.",
-                class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] max-w-3xl mx-auto mb-4 text-center",
-              },
+              node: "d1fa9e7bd",
+              element: ROW,
+              data: { layout: "[58,42]", spacing: 4, class: "items-center" },
+              elements: [
+                {
+                  node: "ee548e9b5",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "a29e5aae2",
+                      element: DIV,
+                      data: {
+                        tag: "div",
+                        class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3",
+                        text: "WORKFORCE READINESS",
+                        animation: "fade-right",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "cf45b38db",
+                      element: HEADING,
+                      data: {
+                        text: "Workforce Readiness & Deployment Standards",
+                        class: "mb-4 font-bold !text-white",
+                        level: "h1",
+                        size: "display",
+                        animation: "fade-up",
+                        animation_delay: "100",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "ef1317038",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "Qualified Personnel. Professional Standards. Operational Reliability.",
+                        class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] mb-4",
+                        animation: "fade-up",
+                        animation_delay: "200",
+                        animation_duration: "800",
+                      },
+                    },
+                  ],
+                },
+                { node: "bb3ff588d", element: COL, data: { class: "hidden md:block" } },
+              ],
             },
           ],
         },

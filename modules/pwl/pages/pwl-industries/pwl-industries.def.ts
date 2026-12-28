@@ -10,7 +10,23 @@ export default defineEntity({
       element: BANNER,
       data: {
         text: "Industry-Focused Workforce & Operational Solutions",
-        class: "min-h-[50vh] bg-gradient-to-br from-[#0d2b20] via-[#164A36] to-[#2f7a5a]",
+        class: "min-h-[50vh] bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-r md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
+        background_image: [
+          {
+            name: "09_Industry_Transport.webp",
+            size: 204724,
+            type: "image",
+            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/09_Industry_Transport_btu3id.webp",
+            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480855/loopar/dev/pwl/public/09_Industry_Transport_btu3id.webp",
+          },
+        ],
+        background_class: "-scale-x-100 max-md:[&>*]:![background-position:35%_center]",
+        background_color: "{\"r\":13,\"g\":43,\"b\":32,\"a\":1}",
+        background_blend_mode: "normal",
+        background_size: "cover",
+        background_position: "center 20%",
+        animation: "drift-right",
+        animation_duration: "2500",
         full_height: 0,
       },
       elements: [
@@ -18,60 +34,92 @@ export default defineEntity({
           node: "8f429ec8c",
           element: DIV,
           data: {
-            class: "flex flex-col justify-center bg-[#164A36]/70 backdrop-blur-md border border-white/15 shadow-xl text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-center [&_p]:!text-lg w-full p-8 md:p-10 rounded-xl max-w-4xl mx-auto text-center my-10 md:my-14",
+            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg",
           },
           elements: [
             {
-              node: "b63175057",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
-                text: "INDUSTRIES",
-              },
-            },
-            {
-              node: "5fdead457",
-              element: HEADING,
-              data: {
-                text: "Industry-Focused Workforce & Operational Solutions",
-                class: "mb-4 font-bold !text-white text-center",
-                level: "h1",
-                size: "display",
-              },
-            },
-            {
-              node: "1a3bea07a",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] max-w-3xl mx-auto mb-4 text-center",
-                text: "Industry-Aligned Solutions. Operational Excellence. Measurable Performance.",
-              },
-            },
-            {
-              node: "9677c72fa",
-              element: PARAGRAPH,
-              data: {
-                text: "Every industry operates within a distinct business environment, with specific workforce demands, service standards and performance expectations. Primstone Workforce Logistics aligns workforce resources and operational execution with these requirements to support productivity, cost efficiency and sustained business performance.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
-              },
-            },
-            {
-              node: "f0ec477e1",
-              element: PARAGRAPH,
-              data: {
-                text: "Through our Managed Workforce & Operational Solutions and Workforce Staffing Solutions, we support critical business functions across fleet and automotive operations, transportation and logistics, aviation, facilities, hospitality and retail.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
-              },
-            },
-            {
-              node: "1b34b902c",
-              element: PARAGRAPH,
-              data: {
-                text: "By combining industry-aligned service delivery, scalable workforce deployment and real-time performance visibility, Primstone helps clients optimize labor utilization, maintain service quality, strengthen operational continuity and focus on their core business priorities.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
-              },
+              node: "0329fdf34",
+              element: ROW,
+              data: { layout: "[58,42]", spacing: 4, class: "items-center" },
+              elements: [
+                {
+                  node: "76a517b2d",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "b63175057",
+                      element: DIV,
+                      data: {
+                        tag: "div",
+                        class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3",
+                        text: "INDUSTRIES",
+                        animation: "fade-right",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "5fdead457",
+                      element: HEADING,
+                      data: {
+                        text: "Industry-Focused Workforce & Operational Solutions",
+                        class: "mb-4 font-bold !text-white",
+                        level: "h1",
+                        size: "display",
+                        animation: "fade-up",
+                        animation_delay: "100",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "1a3bea07a",
+                      element: DIV,
+                      data: {
+                        tag: "div",
+                        class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] mb-4",
+                        text: "Industry-Aligned Solutions. Operational Excellence. Measurable Performance.",
+                        animation: "fade-up",
+                        animation_delay: "200",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "9677c72fa",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "Every industry operates within a distinct business environment, with specific workforce demands, service standards and performance expectations. Primstone Workforce Logistics aligns workforce resources and operational execution with these requirements to support productivity, cost efficiency and sustained business performance.",
+                        class: "text-base md:text-lg !text-[#F4F5F1]/85 mb-6",
+                        animation: "fade-up",
+                        animation_delay: "300",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "f0ec477e1",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "Through our Managed Workforce & Operational Solutions and Workforce Staffing Solutions, we support critical business functions across fleet and automotive operations, transportation and logistics, aviation, facilities, hospitality and retail.",
+                        class: "text-base md:text-lg !text-[#F4F5F1]/85 mb-6",
+                        animation: "fade-up",
+                        animation_delay: "400",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "1b34b902c",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "By combining industry-aligned service delivery, scalable workforce deployment and real-time performance visibility, Primstone helps clients optimize labor utilization, maintain service quality, strengthen operational continuity and focus on their core business priorities.",
+                        class: "text-base md:text-lg !text-[#F4F5F1]/85 mb-6",
+                        animation: "fade-up",
+                        animation_delay: "500",
+                        animation_duration: "800",
+                      },
+                    },
+                  ],
+                },
+                { node: "d5d047dd0", element: COL, data: { class: "hidden md:block" } },
+              ],
             },
           ],
         },
@@ -169,9 +217,11 @@ export default defineEntity({
                     class: "rounded-xl shadow-md",
                     background_image: [
                       {
-                        name: "lot.jpg",
+                        name: "08_Industry_Fleet.webp",
+                        size: 196710,
                         type: "image",
-                        src: "https://images.unsplash.com/photo-1593280405106-e438ebe93f5b?auto=format&fit=crop&w=1200&q=80",
+                        src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/08_Industry_Fleet_zq7rup.webp",
+                        previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/08_Industry_Fleet_zq7rup.webp",
                       },
                     ],
                     aspect_ratio: "4:3",
@@ -470,9 +520,11 @@ export default defineEntity({
                     class: "rounded-xl shadow-md",
                     background_image: [
                       {
-                        name: "truck.jpg",
+                        name: "09_Industry_Transport.webp",
+                        size: 204724,
                         type: "image",
-                        src: "https://images.unsplash.com/photo-1571989928541-674d0cf46c4a?auto=format&fit=crop&w=1200&q=80",
+                        src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/09_Industry_Transport_btu3id.webp",
+                        previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480855/loopar/dev/pwl/public/09_Industry_Transport_btu3id.webp",
                       },
                     ],
                     aspect_ratio: "4:3",
@@ -771,9 +823,11 @@ export default defineEntity({
                     class: "rounded-xl shadow-md",
                     background_image: [
                       {
-                        name: "airport.jpg",
+                        name: "10_Industry_Aviation.webp",
+                        size: 138552,
                         type: "image",
-                        src: "https://images.unsplash.com/photo-1713763169644-aa6c4d221d72?auto=format&fit=crop&w=1200&q=80",
+                        src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/10_Industry_Aviation_tflkt9.webp",
+                        previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480855/loopar/dev/pwl/public/10_Industry_Aviation_tflkt9.webp",
                       },
                     ],
                     aspect_ratio: "4:3",
@@ -1076,9 +1130,11 @@ export default defineEntity({
                     class: "rounded-xl shadow-md",
                     background_image: [
                       {
-                        name: "lobby.jpg",
+                        name: "11_Industry_Facilities.webp",
+                        size: 164846,
                         type: "image",
-                        src: "https://images.unsplash.com/photo-1686100510540-4c29a46de6e9?auto=format&fit=crop&w=1200&q=80",
+                        src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/11_Industry_Facilities_vm9lzz.webp",
+                        previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480855/loopar/dev/pwl/public/11_Industry_Facilities_vm9lzz.webp",
                       },
                     ],
                     aspect_ratio: "4:3",
@@ -1381,9 +1437,11 @@ export default defineEntity({
                     class: "rounded-xl shadow-md",
                     background_image: [
                       {
-                        name: "reception.jpg",
+                        name: "12_Industry_Hospitality.webp",
+                        size: 142052,
                         type: "image",
-                        src: "https://images.unsplash.com/photo-1660557989695-14fac79c086d?auto=format&fit=crop&w=1200&q=80",
+                        src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/12_Industry_Hospitality_ajw4bv.webp",
+                        previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480855/loopar/dev/pwl/public/12_Industry_Hospitality_ajw4bv.webp",
                       },
                     ],
                     aspect_ratio: "4:3",
@@ -1678,9 +1736,11 @@ export default defineEntity({
                     class: "rounded-xl shadow-md",
                     background_image: [
                       {
-                        name: "retail.jpg",
+                        name: "13_Industry_Retail.webp",
+                        size: 130676,
                         type: "image",
-                        src: "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1200&q=80",
+                        src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/13_Industry_Retail_uvhv6a.webp",
+                        previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480855/loopar/dev/pwl/public/13_Industry_Retail_uvhv6a.webp",
                       },
                     ],
                     aspect_ratio: "4:3",

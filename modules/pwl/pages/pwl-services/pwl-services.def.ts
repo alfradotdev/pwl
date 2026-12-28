@@ -11,74 +11,113 @@ export default defineEntity({
       element: BANNER,
       data: {
         text: "Workforce & Operational Solutions",
-        class: "bg-black/20 min-h-[50vh]",
+        class: "min-h-[50vh] bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-r md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
         background_image: [
           {
-            name: "warehouse.jpg",
+            name: "14_Solutions_Banner.webp",
+            size: 77232,
             type: "image",
-            src: "https://images.unsplash.com/photo-1586528116022-aeda1613c63d?auto=format&fit=crop&w=1600&q=80",
+            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480856/loopar/dev/pwl/public/14_Solutions_Banner_n7awr4.webp",
+            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480856/loopar/dev/pwl/public/14_Solutions_Banner_n7awr4.webp",
           },
         ],
-        background_color: "{\"r\":0,\"g\":0,\"b\":0,\"a\":0.45}",
-        background_blend_mode: "Multiply",
+        background_class: "max-md:[&>*]:![background-position:72%_center]",
+        background_color: "{\"r\":13,\"g\":43,\"b\":32,\"a\":1}",
+        background_blend_mode: "normal",
+        background_size: "cover",
+        background_position: "40% center",
+        animation: "drift-right",
+        animation_duration: "2500",
       },
       elements: [
         {
           node: "5220c99f5",
           element: DIV,
           data: {
-            class: "flex flex-col justify-center bg-[#164A36]/70 backdrop-blur-md border border-white/15 shadow-xl text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-center [&_p]:!text-lg w-full p-8 md:p-10 rounded-xl max-w-4xl mx-auto text-center my-10 md:my-14",
+            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg",
           },
           elements: [
             {
-              node: "7b5ce28a0",
-              element: DIV,
-              data: {
-                class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
-                text: "SOLUTIONS",
-              },
-            },
-            {
-              node: "dbe01b5aa",
-              element: HEADING,
-              data: {
-                text: "Workforce & Operational Solutions",
-                class: "mb-4 font-bold !text-white text-center",
-                level: "h1",
-                size: "display",
-              },
-            },
-            {
-              node: "2839c5407",
-              element: DIV,
-              data: {
-                class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] max-w-3xl mx-auto mb-4 text-center",
-                text: "Strategic Workforce Management. Accountable Operational Execution.",
-              },
-            },
-            {
-              node: "750cec15f",
-              element: PARAGRAPH,
-              data: {
-                text: "Primstone Workforce Logistics delivers integrated workforce and operational solutions that support labor productivity, cost efficiency, service quality and business continuity.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
-              },
-            },
-            {
-              node: "8fb2155b1",
-              element: PARAGRAPH,
-              data: {
-                text: "Our Managed Workforce & Operational Solutions provide dedicated teams, on-site supervision and direct accountability for agreed operational functions. Our Workforce Staffing Solutions provide qualified personnel aligned with client-defined workforce requirements and business demand.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
-              },
-            },
-            {
-              node: "8614fec09",
-              element: PARAGRAPH,
-              data: {
-                text: "By combining disciplined service delivery, scalable workforce deployment and real-time performance visibility, Primstone enables businesses to strengthen operational efficiency, maintain service standards and focus on their core business objectives.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
-              },
+              node: "2f0490bdd",
+              element: ROW,
+              data: { layout: "[58,42]", spacing: 4, class: "items-center" },
+              elements: [
+                {
+                  node: "eb1355588",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "7b5ce28a0",
+                      element: DIV,
+                      data: {
+                        class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3",
+                        text: "SOLUTIONS",
+                        animation: "fade-right",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "dbe01b5aa",
+                      element: HEADING,
+                      data: {
+                        text: "Workforce & Operational Solutions",
+                        class: "mb-4 font-bold !text-white",
+                        level: "h1",
+                        size: "display",
+                        animation: "fade-up",
+                        animation_delay: "100",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "2839c5407",
+                      element: DIV,
+                      data: {
+                        class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] mb-4",
+                        text: "Strategic Workforce Management. Accountable Operational Execution.",
+                        animation: "fade-up",
+                        animation_delay: "200",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "750cec15f",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "Primstone Workforce Logistics delivers integrated workforce and operational solutions that support labor productivity, cost efficiency, service quality and business continuity.",
+                        class: "text-base md:text-lg !text-[#F4F5F1]/85 mb-6",
+                        animation: "fade-up",
+                        animation_delay: "300",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "8fb2155b1",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "Our Managed Workforce & Operational Solutions provide dedicated teams, on-site supervision and direct accountability for agreed operational functions. Our Workforce Staffing Solutions provide qualified personnel aligned with client-defined workforce requirements and business demand.",
+                        class: "text-base md:text-lg !text-[#F4F5F1]/85 mb-6",
+                        animation: "fade-up",
+                        animation_delay: "400",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "8614fec09",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "By combining disciplined service delivery, scalable workforce deployment and real-time performance visibility, Primstone enables businesses to strengthen operational efficiency, maintain service standards and focus on their core business objectives.",
+                        class: "text-base md:text-lg !text-[#F4F5F1]/85 mb-6",
+                        animation: "fade-up",
+                        animation_delay: "500",
+                        animation_duration: "800",
+                      },
+                    },
+                  ],
+                },
+                { node: "5bd202917", element: COL, data: { class: "hidden md:block" } },
+              ],
             },
           ],
         },
@@ -402,9 +441,11 @@ export default defineEntity({
                         align: "start",
                         background_image: [
                           {
-                            name: "sedan.jpg",
+                            name: "02_Service_Fleet.webp",
+                            size: 135336,
                             type: "image",
-                            src: "https://images.unsplash.com/photo-1773063250524-38ac5eebd3c5?auto=format&fit=crop&w=1200&q=80",
+                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
+                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
                           },
                         ],
                         class: "mb-4",
@@ -494,9 +535,11 @@ export default defineEntity({
                         align: "start",
                         background_image: [
                           {
-                            name: "warehouse2.jpg",
+                            name: "03_Service_Logistics.webp",
+                            size: 119756,
                             type: "image",
-                            src: "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80",
+                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/03_Service_Logistics_t4vuoq.webp",
+                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480853/loopar/dev/pwl/public/03_Service_Logistics_t4vuoq.webp",
                           },
                         ],
                         class: "mb-4",
@@ -593,9 +636,11 @@ export default defineEntity({
                         align: "start",
                         background_image: [
                           {
-                            name: "team.jpg",
+                            name: "04_Service_Customer.webp",
+                            size: 118520,
                             type: "image",
-                            src: "https://images.unsplash.com/photo-1516216628859-9bccecab13ca?auto=format&fit=crop&w=1200&q=80",
+                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
+                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
                           },
                         ],
                         class: "mb-4",
@@ -682,9 +727,11 @@ export default defineEntity({
                         align: "start",
                         background_image: [
                           {
-                            name: "warehouse.jpg",
+                            name: "05_Service_Facility.webp",
+                            size: 87434,
                             type: "image",
-                            src: "https://images.unsplash.com/photo-1586528116022-aeda1613c63d?auto=format&fit=crop&w=1200&q=80",
+                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/05_Service_Facility_etvvon.webp",
+                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/05_Service_Facility_etvvon.webp",
                           },
                         ],
                         class: "mb-4",
@@ -778,9 +825,11 @@ export default defineEntity({
                         align: "start",
                         background_image: [
                           {
-                            name: "vest.jpg",
+                            name: "06_Service_Customized.webp",
+                            size: 117996,
                             type: "image",
-                            src: "https://images.unsplash.com/photo-1622612023350-b15f063eabe6?auto=format&fit=crop&w=1200&q=80",
+                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/06_Service_Customized_yx2gwe.webp",
+                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/06_Service_Customized_yx2gwe.webp",
                           },
                         ],
                         class: "mb-4",
@@ -870,9 +919,11 @@ export default defineEntity({
                         align: "start",
                         background_image: [
                           {
-                            name: "lot.jpg",
+                            name: "07_Service_Staffing.webp",
+                            size: 83580,
                             type: "image",
-                            src: "https://images.unsplash.com/photo-1593280405106-e438ebe93f5b?auto=format&fit=crop&w=1200&q=80",
+                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/07_Service_Staffing_ct6v9e.webp",
+                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/07_Service_Staffing_ct6v9e.webp",
                           },
                         ],
                         class: "mb-4",

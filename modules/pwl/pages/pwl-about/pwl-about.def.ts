@@ -11,59 +11,92 @@ export default defineEntity({
       element: BANNER,
       data: {
         text: "About Primstone Workforce Logistics",
-        class: "bg-black/20 min-h-[50vh]",
+        class: "min-h-[50vh] bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-r md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
         background_image: [
           {
-            name: "team.jpg",
+            name: "15_About_Banner.webp",
+            size: 52672,
             type: "image",
-            src: "https://images.unsplash.com/photo-1516216628859-9bccecab13ca?auto=format&fit=crop&w=1600&q=80",
+            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480856/loopar/dev/pwl/public/15_About_Banner_bpg1m1.webp",
+            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480856/loopar/dev/pwl/public/15_About_Banner_bpg1m1.webp",
           },
         ],
-        background_color: "{\"r\":0,\"g\":0,\"b\":0,\"a\":0.45}",
-        background_blend_mode: "Multiply",
+        background_class: "max-md:[&>*]:![background-position:72%_center]",
+        background_color: "{\"r\":13,\"g\":43,\"b\":32,\"a\":1}",
+        background_blend_mode: "normal",
+        background_size: "cover",
+        background_position: "20% 5%",
+        animation: "drift-right",
+        animation_duration: "2500",
       },
       elements: [
         {
           node: "952e11b35",
           element: DIV,
           data: {
-            class: "flex flex-col justify-center bg-[#164A36]/70 backdrop-blur-md border border-white/15 shadow-xl text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-center [&_p]:!text-lg w-full p-8 md:p-10 rounded-xl max-w-4xl mx-auto text-center my-10 md:my-14",
+            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg",
           },
           elements: [
             {
-              node: "d730b99ec",
-              element: DIV,
-              data: {
-                class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3 text-center",
-                text: "ABOUT PRIMSTONE",
-              },
-            },
-            {
-              node: "ac441f0f2",
-              element: HEADING,
-              data: {
-                text: "About Primstone Workforce Logistics",
-                class: "mb-4 font-bold !text-white text-center",
-                level: "h1",
-                size: "display",
-              },
-            },
-            {
-              node: "142f01bb8",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] max-w-3xl mx-auto mb-4 text-center",
-                text: "Strategic Leadership. Operational Excellence. Measurable Business Value.",
-              },
-            },
-            {
-              node: "4d11ff4df",
-              element: PARAGRAPH,
-              data: {
-                text: "Primstone Workforce Logistics LLC is a woman-owned and minority-owned business specializing in integrated workforce management and operational solutions that align people, processes and performance with clients' strategic business objectives.",
-                class: "text-base md:text-lg !text-[#F4F5F1]/85 max-w-3xl mx-auto mb-6",
-              },
+              node: "6eb88d661",
+              element: ROW,
+              data: { layout: "[58,42]", spacing: 4, class: "items-center" },
+              elements: [
+                {
+                  node: "0f49a471e",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "d730b99ec",
+                      element: DIV,
+                      data: {
+                        class: "text-[#A8BDA7] uppercase tracking-wider text-sm font-semibold mb-3",
+                        text: "ABOUT PRIMSTONE",
+                        animation: "fade-right",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "ac441f0f2",
+                      element: HEADING,
+                      data: {
+                        text: "About Primstone Workforce Logistics",
+                        class: "mb-4 font-bold !text-white",
+                        level: "h1",
+                        size: "display",
+                        animation: "fade-up",
+                        animation_delay: "100",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "142f01bb8",
+                      element: DIV,
+                      data: {
+                        tag: "div",
+                        class: "text-xl md:text-2xl font-medium !text-[#F4F5F1] mb-4",
+                        text: "Strategic Leadership. Operational Excellence. Measurable Business Value.",
+                        animation: "fade-up",
+                        animation_delay: "200",
+                        animation_duration: "800",
+                      },
+                    },
+                    {
+                      node: "4d11ff4df",
+                      element: PARAGRAPH,
+                      data: {
+                        text: "Primstone Workforce Logistics LLC is a woman-owned and minority-owned business specializing in integrated workforce management and operational solutions that align people, processes and performance with clients' strategic business objectives.",
+                        class: "text-base md:text-lg !text-[#F4F5F1]/85 mb-6",
+                        animation: "fade-up",
+                        animation_delay: "300",
+                        animation_duration: "800",
+                      },
+                    },
+                  ],
+                },
+                { node: "50f108aab", element: COL, data: { class: "hidden md:block" } },
+              ],
             },
           ],
         },
