@@ -1,10 +1,19 @@
 {
   "App": {
     "name": "pwl",
-    "version": "1.14.6"
+    "version": "2.0.0",
+    "requires": [
+      "erp"
+    ]
   },
   "documents": {
     "Builder:Page Builder": {
+      "__app__": "loopar"
+    },
+    "Builder:Dashboard Builder": {
+      "__app__": "loopar"
+    },
+    "Builder:Contact Form Builder": {
       "__app__": "loopar"
     },
     "Entity:Module": {
@@ -15,12 +24,12 @@
     },
     "App:pwl": {
       "name": "pwl",
-      "description": "Primstone Workforce Logistics — website",
-      "version": "1.14.6",
+      "description": "Primstone One",
+      "version": "2.0.0",
       "autor": "alfredrz2012@gmail.com",
-      "icon": "Globe",
+      "icon": "Bus",
       "is_template": 0,
-      "requires": "",
+      "requires": "erp",
       "logo": "[{\"name\":\"pwl-logo.svg\",\"size\":15181,\"type\":\"image\",\"src\":\"/assets/public/pwl-logo.svg\"}]",
       "logo_dark": "[{\"name\":\"pwl-logo-dark.svg\",\"size\":15181,\"type\":\"image\",\"src\":\"/assets/public/pwl-logo-dark.svg\"}]",
       "logo_mini": "[{\"name\":\"pwl-mark.svg\",\"size\":1023,\"type\":\"image\",\"src\":\"/assets/public/pwl-mark.svg\"}]",
@@ -159,7 +168,7 @@
         {
           "parent_document": "App",
           "name": "rOoy062bKX7QWHD",
-          "page": "Staffing Station Kiosk",
+          "page": "Pwl Station Kiosk",
           "link": "station",
           "parent_menu": null,
           "router_only": 1,
@@ -211,20 +220,258 @@
     },
     "Module:pwl": {
       "name": "pwl",
-      "description": "Primstone Workforce Logistics website",
+      "description": "Website",
       "app_name": "pwl",
-      "app_description": "Primstone Workforce Logistics — website",
+      "app_description": "Primstone One",
       "icon": "Globe",
       "in_sidebar": 1
     },
-    "Page Builder:Pwl Industries": {
-      "__root__": "/apps/pwl/modules/pwl/pages/pwl-industries"
+    "Module:pwl-setup": {
+      "name": "pwl-setup",
+      "description": "Setup",
+      "app_name": "pwl",
+      "icon": "Settings",
+      "in_sidebar": 1
     },
     "Entity:Menu Item": {
       "__app__": "loopar"
     },
     "Entity:Menu Action": {
       "__app__": "loopar"
+    },
+    "Dashboard Builder:Pwl Dashboard": {
+      "__root__": "/apps/pwl/modules/pwl-setup/dashboards/pwl-dashboard"
+    },
+    "Entity:Resources": {
+      "__app__": "loopar"
+    },
+    "Entity:Entity": {
+      "__app__": "loopar"
+    },
+    "Entity:Pwl Process": {
+      "__root__": "/apps/pwl/modules/pwl-setup/entities/pwl-process"
+    },
+    "Entity:Pwl Process Stage": {
+      "__root__": "/apps/pwl/modules/pwl-setup/entities/pwl-process-stage"
+    },
+    "Entity:Pwl Settings": {
+      "__root__": "/apps/pwl/modules/pwl-setup/entities/pwl-settings"
+    },
+    "Module:pwl-operations": {
+      "name": "pwl-operations",
+      "description": "Operations",
+      "app_name": "pwl",
+      "icon": "CalendarClock",
+      "in_sidebar": 1
+    },
+    "Dashboard Builder:Pwl Operations": {
+      "__root__": "/apps/pwl/modules/pwl-operations/dashboards/pwl-operations"
+    },
+    "Entity:Pwl Station": {
+      "__root__": "/apps/pwl/modules/pwl-operations/entities/pwl-station"
+    },
+    "Entity:Pwl Unit": {
+      "__root__": "/apps/pwl/modules/pwl-operations/entities/pwl-unit"
+    },
+    "Entity:Pwl Unit Event": {
+      "__root__": "/apps/pwl/modules/pwl-operations/entities/pwl-unit-event"
+    },
+    "Page Builder:Pwl Help": {
+      "__root__": "/apps/pwl/modules/pwl-setup/pages/pwl-help"
+    },
+    "Page Builder:Pwl Station Kiosk": {
+      "__root__": "/apps/pwl/modules/pwl-operations/pages/pwl-station-kiosk"
+    },
+    "Page Builder:Pwl Operations Manager": {
+      "__root__": "/apps/pwl/modules/pwl-operations/pages/pwl-operations-manager"
+    },
+    "Module:pwl-recruiting": {
+      "name": "pwl-recruiting",
+      "description": "Workforce",
+      "app_name": "pwl",
+      "icon": "UserSearch",
+      "in_sidebar": 1
+    },
+    "Contact Form Builder:Pwl Applicant": {
+      "__root__": "/apps/pwl/modules/pwl-recruiting/contact-forms/pwl-applicant"
+    },
+    "Entity:Pwl Worker": {
+      "__root__": "/apps/pwl/modules/pwl-recruiting/entities/pwl-worker"
+    },
+    "Module:pwl-sales": {
+      "name": "pwl-sales",
+      "description": "Sales & Clients",
+      "app_name": "pwl",
+      "icon": "Handshake",
+      "in_sidebar": 1
+    },
+    "Contact Form Builder:Pwl Inquiry": {
+      "__root__": "/apps/pwl/modules/pwl-sales/contact-forms/pwl-inquiry"
+    },
+    "Entity:Pwl Client": {
+      "__root__": "/apps/pwl/modules/pwl-sales/entities/pwl-client"
+    },
+    "Entity:Pwl Opportunity": {
+      "__root__": "/apps/pwl/modules/pwl-sales/entities/pwl-opportunity"
+    },
+    "Entity:Pwl Opportunity Line": {
+      "__root__": "/apps/pwl/modules/pwl-sales/entities/pwl-opportunity-line"
+    },
+    "Entity:Pwl Rate Agreement": {
+      "__root__": "/apps/pwl/modules/pwl-sales/entities/pwl-rate-agreement"
+    },
+    "Entity:Pwl Rate Line": {
+      "__root__": "/apps/pwl/modules/pwl-sales/entities/pwl-rate-line"
+    },
+    "Entity:Pwl Site": {
+      "__root__": "/apps/pwl/modules/pwl-sales/entities/pwl-site"
+    },
+    "Entity:Role": {
+      "__app__": "loopar"
+    },
+    "Role:Pwl Sales": {
+      "name": "Pwl Sales",
+      "app": "pwl",
+      "is_system_role": 1,
+      "disabled": 0,
+      "description": "Sells the service: website inquiries, opportunities, clients and their sites. Reads positions, job openings and workers."
+    },
+    "Role:Pwl Recruiter": {
+      "name": "Pwl Recruiter",
+      "app": "pwl",
+      "is_system_role": 1,
+      "disabled": 0,
+      "description": "Hires the workforce: job openings, applicants (including Hire), workers and their documents. Reads clients, sites and positions."
+    },
+    "Role:Pwl Supervisor": {
+      "name": "Pwl Supervisor",
+      "app": "pwl",
+      "is_system_role": 1,
+      "disabled": 0,
+      "description": "Runs a site day to day: reads workers, sites, clients and positions, and keeps worker documents up to date."
+    },
+    "Entity:Workflow": {
+      "__app__": "loopar"
+    },
+    "Entity:Workflow State": {
+      "__app__": "loopar"
+    },
+    "Entity:Workflow Transition": {
+      "__app__": "loopar"
+    },
+    "Workflow:Pwl Inquiry": {
+      "name": "Pwl Inquiry",
+      "document": "Pwl Inquiry",
+      "state_field": "stage",
+      "app": "pwl",
+      "active": 1,
+      "states": [
+        {
+          "parent_document": "Workflow",
+          "name": "M7l1nX2BaivU748",
+          "state": "New",
+          "color": "blue",
+          "is_initial": 1,
+          "is_final": 0,
+          "show_on_board": 1,
+          "public_label": "Received"
+        },
+        {
+          "parent_document": "Workflow",
+          "name": "b07tmQvRuqOFa1k",
+          "state": "In Review",
+          "color": "amber",
+          "is_initial": 0,
+          "is_final": 0,
+          "show_on_board": 1,
+          "public_label": "In review"
+        },
+        {
+          "parent_document": "Workflow",
+          "name": "JuWRnoN8gJ90DmA",
+          "state": "Converted",
+          "color": "green",
+          "is_initial": 0,
+          "is_final": 1,
+          "show_on_board": 1,
+          "public_label": "In progress"
+        },
+        {
+          "parent_document": "Workflow",
+          "name": "MBSnwF8O710axyb",
+          "state": "Discarded",
+          "color": "gray",
+          "is_initial": 0,
+          "is_final": 1,
+          "show_on_board": 1,
+          "public_label": "Closed"
+        }
+      ],
+      "transitions": [
+        {
+          "parent_document": "Workflow",
+          "name": "eZqhjKnlHv66D17",
+          "action": "Review",
+          "from_state": "New",
+          "to_state": "In Review",
+          "allowed_roles": "Pwl Sales, Pwl Manager",
+          "required_fields": "",
+          "method": "",
+          "confirm": "",
+          "notify": "None",
+          "style": "primary",
+          "allow_submitter": 0,
+          "system_only": 0
+        },
+        {
+          "parent_document": "Workflow",
+          "name": "L8D1v4Umn6w7uc7",
+          "action": "Create opportunity",
+          "from_state": "New,In Review",
+          "to_state": "Converted",
+          "allowed_roles": "Pwl Sales, Pwl Manager",
+          "required_fields": "",
+          "method": "createOpportunity",
+          "confirm": "Create an opportunity (and the client, if new) from this inquiry?",
+          "notify": "None",
+          "style": "primary",
+          "allow_submitter": 0,
+          "system_only": 0
+        },
+        {
+          "parent_document": "Workflow",
+          "name": "mtgf6ynejdo674q",
+          "action": "Discard",
+          "from_state": "New,In Review",
+          "to_state": "Discarded",
+          "allowed_roles": "Pwl Sales, Pwl Manager",
+          "required_fields": "internal_notes",
+          "method": "",
+          "confirm": "",
+          "notify": "None",
+          "style": "destructive",
+          "allow_submitter": 0,
+          "system_only": 0
+        },
+        {
+          "parent_document": "Workflow",
+          "name": "pXid4cA3EFH0Wux",
+          "action": "Reopen",
+          "from_state": "Discarded",
+          "to_state": "In Review",
+          "allowed_roles": "Pwl Manager",
+          "required_fields": "",
+          "method": "",
+          "confirm": "",
+          "notify": "None",
+          "style": "default",
+          "allow_submitter": 0,
+          "system_only": 0
+        }
+      ]
+    },
+    "Page Builder:Pwl Industries": {
+      "__root__": "/apps/pwl/modules/pwl/pages/pwl-industries"
     },
     "Page Builder:Pwl Capability Statement": {
       "__root__": "/apps/pwl/modules/pwl/pages/pwl-capability-statement"
@@ -252,12 +499,6 @@
     },
     "Entity:Capability Statement Contact": {
       "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-contact"
-    },
-    "Entity:Entity": {
-      "__app__": "loopar"
-    },
-    "Entity:Resources": {
-      "__app__": "loopar"
     },
     "Entity:Capability Statement Model": {
       "__root__": "/apps/pwl/modules/pwl/entities/capability-statement-model"
@@ -332,9 +573,6 @@
     "Page Builder:Employee Clock": {
       "__app__": "erp"
     },
-    "Page Builder:Staffing Station Kiosk": {
-      "__app__": "staffing"
-    },
     "Entity:Service": {
       "__app__": "loopar"
     },
@@ -359,15 +597,12 @@
     "Entity:Service Category": {
       "__app__": "loopar"
     },
-    "Entity:Role": {
-      "__app__": "loopar"
-    },
     "Role:Pwl Manager": {
       "name": "Pwl Manager",
       "app": "pwl",
       "is_system_role": 1,
       "disabled": 0,
-      "description": "Full access to every document of the Pwl app, nothing else of the system.",
+      "description": "Full access to every document of the Pwl app, plus the erp customers, contracts, billing and people it runs, and the e-signature requests it sends.",
       "includes": []
     },
     "Entity:Role Include": {
@@ -781,6 +1016,20 @@
   },
   "postInstaller": {
     "App:pwl": "link",
+    "Entity:Pwl Process": "link",
+    "Entity:Pwl Process Stage": "link",
+    "Entity:Pwl Settings": "link",
+    "Entity:Pwl Station": "link",
+    "Entity:Pwl Unit": "link",
+    "Entity:Pwl Unit Event": "link",
+    "Entity:Pwl Worker": "link",
+    "Entity:Pwl Client": "link",
+    "Entity:Pwl Opportunity": "link",
+    "Entity:Pwl Opportunity Line": "link",
+    "Entity:Pwl Rate Agreement": "link",
+    "Entity:Pwl Rate Line": "link",
+    "Entity:Pwl Site": "link",
+    "Workflow:Pwl Inquiry": "link",
     "Entity:Capability Statement Contact": "link",
     "Entity:Capability Statement Model": "link",
     "Entity:Capability Statement": "link",

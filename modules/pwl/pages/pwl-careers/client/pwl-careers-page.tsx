@@ -130,6 +130,6 @@ function Openings() {
 
 const SLOTS = { openings: Openings };
 
-export default function StaffingCareersPage() {
+export default function PwlCareersPage() {
   return <PageLayout slots={SLOTS} />;
 }

@@ -708,7 +708,7 @@ Your information will be handled in accordance with our [Privacy Notice](/legal/
                   node: "df5a23e44",
                   element: CONTACT_FORM,
                   data: {
-                    entity: "Staffing Applicant",
+                    entity: "Pwl Applicant",
                     button_text: "Submit Your Interest",
                     success_message: "We appreciate your interest in Primstone Workforce Logistics. Your information has been received.",
                     show_reset_button: 0,

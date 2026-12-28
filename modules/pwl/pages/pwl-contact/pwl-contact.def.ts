@@ -133,7 +133,7 @@ Your information will be handled in accordance with our [Privacy Notice](/legal/
                   node: "9b65ec533",
                   element: CONTACT_FORM,
                   data: {
-                    entity: "Staffing Inquiry",
+                    entity: "Pwl Inquiry",
                     button_text: "Submit Business Inquiry",
                     success_message: "Thank you for contacting Primstone Workforce Logistics. We have received your inquiry and look forward to learning about your business and how we may be able to help.",
                   },
