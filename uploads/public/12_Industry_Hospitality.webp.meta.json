@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "12_Industry_Hospitality.webp",
+  "type": "image",
+  "extention": "webp",
+  "size": 142052,
+  "storage_driver": "cloudinary",
+  "external_id": "loopar/dev/pwl/public/12_Industry_Hospitality_ajw4bv",
+  "external_url": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/12_Industry_Hospitality_ajw4bv.webp",
+  "src": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480855/loopar/dev/pwl/public/12_Industry_Hospitality_ajw4bv.webp",
+  "previewSrc": "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480855/loopar/dev/pwl/public/12_Industry_Hospitality_ajw4bv.webp",
+  "app": "pwl",
+  "visibility": "public",
+  "uploaded_by": "Administrator",
+  "updated_at": "2026-12-28T18:00:56.877Z"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "14_Solutions_Banner.webp",
+  "type": "image",
+  "extention": "webp",
+  "size": 77232,
+  "storage_driver": "cloudinary",
+  "external_id": "loopar/dev/pwl/public/14_Solutions_Banner_n7awr4",
+  "external_url": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480856/loopar/dev/pwl/public/14_Solutions_Banner_n7awr4.webp",
+  "src": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480856/loopar/dev/pwl/public/14_Solutions_Banner_n7awr4.webp",
+  "previewSrc": "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480856/loopar/dev/pwl/public/14_Solutions_Banner_n7awr4.webp",
+  "app": "pwl",
+  "visibility": "public",
+  "uploaded_by": "Administrator",
+  "updated_at": "2026-12-28T18:00:56.904Z"
+}

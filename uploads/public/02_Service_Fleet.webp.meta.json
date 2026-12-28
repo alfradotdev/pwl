@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "02_Service_Fleet.webp",
+  "type": "image",
+  "extention": "webp",
+  "size": 135336,
+  "storage_driver": "cloudinary",
+  "external_id": "loopar/dev/pwl/public/02_Service_Fleet_sh3aoc",
+  "external_url": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
+  "src": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
+  "previewSrc": "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
+  "app": "pwl",
+  "visibility": "public",
+  "uploaded_by": "Administrator",
+  "updated_at": "2026-12-28T18:00:54.286Z"
+}

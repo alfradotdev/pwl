@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "04_Service_Customer.webp",
+  "type": "image",
+  "extention": "webp",
+  "size": 118520,
+  "storage_driver": "cloudinary",
+  "external_id": "loopar/dev/pwl/public/04_Service_Customer_ye7yy6",
+  "external_url": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
+  "src": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
+  "previewSrc": "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
+  "app": "pwl",
+  "visibility": "public",
+  "uploaded_by": "Administrator",
+  "updated_at": "2026-12-28T18:00:54.945Z"
+}

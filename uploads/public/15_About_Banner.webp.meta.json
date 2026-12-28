@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "15_About_Banner.webp",
+  "type": "image",
+  "extention": "webp",
+  "size": 52672,
+  "storage_driver": "cloudinary",
+  "external_id": "loopar/dev/pwl/public/15_About_Banner_bpg1m1",
+  "external_url": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480856/loopar/dev/pwl/public/15_About_Banner_bpg1m1.webp",
+  "src": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480856/loopar/dev/pwl/public/15_About_Banner_bpg1m1.webp",
+  "previewSrc": "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480856/loopar/dev/pwl/public/15_About_Banner_bpg1m1.webp",
+  "app": "pwl",
+  "visibility": "public",
+  "uploaded_by": "Administrator",
+  "updated_at": "2026-12-28T18:00:56.960Z"
+}

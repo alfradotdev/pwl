@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "08_Industry_Fleet.webp",
+  "type": "image",
+  "extention": "webp",
+  "size": 196710,
+  "storage_driver": "cloudinary",
+  "external_id": "loopar/dev/pwl/public/08_Industry_Fleet_zq7rup",
+  "external_url": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/08_Industry_Fleet_zq7rup.webp",
+  "src": "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/08_Industry_Fleet_zq7rup.webp",
+  "previewSrc": "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/08_Industry_Fleet_zq7rup.webp",
+  "app": "pwl",
+  "visibility": "public",
+  "uploaded_by": "Administrator",
+  "updated_at": "2026-12-28T18:00:55.643Z"
+}
