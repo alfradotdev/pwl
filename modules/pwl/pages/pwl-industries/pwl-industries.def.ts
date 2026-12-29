@@ -10,7 +10,7 @@ export default defineEntity({
       element: BANNER,
       data: {
         text: "Industry-Focused Workforce & Operational Solutions",
-        class: "min-h-[50vh] bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-r md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
+        class: "bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-r md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
         background_image: [
           {
             name: "09_Industry_Transport.webp",
@@ -25,16 +25,16 @@ export default defineEntity({
         background_blend_mode: "normal",
         background_size: "cover",
         background_position: "center 20%",
-        animation: "drift-right",
+        animation: "drift-left",
         animation_duration: "2500",
-        full_height: 0,
+        full_height: 1,
       },
       elements: [
         {
           node: "8f429ec8c",
           element: DIV,
           data: {
-            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg",
+            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg md:[@media(max-height:950px)]:!py-6 md:[@media(max-height:950px)]:[&_h1]:!text-5xl md:[@media(max-height:950px)]:[&_h1]:!mb-3 md:[@media(max-height:950px)]:[&_p]:!text-base md:[@media(max-height:950px)]:[&_p]:!leading-snug md:[@media(max-height:950px)]:[&_p]:!mb-3",
           },
           elements: [
             {
@@ -233,203 +233,199 @@ export default defineEntity({
           ],
         },
         {
-          node: "a235686c3",
+          node: "ee17020da",
           element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-8" },
+          data: { tag: "div", class: "w-full max-w-6xl mx-auto mb-6" },
           elements: [
             {
-              node: "fb5ca7a6d",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Core Service Capabilities",
-              },
-            },
-            {
-              node: "3d3830527",
-              element: MARKDOWN,
-              data: {
-                label: "List",
-                class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
-                value: `* Vehicle cleaning and preparation
+              node: "591b68ad2",
+              element: ACCORDION,
+              data: { class: "bg-card" },
+              elements: [
+                {
+                  node: "caaaf53ee",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Core Service Capabilities", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
+                  elements: [
+                    {
+                      node: "3d3830527",
+                      element: MARKDOWN,
+                      data: {
+                        label: "List",
+                        class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
+                        value: `* Vehicle cleaning and preparation
 * Vehicle staging and repositioning
 * Vehicle readiness and inspection coordination
 * Fleet turnaround and workflow management
 * Workforce scheduling and deployment
 * Service quality and performance monitoring`,
-              },
-            },
-          ],
-        },
-        {
-          node: "f3ee7db87",
-          element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "310e61541",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Delivering Measurable Business Value",
-              },
-            },
-          ],
-        },
-        {
-          node: "06d193b01",
-          element: ROW,
-          data: { layout: "[25,25,25,25]", spacing: 4, class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "de5cc53ed",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "29aa8cbe8",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Fleet Availability & Turnaround panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "d72022ccd",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Fleet Availability & Turnaround",
-                        text: "Support vehicle readiness, efficient turnaround and revenue-generating fleet availability.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Car",
                       },
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "9f10d39e0",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "eb148e4ce",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Labor Productivity & Cost Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "4b0530a29",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Delivering Measurable Business Value", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
                   elements: [
                     {
-                      node: "40eca6302",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Labor Productivity & Cost Efficiency",
-                        text: "Align workforce deployment with vehicle volumes and operational demand.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Gauge",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "d48b759f7",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "85c6bf111",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Service Quality & Reliability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "b3aa83df4",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Service Quality & Reliability",
-                        text: "Maintain consistent vehicle preparation and client-defined readiness standards.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "BadgeCheck",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "62ba3ad8a",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "fe285e503",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Operational Visibility & Accountability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "d106a6538",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Operational Visibility & Accountability",
-                        text: "Monitor agreed performance indicators through real-time workforce visibility and structured reporting.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "ChartColumn",
-                      },
+                      node: "06d193b01",
+                      element: ROW,
+                      data: { layout: "[25,25,25,25]", spacing: 4, class: "w-full" },
+                      elements: [
+                        {
+                          node: "de5cc53ed",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "29aa8cbe8",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Fleet Availability & Turnaround panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "d72022ccd",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Fleet Availability & Turnaround",
+                                    text: "Support vehicle readiness, efficient turnaround and revenue-generating fleet availability.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Car",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "9f10d39e0",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "eb148e4ce",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Labor Productivity & Cost Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "40eca6302",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Labor Productivity & Cost Efficiency",
+                                    text: "Align workforce deployment with vehicle volumes and operational demand.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Gauge",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "d48b759f7",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "85c6bf111",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Service Quality & Reliability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "b3aa83df4",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Service Quality & Reliability",
+                                    text: "Maintain consistent vehicle preparation and client-defined readiness standards.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "BadgeCheck",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "62ba3ad8a",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "fe285e503",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Operational Visibility & Accountability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "d106a6538",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Operational Visibility & Accountability",
+                                    text: "Monitor agreed performance indicators through real-time workforce visibility and structured reporting.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "ChartColumn",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
                     },
                   ],
                 },
@@ -536,203 +532,199 @@ export default defineEntity({
           ],
         },
         {
-          node: "91fdde450",
+          node: "6a1944e55",
           element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-8" },
+          data: { tag: "div", class: "w-full max-w-6xl mx-auto mb-6" },
           elements: [
             {
-              node: "eba38e3c7",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Core Service Capabilities",
-              },
-            },
-            {
-              node: "65f7c2896",
-              element: MARKDOWN,
-              data: {
-                label: "List",
-                class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
-                value: `* Dispatch coordination and operational communication
+              node: "8e820bb4b",
+              element: ACCORDION,
+              data: { class: "bg-card" },
+              elements: [
+                {
+                  node: "297d574b1",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Core Service Capabilities", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
+                  elements: [
+                    {
+                      node: "65f7c2896",
+                      element: MARKDOWN,
+                      data: {
+                        label: "List",
+                        class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
+                        value: `* Dispatch coordination and operational communication
 * Warehousing, distribution and fulfillment support
 * Workforce scheduling and resource allocation
 * Workload coordination and workflow management
 * Scalable workforce deployment
 * Operational activity and performance monitoring`,
-              },
-            },
-          ],
-        },
-        {
-          node: "c5822d8a6",
-          element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "e0231f669",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Delivering Measurable Business Value",
-              },
-            },
-          ],
-        },
-        {
-          node: "2a058055b",
-          element: ROW,
-          data: { layout: "[25,25,25,25]", spacing: 4, class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "1791f6136",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "f72cb98aa",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Operational Throughput panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "9bccb3340",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Operational Throughput",
-                        text: "Support efficient workflow execution and timely movement of goods through coordinated workforce deployment.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Truck",
                       },
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "db9a87ca5",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "91ae2f006",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Labor Productivity & Cost Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "7ea6d93de",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Delivering Measurable Business Value", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
                   elements: [
                     {
-                      node: "fc1cb52b0",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Labor Productivity & Cost Efficiency",
-                        text: "Align workforce capacity with workload volumes and operational requirements.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Gauge",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "adfc8e1c3",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "5332d56f9",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Scalability & Service Continuity panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "02f739031",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Scalability & Service Continuity",
-                        text: "Adapt workforce resources to seasonal fluctuations, peak demand and changing operational volumes.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "TrendingUp",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "f8e6063b5",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "16130cbb9",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Performance Visibility & Accountability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "f0ceb3bdc",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Performance Visibility & Accountability",
-                        text: "Monitor workforce activity and agreed performance indicators through real-time visibility and structured reporting.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "ChartColumn",
-                      },
+                      node: "2a058055b",
+                      element: ROW,
+                      data: { layout: "[25,25,25,25]", spacing: 4, class: "w-full" },
+                      elements: [
+                        {
+                          node: "1791f6136",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "f72cb98aa",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Operational Throughput panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "9bccb3340",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Operational Throughput",
+                                    text: "Support efficient workflow execution and timely movement of goods through coordinated workforce deployment.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Truck",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "db9a87ca5",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "91ae2f006",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Labor Productivity & Cost Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "fc1cb52b0",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Labor Productivity & Cost Efficiency",
+                                    text: "Align workforce capacity with workload volumes and operational requirements.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Gauge",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "adfc8e1c3",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "5332d56f9",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Scalability & Service Continuity panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "02f739031",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Scalability & Service Continuity",
+                                    text: "Adapt workforce resources to seasonal fluctuations, peak demand and changing operational volumes.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "TrendingUp",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "f8e6063b5",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "16130cbb9",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Performance Visibility & Accountability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "f0ceb3bdc",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Performance Visibility & Accountability",
+                                    text: "Monitor workforce activity and agreed performance indicators through real-time visibility and structured reporting.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "ChartColumn",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
                     },
                   ],
                 },
@@ -839,203 +831,199 @@ export default defineEntity({
           ],
         },
         {
-          node: "f30ee8f14",
+          node: "4840a8ba3",
           element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-8" },
+          data: { tag: "div", class: "w-full max-w-6xl mx-auto mb-6" },
           elements: [
             {
-              node: "4231db5a7",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Core Service Capabilities",
-              },
-            },
-            {
-              node: "f7fec8338",
-              element: MARKDOWN,
-              data: {
-                label: "List",
-                class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
-                value: `* Passenger-facing and customer service support
+              node: "54d3904f1",
+              element: ACCORDION,
+              data: { class: "bg-card" },
+              elements: [
+                {
+                  node: "3631e8671",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Core Service Capabilities", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
+                  elements: [
+                    {
+                      node: "f7fec8338",
+                      element: MARKDOWN,
+                      data: {
+                        label: "List",
+                        class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
+                        value: `* Passenger-facing and customer service support
 * Ground-side operational coordination
 * Airport concession and commercial operations support
 * Workforce scheduling and coverage management
 * Site readiness and daily workflow coordination
 * Service quality and performance monitoring`,
-              },
-            },
-          ],
-        },
-        {
-          node: "3a862755c",
-          element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "ee93f27d8",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Delivering Measurable Business Value",
-              },
-            },
-          ],
-        },
-        {
-          node: "a24ad510a",
-          element: ROW,
-          data: { layout: "[25,25,25,25]", spacing: 4, class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "9d3ff99ae",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "12fd8466e",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Operational Continuity & Reliability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "d736ad3b4",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Operational Continuity & Reliability",
-                        text: "Support time-sensitive service delivery through coordinated workforce deployment and dependable operational coverage.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Clock",
                       },
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "94ce90c6a",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "cf477c1d6",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Workforce Productivity & Cost Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "5fcef90d4",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Delivering Measurable Business Value", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
                   elements: [
                     {
-                      node: "432a2a004",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Workforce Productivity & Cost Efficiency",
-                        text: "Align workforce resources with passenger volumes, operating schedules and business demand.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Gauge",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "cbae24986",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "8d3bf6703",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Passenger & Customer Experience panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "23c21e19b",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Passenger & Customer Experience",
-                        text: "Reinforce responsive service delivery, professional customer interactions and consistent service standards.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Smile",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "19f9dadbd",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "f8b32d8e1",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Performance Accountability & Oversight panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "040d3fc66",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Performance Accountability & Oversight",
-                        text: "Support adherence to established operating standards through workforce visibility, performance monitoring and structured reporting.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "ShieldCheck",
-                      },
+                      node: "a24ad510a",
+                      element: ROW,
+                      data: { layout: "[25,25,25,25]", spacing: 4, class: "w-full" },
+                      elements: [
+                        {
+                          node: "9d3ff99ae",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "12fd8466e",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Operational Continuity & Reliability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "d736ad3b4",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Operational Continuity & Reliability",
+                                    text: "Support time-sensitive service delivery through coordinated workforce deployment and dependable operational coverage.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Clock",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "94ce90c6a",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "cf477c1d6",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Workforce Productivity & Cost Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "432a2a004",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Workforce Productivity & Cost Efficiency",
+                                    text: "Align workforce resources with passenger volumes, operating schedules and business demand.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Gauge",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "cbae24986",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "8d3bf6703",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Passenger & Customer Experience panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "23c21e19b",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Passenger & Customer Experience",
+                                    text: "Reinforce responsive service delivery, professional customer interactions and consistent service standards.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Smile",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "19f9dadbd",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "f8b32d8e1",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Performance Accountability & Oversight panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "040d3fc66",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Performance Accountability & Oversight",
+                                    text: "Support adherence to established operating standards through workforce visibility, performance monitoring and structured reporting.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "ShieldCheck",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
                     },
                   ],
                 },
@@ -1146,203 +1134,199 @@ export default defineEntity({
           ],
         },
         {
-          node: "0dc6f2181",
+          node: "44ca9f2fb",
           element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-8" },
+          data: { tag: "div", class: "w-full max-w-6xl mx-auto mb-6" },
           elements: [
             {
-              node: "7d803b224",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Core Service Capabilities",
-              },
-            },
-            {
-              node: "59d6f7463",
-              element: MARKDOWN,
-              data: {
-                label: "List",
-                class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
-                value: `* Site preparation and operational readiness
+              node: "6b61ccb2e",
+              element: ACCORDION,
+              data: { class: "bg-card" },
+              elements: [
+                {
+                  node: "4cbe155ce",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Core Service Capabilities", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
+                  elements: [
+                    {
+                      node: "59d6f7463",
+                      element: MARKDOWN,
+                      data: {
+                        label: "List",
+                        class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
+                        value: `* Site preparation and operational readiness
 * Daily facility operations support
 * Dedicated workforce teams and on-site supervision
 * Workforce scheduling and coverage management
 * Task coordination and workflow execution
 * Service quality and performance monitoring`,
-              },
-            },
-          ],
-        },
-        {
-          node: "b046ff0d2",
-          element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "b318cd31c",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Delivering Measurable Business Value",
-              },
-            },
-          ],
-        },
-        {
-          node: "88e7447e8",
-          element: ROW,
-          data: { layout: "[25,25,25,25]", spacing: 4, class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "c3f682693",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "51ecde733",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Site Readiness & Operational Continuity panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "be19d8e80",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Site Readiness & Operational Continuity",
-                        text: "Maintain dependable workforce coverage and coordinated execution of daily site requirements.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Building2",
                       },
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "df0dba83a",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "8fdd8ad00",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Management Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "037e3fc5c",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Delivering Measurable Business Value", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
                   elements: [
                     {
-                      node: "8ddf79ca8",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Management Efficiency",
-                        text: "Reduce day-to-day supervisory demands through Primstone-led operational teams, allowing client leadership to focus on core business priorities.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Briefcase",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "1cffaf64f",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "2778ade2b",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Labor Productivity & Cost Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "3cbf10c26",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Labor Productivity & Cost Efficiency",
-                        text: "Align workforce resources, schedules and task assignments with site-specific operational requirements.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Gauge",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "e7d8e5c5c",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "87b4f1901",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Service Quality & Accountability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "a5e610860",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Service Quality & Accountability",
-                        text: "Reinforce client-defined service standards through structured oversight, workforce visibility and performance reporting.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "BadgeCheck",
-                      },
+                      node: "88e7447e8",
+                      element: ROW,
+                      data: { layout: "[25,25,25,25]", spacing: 4, class: "w-full" },
+                      elements: [
+                        {
+                          node: "c3f682693",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "51ecde733",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Site Readiness & Operational Continuity panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "be19d8e80",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Site Readiness & Operational Continuity",
+                                    text: "Maintain dependable workforce coverage and coordinated execution of daily site requirements.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Building2",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "df0dba83a",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "8fdd8ad00",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Management Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "8ddf79ca8",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Management Efficiency",
+                                    text: "Reduce day-to-day supervisory demands through Primstone-led operational teams, allowing client leadership to focus on core business priorities.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Briefcase",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "1cffaf64f",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "2778ade2b",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Labor Productivity & Cost Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "3cbf10c26",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Labor Productivity & Cost Efficiency",
+                                    text: "Align workforce resources, schedules and task assignments with site-specific operational requirements.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Gauge",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "e7d8e5c5c",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "87b4f1901",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Service Quality & Accountability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "a5e610860",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Service Quality & Accountability",
+                                    text: "Reinforce client-defined service standards through structured oversight, workforce visibility and performance reporting.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "BadgeCheck",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
                     },
                   ],
                 },
@@ -1453,203 +1437,199 @@ export default defineEntity({
           ],
         },
         {
-          node: "2f32f1de0",
+          node: "741631460",
           element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-8" },
+          data: { tag: "div", class: "w-full max-w-6xl mx-auto mb-6" },
           elements: [
             {
-              node: "2b133ec05",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Core Service Capabilities",
-              },
-            },
-            {
-              node: "e658311bf",
-              element: MARKDOWN,
-              data: {
-                label: "List",
-                class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
-                value: `* Frontline guest and customer service support
+              node: "928c683ca",
+              element: ACCORDION,
+              data: { class: "bg-card" },
+              elements: [
+                {
+                  node: "e8328892c",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Core Service Capabilities", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
+                  elements: [
+                    {
+                      node: "e658311bf",
+                      element: MARKDOWN,
+                      data: {
+                        label: "List",
+                        class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
+                        value: `* Frontline guest and customer service support
 * Customer assistance and service coordination
 * Administrative and back-office support
 * Workforce scheduling and coverage management
 * Seasonal and peak-demand workforce deployment
 * Service quality and performance monitoring`,
-              },
-            },
-          ],
-        },
-        {
-          node: "4c182eafe",
-          element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "5420df61f",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Delivering Measurable Business Value",
-              },
-            },
-          ],
-        },
-        {
-          node: "00e12cb62",
-          element: ROW,
-          data: { layout: "[25,25,25,25]", spacing: 4, class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "b5fefe496",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "6788ce9dc",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Guest & Customer Experience panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "4a9c9ddbf",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Guest & Customer Experience",
-                        text: "Support customer satisfaction through professional interactions, responsive assistance and consistent service delivery.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Smile",
                       },
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "50646b688",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "0fc1c6ee0",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Service Excellence & Brand Standards panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "0deca8604",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Delivering Measurable Business Value", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
                   elements: [
                     {
-                      node: "f63bad941",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Service Excellence & Brand Standards",
-                        text: "Reinforce client-defined service expectations and brand standards through structured workforce preparation and performance oversight.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Award",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "0d19ec3f2",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "f43adf033",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Labor Productivity & Cost Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "2cd5b93bf",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Labor Productivity & Cost Efficiency",
-                        text: "Align workforce resources with customer volumes, operating schedules and service demand.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Gauge",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "8c66545fc",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "8e8e9f291",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Workforce Responsiveness & Accountability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "0454163b2",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Workforce Responsiveness & Accountability",
-                        text: "Adapt workforce coverage to changing business needs while maintaining attendance visibility and measurable performance oversight.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "UserCheck",
-                      },
+                      node: "00e12cb62",
+                      element: ROW,
+                      data: { layout: "[25,25,25,25]", spacing: 4, class: "w-full" },
+                      elements: [
+                        {
+                          node: "b5fefe496",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "6788ce9dc",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Guest & Customer Experience panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "4a9c9ddbf",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Guest & Customer Experience",
+                                    text: "Support customer satisfaction through professional interactions, responsive assistance and consistent service delivery.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Smile",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "50646b688",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "0fc1c6ee0",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Service Excellence & Brand Standards panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "f63bad941",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Service Excellence & Brand Standards",
+                                    text: "Reinforce client-defined service expectations and brand standards through structured workforce preparation and performance oversight.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Award",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "0d19ec3f2",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "f43adf033",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Labor Productivity & Cost Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "2cd5b93bf",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Labor Productivity & Cost Efficiency",
+                                    text: "Align workforce resources with customer volumes, operating schedules and service demand.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Gauge",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "8c66545fc",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "8e8e9f291",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Workforce Responsiveness & Accountability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "0454163b2",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Workforce Responsiveness & Accountability",
+                                    text: "Adapt workforce coverage to changing business needs while maintaining attendance visibility and measurable performance oversight.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "UserCheck",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
                     },
                   ],
                 },
@@ -1752,203 +1732,199 @@ export default defineEntity({
           ],
         },
         {
-          node: "7b4910f79",
+          node: "b77c74e28",
           element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-8" },
+          data: { tag: "div", class: "w-full max-w-6xl mx-auto mb-6" },
           elements: [
             {
-              node: "b4082b92d",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Core Service Capabilities",
-              },
-            },
-            {
-              node: "83867af6a",
-              element: MARKDOWN,
-              data: {
-                label: "List",
-                class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
-                value: `* Daily store operations and site readiness
+              node: "15fa2f977",
+              element: ACCORDION,
+              data: { class: "bg-card" },
+              elements: [
+                {
+                  node: "c918c3baa",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Core Service Capabilities", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
+                  elements: [
+                    {
+                      node: "83867af6a",
+                      element: MARKDOWN,
+                      data: {
+                        label: "List",
+                        class: "[&_ul]:grid [&_ul]:sm:grid-cols-2 [&_ul]:lg:grid-cols-3 [&_ul]:gap-x-6 [&_ul]:gap-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-muted-foreground",
+                        value: `* Daily store operations and site readiness
 * Inventory and merchandise support
 * Frontline customer service and assistance
 * Workforce scheduling and coverage management
 * Seasonal and peak-demand workforce deployment
 * Service quality and performance monitoring`,
-              },
-            },
-          ],
-        },
-        {
-          node: "5e3e1357b",
-          element: DIV,
-          data: { tag: "div", class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "5b461e3bd",
-              element: DIV,
-              data: {
-                tag: "div",
-                class: "text-sm font-semibold uppercase tracking-wider text-primary mb-3",
-                text: "Delivering Measurable Business Value",
-              },
-            },
-          ],
-        },
-        {
-          node: "4732f671f",
-          element: ROW,
-          data: { layout: "[25,25,25,25]", spacing: 4, class: "max-w-6xl mx-auto mb-4" },
-          elements: [
-            {
-              node: "e6dd53307",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "4727e0edb",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Workforce Scalability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "17d2a0466",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Workforce Scalability",
-                        text: "Adapt workforce capacity to seasonal fluctuations, promotional periods and changing customer demand.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "TrendingUp",
                       },
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "c25a09f14",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "e311c2edf",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Store Readiness & Operational Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "5289f59fe",
+                  element: ACCORDION_ITEM,
+                  data: { title: "Delivering Measurable Business Value", class: "rounded-xl [&>summary]:text-sm [&>summary]:font-semibold [&>summary]:uppercase [&>summary]:tracking-wider [&>summary]:text-primary" },
                   elements: [
                     {
-                      node: "3dd69bd8e",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Store Readiness & Operational Efficiency",
-                        text: "Support coordinated daily operations, inventory activities and consistent execution of store requirements.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Store",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "f05f596a6",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "2ec570e4a",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Labor Productivity & Cost Efficiency panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "1f0e0f86c",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Labor Productivity & Cost Efficiency",
-                        text: "Align workforce deployment with customer traffic, workload volumes and operating schedules.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "Gauge",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "23e051f6e",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "d5f091894",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Customer Experience & Service Accountability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "cead7eef2",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Customer Experience & Service Accountability",
-                        text: "Reinforce client-defined service standards through professional workforce deployment, attendance visibility and performance reporting.",
-                        class: "text-center",
-                        variant: "plain",
-                        icon_position: "top",
-                        align: "center",
-                        icon_size: "md",
-                        icon: "BadgeCheck",
-                      },
+                      node: "4732f671f",
+                      element: ROW,
+                      data: { layout: "[25,25,25,25]", spacing: 4, class: "w-full" },
+                      elements: [
+                        {
+                          node: "e6dd53307",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "4727e0edb",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Workforce Scalability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "17d2a0466",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Workforce Scalability",
+                                    text: "Adapt workforce capacity to seasonal fluctuations, promotional periods and changing customer demand.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "TrendingUp",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "c25a09f14",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "e311c2edf",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Store Readiness & Operational Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "3dd69bd8e",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Store Readiness & Operational Efficiency",
+                                    text: "Support coordinated daily operations, inventory activities and consistent execution of store requirements.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Store",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "f05f596a6",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "2ec570e4a",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Labor Productivity & Cost Efficiency panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "1f0e0f86c",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Labor Productivity & Cost Efficiency",
+                                    text: "Align workforce deployment with customer traffic, workload volumes and operating schedules.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "Gauge",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                        {
+                          node: "23e051f6e",
+                          element: COL,
+                          data: {},
+                          elements: [
+                            {
+                              node: "d5f091894",
+                              element: PANEL,
+                              data: {
+                                bg_color: "none",
+                                border_color: "none",
+                                hoverable: false,
+                                focusable: false,
+                                backdrop_blur: false,
+                                padding: "none",
+                                rounded: "none",
+                                label: "Customer Experience & Service Accountability panel",
+                                class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                              },
+                              elements: [
+                                {
+                                  node: "cead7eef2",
+                                  element: FEATURE_CARD,
+                                  data: {
+                                    title: "Customer Experience & Service Accountability",
+                                    text: "Reinforce client-defined service standards through professional workforce deployment, attendance visibility and performance reporting.",
+                                    class: "text-center",
+                                    variant: "plain",
+                                    icon_position: "top",
+                                    align: "center",
+                                    icon_size: "md",
+                                    icon: "BadgeCheck",
+                                  },
+                                },
+                              ],
+                            },
+                          ],
+                        },
+                      ],
                     },
                   ],
                 },
@@ -2048,7 +2024,7 @@ export default defineEntity({
                         label: "Request a Business Consultation",
                         to: "/contact#business-inquiry",
                         variant: "secondary",
-                        class: "inline-block w-full text-center bg-background text-primary hover:bg-background/90 px-6 py-3 rounded-lg font-semibold",
+                        class: "inline-block w-full h-auto !whitespace-normal text-center bg-background text-primary hover:bg-background/90 px-6 py-3 rounded-lg font-semibold",
                       },
                     },
                     {
@@ -2058,7 +2034,7 @@ export default defineEntity({
                         label: "Download Our Corporate Capability Statement",
                         to: "/capability-statement",
                         variant: "ghost",
-                        class: "inline-block w-full text-center border border-white/60 !text-white hover:bg-white/10 px-6 py-3 rounded-lg font-semibold mt-3",
+                        class: "inline-block w-full h-auto !whitespace-normal text-center border border-white/60 !text-white hover:bg-white/10 px-6 py-3 rounded-lg font-semibold mt-3",
                       },
                     },
                   ],

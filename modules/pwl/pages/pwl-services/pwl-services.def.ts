@@ -11,7 +11,7 @@ export default defineEntity({
       element: BANNER,
       data: {
         text: "Workforce & Operational Solutions",
-        class: "min-h-[50vh] bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-r md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
+        class: "bg-gradient-to-b from-[#0d2b20]/85 via-[#0d2b20]/70 to-[#164A36]/60 md:bg-gradient-to-l md:from-[#0d2b20] md:from-30% md:via-[#164A36]/85 md:via-50% md:to-[#164A36]/10 md:to-75%",
         background_image: [
           {
             name: "14_Solutions_Banner.webp",
@@ -21,27 +21,29 @@ export default defineEntity({
             previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480856/loopar/dev/pwl/public/14_Solutions_Banner_n7awr4.webp",
           },
         ],
-        background_class: "max-md:[&>*]:![background-position:72%_center]",
+        background_class: "-scale-x-100 max-md:[&>*]:![background-position:72%_center]",
         background_color: "{\"r\":13,\"g\":43,\"b\":32,\"a\":1}",
         background_blend_mode: "normal",
         background_size: "cover",
         background_position: "40% center",
         animation: "drift-right",
         animation_duration: "2500",
+        full_height: 1,
       },
       elements: [
         {
           node: "5220c99f5",
           element: DIV,
           data: {
-            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg",
+            class: "w-full max-w-6xl mx-auto px-4 py-10 md:py-14 text-white [&_p]:!text-[#F4F5F1] [&_p]:!text-lg md:[@media(max-height:950px)]:!py-6 md:[@media(max-height:950px)]:[&_h1]:!text-5xl md:[@media(max-height:950px)]:[&_h1]:!mb-3 md:[@media(max-height:950px)]:[&_p]:!text-base md:[@media(max-height:950px)]:[&_p]:!leading-snug md:[@media(max-height:950px)]:[&_p]:!mb-3",
           },
           elements: [
             {
               node: "2f0490bdd",
               element: ROW,
-              data: { layout: "[58,42]", spacing: 4, class: "items-center" },
+              data: { layout: "[42,58]", spacing: 4, class: "items-center" },
               elements: [
+                { node: "5bd202917", element: COL, data: { class: "hidden md:block" } },
                 {
                   node: "eb1355588",
                   element: COL,
@@ -116,7 +118,6 @@ export default defineEntity({
                     },
                   ],
                 },
-                { node: "5bd202917", element: COL, data: { class: "hidden md:block" } },
               ],
             },
           ],
@@ -404,574 +405,581 @@ export default defineEntity({
           ],
         },
         {
-          node: "cce1dd3df",
-          element: ROW,
-          data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          node: "95da0e57e",
+          element: DIV,
+          data: { class: "w-full space-y-4 mb-6" },
           elements: [
             {
-              node: "482b37eaa",
-              element: COL,
-              data: {},
+              node: "cce1dd3df",
+              element: ROW,
+              data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "e4361b053",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "1. Fleet & Vehicle Operations",
-                    class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "482b37eaa",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "8fe074735",
-                      element: FEATURE_CARD,
+                      node: "e4361b053",
+                      element: PANEL,
                       data: {
-                        title: "1. Fleet & Vehicle Operations",
-                        variant: "elevated",
-                        content_position: "overlay",
-                        image_height: "h-48",
-                        overlay_intensity: "strong",
-                        hover_effect: 1,
-                        align: "start",
-                        background_image: [
-                          {
-                            name: "02_Service_Fleet.webp",
-                            size: 135336,
-                            type: "image",
-                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
-                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "1. Fleet & Vehicle Operations",
+                        class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "8fe074735",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "1. Fleet & Vehicle Operations",
+                            variant: "elevated",
+                            content_position: "overlay",
+                            image_height: "aspect-video",
+                            overlay_intensity: "light",
+                            hover_effect: 1,
+                            align: "start",
+                            background_image: [
+                              {
+                                name: "02_Service_Fleet.webp",
+                                size: 135336,
+                                type: "image",
+                                src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
+                                previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480853/loopar/dev/pwl/public/02_Service_Fleet_sh3aoc.webp",
+                              },
+                            ],
+                            class: "mb-4",
                           },
-                        ],
-                        class: "mb-4",
-                      },
-                    },
-                    {
-                      node: "fac4f0b25",
-                      element: DIV,
-                      data: {
-                        class: "text-lg font-semibold mb-3",
-                        text: "Fleet Readiness. Efficient Turnaround. Service Consistency.",
-                      },
-                    },
-                    {
-                      node: "7ee79c3c1",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Integrated operational services supporting vehicle rental, fleet management and automotive operations through coordinated vehicle preparation, movement and readiness activities that support fleet availability and efficient turnaround.",
-                        class: "text-muted-foreground mb-3",
-                      },
-                    },
-                    {
-                      node: "43948546c",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Core Capabilities",
-                      },
-                    },
-                    {
-                      node: "b8f1f79c1",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Vehicle cleaning and preparation
+                        },
+                        {
+                          node: "fac4f0b25",
+                          element: DIV,
+                          data: {
+                            class: "text-lg font-semibold mb-3",
+                            text: "Fleet Readiness. Efficient Turnaround. Service Consistency.",
+                          },
+                        },
+                        {
+                          node: "7ee79c3c1",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Integrated operational services supporting vehicle rental, fleet management and automotive operations through coordinated vehicle preparation, movement and readiness activities that support fleet availability and efficient turnaround.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "43948546c",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Core Capabilities",
+                          },
+                        },
+                        {
+                          node: "b8f1f79c1",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Vehicle cleaning and preparation
 * Vehicle staging, movement and repositioning
 * Vehicle readiness and inspection coordination
 * Fleet turnaround and workflow management
 * Vehicle preparation quality oversight`,
-                      },
-                    },
-                    {
-                      node: "1590d8d20",
-                      element: LINK,
-                      data: {
-                        label: "View Service Details",
-                        to: "/solutions/collection?collection=Service&detailSlug=fleet-support-vehicle-preparation",
-                        variant: "outline",
-                        class: "inline-block mt-4 text-primary font-semibold hover:underline",
-                      },
+                          },
+                        },
+                        {
+                          node: "1590d8d20",
+                          element: LINK,
+                          data: {
+                            label: "View Service Details",
+                            to: "/solutions/collection?collection=Service&detailSlug=fleet-support-vehicle-preparation",
+                            variant: "outline",
+                            class: "inline-block mt-4 text-primary font-semibold hover:underline",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "ea0ee422a",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "f2c472d84",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "2. Logistics & Dispatch",
-                    class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "ea0ee422a",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "921fd01c6",
-                      element: FEATURE_CARD,
+                      node: "f2c472d84",
+                      element: PANEL,
                       data: {
-                        title: "2. Logistics & Dispatch",
-                        variant: "elevated",
-                        content_position: "overlay",
-                        image_height: "h-48",
-                        overlay_intensity: "strong",
-                        hover_effect: 1,
-                        align: "start",
-                        background_image: [
-                          {
-                            name: "03_Service_Logistics.webp",
-                            size: 119756,
-                            type: "image",
-                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/03_Service_Logistics_t4vuoq.webp",
-                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480853/loopar/dev/pwl/public/03_Service_Logistics_t4vuoq.webp",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "2. Logistics & Dispatch",
+                        class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "921fd01c6",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "2. Logistics & Dispatch",
+                            variant: "elevated",
+                            content_position: "overlay",
+                            image_height: "aspect-video",
+                            overlay_intensity: "light",
+                            hover_effect: 1,
+                            align: "start",
+                            background_image: [
+                              {
+                                name: "03_Service_Logistics.webp",
+                                size: 119756,
+                                type: "image",
+                                src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480853/loopar/dev/pwl/public/03_Service_Logistics_t4vuoq.webp",
+                                previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480853/loopar/dev/pwl/public/03_Service_Logistics_t4vuoq.webp",
+                              },
+                            ],
+                            class: "mb-4",
                           },
-                        ],
-                        class: "mb-4",
-                      },
-                    },
-                    {
-                      node: "6430d8c6d",
-                      element: DIV,
-                      data: {
-                        class: "text-lg font-semibold mb-3",
-                        text: "Coordinated Workflows. Efficient Resource Utilization.",
-                      },
-                    },
-                    {
-                      node: "1b4ec402e",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Workforce and operational services supporting transportation, distribution and logistics environments through coordinated dispatch activities, resource allocation and workflow execution that strengthen operational throughput and service reliability.",
-                        class: "text-muted-foreground mb-3",
-                      },
-                    },
-                    {
-                      node: "5c0cd1d53",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Core Capabilities",
-                      },
-                    },
-                    {
-                      node: "72b5feb9b",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Dispatch coordination and operational communication
+                        },
+                        {
+                          node: "6430d8c6d",
+                          element: DIV,
+                          data: {
+                            class: "text-lg font-semibold mb-3",
+                            text: "Coordinated Workflows. Efficient Resource Utilization.",
+                          },
+                        },
+                        {
+                          node: "1b4ec402e",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Workforce and operational services supporting transportation, distribution and logistics environments through coordinated dispatch activities, resource allocation and workflow execution that strengthen operational throughput and service reliability.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "5c0cd1d53",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Core Capabilities",
+                          },
+                        },
+                        {
+                          node: "72b5feb9b",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Dispatch coordination and operational communication
 * Workforce scheduling and resource assignments
 * Distribution and logistics operations support
 * Workload coordination and operational flow management
 * Operational activity tracking and reporting`,
-                      },
-                    },
-                    {
-                      node: "6a5182fa6",
-                      element: LINK,
-                      data: {
-                        label: "View Service Details",
-                        to: "/solutions/collection?collection=Service&detailSlug=logistics-dispatch-coordination",
-                        variant: "outline",
-                        class: "inline-block mt-4 text-primary font-semibold hover:underline",
-                      },
+                          },
+                        },
+                        {
+                          node: "6a5182fa6",
+                          element: LINK,
+                          data: {
+                            label: "View Service Details",
+                            to: "/solutions/collection?collection=Service&detailSlug=logistics-dispatch-coordination",
+                            variant: "outline",
+                            class: "inline-block mt-4 text-primary font-semibold hover:underline",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
               ],
             },
-          ],
-        },
-        {
-          node: "f0877858d",
-          element: ROW,
-          data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
-          elements: [
             {
-              node: "dda56aa17",
-              element: COL,
-              data: {},
+              node: "f0877858d",
+              element: ROW,
+              data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "b70491645",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "3. Customer Service & Administration",
-                    class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "dda56aa17",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "24657cee0",
-                      element: FEATURE_CARD,
+                      node: "b70491645",
+                      element: PANEL,
                       data: {
-                        title: "3. Customer Service & Administration",
-                        variant: "elevated",
-                        content_position: "overlay",
-                        image_height: "h-48",
-                        overlay_intensity: "strong",
-                        hover_effect: 1,
-                        align: "start",
-                        background_image: [
-                          {
-                            name: "04_Service_Customer.webp",
-                            size: 118520,
-                            type: "image",
-                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
-                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "3. Customer Service & Administration",
+                        class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "24657cee0",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "3. Customer Service & Administration",
+                            variant: "elevated",
+                            content_position: "overlay",
+                            image_height: "aspect-video",
+                            overlay_intensity: "light",
+                            hover_effect: 1,
+                            align: "start",
+                            background_image: [
+                              {
+                                name: "04_Service_Customer.webp",
+                                size: 118520,
+                                type: "image",
+                                src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
+                                previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/04_Service_Customer_ye7yy6.webp",
+                              },
+                            ],
+                            class: "mb-4",
                           },
-                        ],
-                        class: "mb-4",
-                      },
-                    },
-                    {
-                      node: "721896e69",
-                      element: DIV,
-                      data: { class: "text-lg font-semibold mb-3", text: "Service Excellence. Administrative Efficiency." },
-                    },
-                    {
-                      node: "a7bf8cb83",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Dedicated workforce and operational services supporting customer-facing and administrative functions, reinforcing service responsiveness, professional customer interactions and efficient business operations.",
-                        class: "text-muted-foreground mb-3",
-                      },
-                    },
-                    {
-                      node: "7004d801c",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Core Capabilities",
-                      },
-                    },
-                    {
-                      node: "43799c1e9",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Frontline customer and guest services
+                        },
+                        {
+                          node: "721896e69",
+                          element: DIV,
+                          data: { class: "text-lg font-semibold mb-3", text: "Service Excellence. Administrative Efficiency." },
+                        },
+                        {
+                          node: "a7bf8cb83",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Dedicated workforce and operational services supporting customer-facing and administrative functions, reinforcing service responsiveness, professional customer interactions and efficient business operations.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "7004d801c",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Core Capabilities",
+                          },
+                        },
+                        {
+                          node: "43799c1e9",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Frontline customer and guest services
 * Customer assistance and service coordination
 * Administrative and back-office support
 * Operational documentation and record management
 * Customer service process coordination`,
-                      },
-                    },
-                    {
-                      node: "f378e7676",
-                      element: LINK,
-                      data: {
-                        label: "View Service Details",
-                        to: "/solutions/collection?collection=Service&detailSlug=customer-service-administrative-support",
-                        variant: "outline",
-                        class: "inline-block mt-4 text-primary font-semibold hover:underline",
-                      },
+                          },
+                        },
+                        {
+                          node: "f378e7676",
+                          element: LINK,
+                          data: {
+                            label: "View Service Details",
+                            to: "/solutions/collection?collection=Service&detailSlug=customer-service-administrative-support",
+                            variant: "outline",
+                            class: "inline-block mt-4 text-primary font-semibold hover:underline",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "ba9d8d73e",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "2b22a312d",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "4. Site & Facility Operations",
-                    class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "ba9d8d73e",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "f9ddffc2d",
-                      element: FEATURE_CARD,
+                      node: "2b22a312d",
+                      element: PANEL,
                       data: {
-                        title: "4. Site & Facility Operations",
-                        variant: "elevated",
-                        content_position: "overlay",
-                        image_height: "h-48",
-                        overlay_intensity: "strong",
-                        hover_effect: 1,
-                        align: "start",
-                        background_image: [
-                          {
-                            name: "05_Service_Facility.webp",
-                            size: 87434,
-                            type: "image",
-                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/05_Service_Facility_etvvon.webp",
-                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/05_Service_Facility_etvvon.webp",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "4. Site & Facility Operations",
+                        class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "f9ddffc2d",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "4. Site & Facility Operations",
+                            variant: "elevated",
+                            content_position: "overlay",
+                            image_height: "aspect-video",
+                            overlay_intensity: "light",
+                            hover_effect: 1,
+                            align: "start",
+                            background_image: [
+                              {
+                                name: "05_Service_Facility.webp",
+                                size: 87434,
+                                type: "image",
+                                src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/05_Service_Facility_etvvon.webp",
+                                previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/05_Service_Facility_etvvon.webp",
+                              },
+                            ],
+                            class: "mb-4",
                           },
-                        ],
-                        class: "mb-4",
-                      },
-                    },
-                    {
-                      node: "9cd5cd7f4",
-                      element: DIV,
-                      data: { class: "text-lg font-semibold mb-3", text: "Site Readiness. Reliable Daily Execution." },
-                    },
-                    {
-                      node: "92307ba41",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Structured operational services supporting commercial facilities and operating sites through coordinated workforce deployment, site readiness activities and consistent execution of daily service requirements.",
-                        class: "text-muted-foreground mb-3",
-                      },
-                    },
-                    {
-                      node: "4b7c9b4b9",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Core Capabilities",
-                      },
-                    },
-                    {
-                      node: "6dcbdc720",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Site preparation and readiness support
+                        },
+                        {
+                          node: "9cd5cd7f4",
+                          element: DIV,
+                          data: { class: "text-lg font-semibold mb-3", text: "Site Readiness. Reliable Daily Execution." },
+                        },
+                        {
+                          node: "92307ba41",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Structured operational services supporting commercial facilities and operating sites through coordinated workforce deployment, site readiness activities and consistent execution of daily service requirements.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "4b7c9b4b9",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Core Capabilities",
+                          },
+                        },
+                        {
+                          node: "6dcbdc720",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Site preparation and readiness support
 * Daily facility operations support
 * Task assignments and service coordination
 * Site workforce deployment and coverage management
 * Service-standard monitoring and operational reporting`,
-                      },
-                    },
-                    {
-                      node: "e16488bc9",
-                      element: LINK,
-                      data: {
-                        label: "View Service Details",
-                        to: "/solutions/collection?collection=Service&detailSlug=site-facility-operations-support",
-                        variant: "outline",
-                        class: "inline-block mt-4 text-primary font-semibold hover:underline",
-                      },
+                          },
+                        },
+                        {
+                          node: "e16488bc9",
+                          element: LINK,
+                          data: {
+                            label: "View Service Details",
+                            to: "/solutions/collection?collection=Service&detailSlug=site-facility-operations-support",
+                            variant: "outline",
+                            class: "inline-block mt-4 text-primary font-semibold hover:underline",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
               ],
             },
-          ],
-        },
-        {
-          node: "3670ac836",
-          element: ROW,
-          data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
-          elements: [
             {
-              node: "9bc3241ca",
-              element: COL,
-              data: {},
+              node: "3670ac836",
+              element: ROW,
+              data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "1d4ac16bc",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "5. Customized Operational Services",
-                    class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "9bc3241ca",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "bba497ba3",
-                      element: FEATURE_CARD,
+                      node: "1d4ac16bc",
+                      element: PANEL,
                       data: {
-                        title: "5. Customized Operational Services",
-                        variant: "elevated",
-                        content_position: "overlay",
-                        image_height: "h-48",
-                        overlay_intensity: "strong",
-                        hover_effect: 1,
-                        align: "start",
-                        background_image: [
-                          {
-                            name: "06_Service_Customized.webp",
-                            size: 117996,
-                            type: "image",
-                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/06_Service_Customized_yx2gwe.webp",
-                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/06_Service_Customized_yx2gwe.webp",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "5. Customized Operational Services",
+                        class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "bba497ba3",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "5. Customized Operational Services",
+                            variant: "elevated",
+                            content_position: "overlay",
+                            image_height: "aspect-video",
+                            overlay_intensity: "light",
+                            hover_effect: 1,
+                            align: "start",
+                            background_image: [
+                              {
+                                name: "06_Service_Customized.webp",
+                                size: 117996,
+                                type: "image",
+                                src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/06_Service_Customized_yx2gwe.webp",
+                                previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/06_Service_Customized_yx2gwe.webp",
+                              },
+                            ],
+                            class: "mb-4",
                           },
-                        ],
-                        class: "mb-4",
-                      },
-                    },
-                    {
-                      node: "6e6c547af",
-                      element: DIV,
-                      data: {
-                        class: "text-lg font-semibold mb-3",
-                        text: "Tailored Service Programs. Defined Business Outcomes.",
-                      },
-                    },
-                    {
-                      node: "a9ea6184c",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Customized managed service programs designed around client-specific operational requirements, workflows, service standards and performance objectives, providing a structured approach to outsourced operational execution.",
-                        class: "text-muted-foreground mb-3",
-                      },
-                    },
-                    {
-                      node: "ffbb7aa67",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Core Capabilities",
-                      },
-                    },
-                    {
-                      node: "4a6a17063",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Client-specific operational service design
+                        },
+                        {
+                          node: "6e6c547af",
+                          element: DIV,
+                          data: {
+                            class: "text-lg font-semibold mb-3",
+                            text: "Tailored Service Programs. Defined Business Outcomes.",
+                          },
+                        },
+                        {
+                          node: "a9ea6184c",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Customized managed service programs designed around client-specific operational requirements, workflows, service standards and performance objectives, providing a structured approach to outsourced operational execution.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "ffbb7aa67",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Core Capabilities",
+                          },
+                        },
+                        {
+                          node: "4a6a17063",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Client-specific operational service design
 * Dedicated managed workforce programs
 * Customized workflow and service delivery management
 * Client-defined performance measurement and reporting
 * Scalable service delivery and continuous improvement`,
-                      },
-                    },
-                    {
-                      node: "bc32d65b7",
-                      element: LINK,
-                      data: {
-                        label: "View Service Details",
-                        to: "/solutions/collection?collection=Service&detailSlug=customized-workforce-solutions",
-                        variant: "outline",
-                        class: "inline-block mt-4 text-primary font-semibold hover:underline",
-                      },
+                          },
+                        },
+                        {
+                          node: "bc32d65b7",
+                          element: LINK,
+                          data: {
+                            label: "View Service Details",
+                            to: "/solutions/collection?collection=Service&detailSlug=customized-workforce-solutions",
+                            variant: "outline",
+                            class: "inline-block mt-4 text-primary font-semibold hover:underline",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "4166112a1",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "1eb67e69b",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "6. Workforce Staffing Solutions",
-                    class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "4166112a1",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "e4764e07d",
-                      element: FEATURE_CARD,
+                      node: "1eb67e69b",
+                      element: PANEL,
                       data: {
-                        title: "6. Workforce Staffing Solutions",
-                        variant: "elevated",
-                        content_position: "overlay",
-                        image_height: "h-48",
-                        overlay_intensity: "strong",
-                        hover_effect: 1,
-                        align: "start",
-                        background_image: [
-                          {
-                            name: "07_Service_Staffing.webp",
-                            size: 83580,
-                            type: "image",
-                            src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/07_Service_Staffing_ct6v9e.webp",
-                            previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/07_Service_Staffing_ct6v9e.webp",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "6. Workforce Staffing Solutions",
+                        class: "p-4 md:p-5 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "e4764e07d",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "6. Workforce Staffing Solutions",
+                            variant: "elevated",
+                            content_position: "overlay",
+                            image_height: "aspect-video",
+                            overlay_intensity: "light",
+                            hover_effect: 1,
+                            align: "start",
+                            background_image: [
+                              {
+                                name: "07_Service_Staffing.webp",
+                                size: 83580,
+                                type: "image",
+                                src: "https://res.cloudinary.com/dxwex1ys6/image/upload/v1798480854/loopar/dev/pwl/public/07_Service_Staffing_ct6v9e.webp",
+                                previewSrc: "https://res.cloudinary.com/dxwex1ys6/image/upload/c_fill,w_200,h_200,f_auto,q_auto/v1798480854/loopar/dev/pwl/public/07_Service_Staffing_ct6v9e.webp",
+                              },
+                            ],
+                            class: "mb-4",
                           },
-                        ],
-                        class: "mb-4",
-                      },
-                    },
-                    {
-                      node: "1494a4df1",
-                      element: DIV,
-                      data: { class: "text-lg font-semibold mb-3", text: "Qualified Personnel. Flexible Workforce Capacity." },
-                    },
-                    {
-                      node: "c2b85caae",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Flexible workforce staffing services providing qualified personnel aligned with client-defined job requirements, operating schedules and changing business demand, supporting workforce continuity and effective labor utilization.",
-                        class: "text-muted-foreground mb-3",
-                      },
-                    },
-                    {
-                      node: "a03471350",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Core Capabilities",
-                      },
-                    },
-                    {
-                      node: "f7dffec79",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Temporary and ongoing workforce staffing
+                        },
+                        {
+                          node: "1494a4df1",
+                          element: DIV,
+                          data: { class: "text-lg font-semibold mb-3", text: "Qualified Personnel. Flexible Workforce Capacity." },
+                        },
+                        {
+                          node: "c2b85caae",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Flexible workforce staffing services providing qualified personnel aligned with client-defined job requirements, operating schedules and changing business demand, supporting workforce continuity and effective labor utilization.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "a03471350",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Core Capabilities",
+                          },
+                        },
+                        {
+                          node: "f7dffec79",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Temporary and ongoing workforce staffing
 * Seasonal and peak-demand workforce deployment
 * Recruitment, screening and personnel placement
 * Staffing coverage and schedule coordination
 * Attendance monitoring and employment administration`,
-                      },
-                    },
-                    {
-                      node: "453c07af9",
-                      element: LINK,
-                      data: {
-                        label: "View Service Details",
-                        to: "/solutions/collection?collection=Service&detailSlug=temporary-staffing",
-                        variant: "outline",
-                        class: "inline-block mt-4 text-primary font-semibold hover:underline",
-                      },
+                          },
+                        },
+                        {
+                          node: "453c07af9",
+                          element: LINK,
+                          data: {
+                            label: "View Service Details",
+                            to: "/solutions/collection?collection=Service&detailSlug=temporary-staffing",
+                            variant: "outline",
+                            class: "inline-block mt-4 text-primary font-semibold hover:underline",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
@@ -1020,280 +1028,287 @@ export default defineEntity({
           ],
         },
         {
-          node: "361e64b5b",
-          element: ROW,
-          data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          node: "8f3c6e6d1",
+          element: DIV,
+          data: { class: "w-full space-y-4 mb-6" },
           elements: [
             {
-              node: "40c1aa07d",
-              element: COL,
-              data: {},
+              node: "361e64b5b",
+              element: ROW,
+              data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "513733cb2",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "01 — Assess & Design",
-                    class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "40c1aa07d",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "a7b96c5ac",
-                      element: ICON,
-                      data: { icon: "ClipboardList", class: "text-primary mb-3 w-8 h-8" },
-                    },
-                    {
-                      node: "d724b5ffb",
-                      element: HEADING,
-                      data: { text: "01 — Assess & Design", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
-                    },
-                    {
-                      node: "a19657f48",
-                      element: DIV,
-                      data: { class: "text-lg font-semibold mb-3", text: "Operational Assessment & Service Design" },
-                    },
-                    {
-                      node: "44d910614",
-                      element: PARAGRAPH,
+                      node: "513733cb2",
+                      element: PANEL,
                       data: {
-                        text: "Evaluate client operations, workforce demand, service requirements and performance objectives to establish the appropriate service delivery model, scope of work, management responsibilities and success measures.",
-                        class: "text-muted-foreground mb-3",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "01 — Assess & Design",
+                        class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
-                    },
-                    {
-                      node: "281a6dde3",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Key Activities",
-                      },
-                    },
-                    {
-                      node: "e927c3a6b",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Operational and workforce requirements assessment
+                      elements: [
+                        {
+                          node: "a7b96c5ac",
+                          element: ICON,
+                          data: { icon: "ClipboardList", class: "text-primary mb-3 w-8 h-8" },
+                        },
+                        {
+                          node: "d724b5ffb",
+                          element: HEADING,
+                          data: { text: "01 — Assess & Design", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
+                        },
+                        {
+                          node: "a19657f48",
+                          element: DIV,
+                          data: { class: "text-lg font-semibold mb-3", text: "Operational Assessment & Service Design" },
+                        },
+                        {
+                          node: "44d910614",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Evaluate client operations, workforce demand, service requirements and performance objectives to establish the appropriate service delivery model, scope of work, management responsibilities and success measures.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "281a6dde3",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Key Activities",
+                          },
+                        },
+                        {
+                          node: "e927c3a6b",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Operational and workforce requirements assessment
 * Workload and resource planning
 * Service scope and responsibility definition
 * Performance expectations and KPI alignment`,
-                      },
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "f6bcec5ad",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "2b22e1c30",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "02 — Mobilize & Prepare",
-                    class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "f6bcec5ad",
+                  element: COL,
+                  data: {},
                   elements: [
-                    { node: "a48a8d8fa", element: ICON, data: { icon: "Users", class: "text-primary mb-3 w-8 h-8" } },
                     {
-                      node: "4409e00dd",
-                      element: HEADING,
-                      data: { text: "02 — Mobilize & Prepare", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
-                    },
-                    {
-                      node: "47765ad77",
-                      element: DIV,
-                      data: { class: "text-lg font-semibold mb-3", text: "Workforce Readiness & Service Implementation" },
-                    },
-                    {
-                      node: "2dbc0b362",
-                      element: PARAGRAPH,
+                      node: "2b22e1c30",
+                      element: PANEL,
                       data: {
-                        text: "Execute a coordinated mobilization plan encompassing recruitment, workforce screening, onboarding, training, scheduling and deployment, aligned with client operating requirements and established implementation milestones.",
-                        class: "text-muted-foreground mb-3",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "02 — Mobilize & Prepare",
+                        class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
-                    },
-                    {
-                      node: "2daedc279",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Key Activities",
-                      },
-                    },
-                    {
-                      node: "3b55d9f81",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Recruitment and workforce qualification
+                      elements: [
+                        { node: "a48a8d8fa", element: ICON, data: { icon: "Users", class: "text-primary mb-3 w-8 h-8" } },
+                        {
+                          node: "4409e00dd",
+                          element: HEADING,
+                          data: { text: "02 — Mobilize & Prepare", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
+                        },
+                        {
+                          node: "47765ad77",
+                          element: DIV,
+                          data: { class: "text-lg font-semibold mb-3", text: "Workforce Readiness & Service Implementation" },
+                        },
+                        {
+                          node: "2dbc0b362",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Execute a coordinated mobilization plan encompassing recruitment, workforce screening, onboarding, training, scheduling and deployment, aligned with client operating requirements and established implementation milestones.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "2daedc279",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Key Activities",
+                          },
+                        },
+                        {
+                          node: "3b55d9f81",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Recruitment and workforce qualification
 * Onboarding and client-specific training
 * Workforce scheduling and deployment planning
 * Site readiness and implementation coordination`,
-                      },
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
               ],
             },
-          ],
-        },
-        {
-          node: "e29feab3c",
-          element: ROW,
-          data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
-          elements: [
             {
-              node: "3118c4812",
-              element: COL,
-              data: {},
+              node: "e29feab3c",
+              element: ROW,
+              data: { layout: "[50,50]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "9fd06fb56",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "03 — Manage & Execute",
-                    class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "3118c4812",
+                  element: COL,
+                  data: {},
                   elements: [
-                    { node: "f92569d93", element: ICON, data: { icon: "Settings", class: "text-primary mb-3 w-8 h-8" } },
                     {
-                      node: "6e6150880",
-                      element: HEADING,
-                      data: { text: "03 — Manage & Execute", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
-                    },
-                    {
-                      node: "ebeab10c2",
-                      element: DIV,
-                      data: { class: "text-lg font-semibold mb-3", text: "Service Delivery & Operational Management" },
-                    },
-                    {
-                      node: "9262c4845",
-                      element: PARAGRAPH,
+                      node: "9fd06fb56",
+                      element: PANEL,
                       data: {
-                        text: "Deliver services in accordance with the agreed scope, operating procedures and performance standards. Under our managed-service model, Primstone directs daily operational execution and on-site workforce management. Under our staffing model, Primstone coordinates workforce coverage and employment administration while clients retain operational supervision.",
-                        class: "text-muted-foreground mb-3",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "03 — Manage & Execute",
+                        class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
-                    },
-                    {
-                      node: "3816353c7",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Key Activities",
-                      },
-                    },
-                    {
-                      node: "d2af548ac",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Workforce deployment and coverage management
+                      elements: [
+                        { node: "f92569d93", element: ICON, data: { icon: "Settings", class: "text-primary mb-3 w-8 h-8" } },
+                        {
+                          node: "6e6150880",
+                          element: HEADING,
+                          data: { text: "03 — Manage & Execute", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
+                        },
+                        {
+                          node: "ebeab10c2",
+                          element: DIV,
+                          data: { class: "text-lg font-semibold mb-3", text: "Service Delivery & Operational Management" },
+                        },
+                        {
+                          node: "9262c4845",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Deliver services in accordance with the agreed scope, operating procedures and performance standards. Under our managed-service model, Primstone directs daily operational execution and on-site workforce management. Under our staffing model, Primstone coordinates workforce coverage and employment administration while clients retain operational supervision.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "3816353c7",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Key Activities",
+                          },
+                        },
+                        {
+                          node: "d2af548ac",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Workforce deployment and coverage management
 * Service execution aligned with defined responsibilities
 * Attendance monitoring and workforce visibility
 * Service coordination and client communication`,
-                      },
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "6b0f4b3c9",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "c732ff5a5",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "04 — Measure & Improve",
-                    class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "6b0f4b3c9",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "211db1885",
-                      element: ICON,
-                      data: { icon: "ChartColumn", class: "text-primary mb-3 w-8 h-8" },
-                    },
-                    {
-                      node: "1c1eae08f",
-                      element: HEADING,
-                      data: { text: "04 — Measure & Improve", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
-                    },
-                    {
-                      node: "6ad1524b8",
-                      element: DIV,
-                      data: { class: "text-lg font-semibold mb-3", text: "Performance Management & Continuous Improvement" },
-                    },
-                    {
-                      node: "4aeaa9523",
-                      element: PARAGRAPH,
+                      node: "c732ff5a5",
+                      element: PANEL,
                       data: {
-                        text: "Monitor agreed performance indicators and conduct structured performance reviews with client leadership, focusing on operational outcomes under our managed-service model and workforce reliability under our staffing model.",
-                        class: "text-muted-foreground mb-3",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "04 — Measure & Improve",
+                        class: "p-6 md:p-8 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
-                    },
-                    {
-                      node: "3ca649a9a",
-                      element: PARAGRAPH,
-                      data: {
-                        text: "Through real-time workforce visibility, performance reporting and data-driven insights, Primstone identifies improvement opportunities, optimizes resource utilization and strengthens service delivery in alignment with client business objectives.",
-                        class: "text-muted-foreground mb-3",
-                      },
-                    },
-                    {
-                      node: "d4fd62ee5",
-                      element: DIV,
-                      data: {
-                        class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
-                        text: "Key Activities",
-                      },
-                    },
-                    {
-                      node: "7fa846d3b",
-                      element: MARKDOWN,
-                      data: {
-                        label: "List",
-                        class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
-                        value: `* Client-defined KPI monitoring and performance reporting
+                      elements: [
+                        {
+                          node: "211db1885",
+                          element: ICON,
+                          data: { icon: "ChartColumn", class: "text-primary mb-3 w-8 h-8" },
+                        },
+                        {
+                          node: "1c1eae08f",
+                          element: HEADING,
+                          data: { text: "04 — Measure & Improve", class: "text-xl font-bold mb-2", level: "h3", size: "xl" },
+                        },
+                        {
+                          node: "6ad1524b8",
+                          element: DIV,
+                          data: { class: "text-lg font-semibold mb-3", text: "Performance Management & Continuous Improvement" },
+                        },
+                        {
+                          node: "4aeaa9523",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Monitor agreed performance indicators and conduct structured performance reviews with client leadership, focusing on operational outcomes under our managed-service model and workforce reliability under our staffing model.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "3ca649a9a",
+                          element: PARAGRAPH,
+                          data: {
+                            text: "Through real-time workforce visibility, performance reporting and data-driven insights, Primstone identifies improvement opportunities, optimizes resource utilization and strengthens service delivery in alignment with client business objectives.",
+                            class: "text-muted-foreground mb-3",
+                          },
+                        },
+                        {
+                          node: "d4fd62ee5",
+                          element: DIV,
+                          data: {
+                            class: "text-sm font-semibold uppercase tracking-wider text-primary mt-4 mb-2",
+                            text: "Key Activities",
+                          },
+                        },
+                        {
+                          node: "7fa846d3b",
+                          element: MARKDOWN,
+                          data: {
+                            label: "List",
+                            class: "[&_li]:text-muted-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_li]:mb-1",
+                            value: `* Client-defined KPI monitoring and performance reporting
 * Service quality and workforce reliability reviews
 * Performance improvement and corrective action planning
 * Resource optimization and continuous improvement`,
-                      },
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
@@ -1471,234 +1486,241 @@ export default defineEntity({
           ],
         },
         {
-          node: "767bf60fc",
-          element: ROW,
-          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          node: "0e33de0f8",
+          element: DIV,
+          data: { class: "w-full space-y-4 mb-6" },
           elements: [
             {
-              node: "18361c465",
-              element: COL,
-              data: {},
+              node: "767bf60fc",
+              element: ROW,
+              data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "dff32d334",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Defined Service & Performance Standards panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "18361c465",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "ed83b894d",
-                      element: FEATURE_CARD,
+                      node: "dff32d334",
+                      element: PANEL,
                       data: {
-                        title: "Defined Service & Performance Standards",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "wrap",
-                        align: "start",
-                        icon_size: "md",
-                        icon: "Target",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Defined Service & Performance Standards panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
+                      elements: [
+                        {
+                          node: "ed83b894d",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Defined Service & Performance Standards",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "wrap",
+                            align: "start",
+                            icon_size: "md",
+                            icon: "Target",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+                {
+                  node: "77eafed50",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "9f458501d",
+                      element: PANEL,
+                      data: {
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Proactive Client Communication panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "6590d3b6c",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Proactive Client Communication",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "wrap",
+                            align: "start",
+                            icon_size: "md",
+                            icon: "MessagesSquare",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+                {
+                  node: "9083c7c10",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "a4633e2de",
+                      element: PANEL,
+                      data: {
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Transparent Performance Reporting panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "b446aee22",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Transparent Performance Reporting",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "wrap",
+                            align: "start",
+                            icon_size: "md",
+                            icon: "ChartColumn",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
               ],
             },
             {
-              node: "77eafed50",
-              element: COL,
-              data: {},
+              node: "008e35044",
+              element: ROW,
+              data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "9f458501d",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Proactive Client Communication panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "be21aaa56",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "6590d3b6c",
-                      element: FEATURE_CARD,
+                      node: "31ddd4271",
+                      element: PANEL,
                       data: {
-                        title: "Proactive Client Communication",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "wrap",
-                        align: "start",
-                        icon_size: "md",
-                        icon: "MessagesSquare",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Workforce Reliability & Professionalism panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
+                      elements: [
+                        {
+                          node: "f99a4eb0b",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Workforce Reliability & Professionalism",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "wrap",
+                            align: "start",
+                            icon_size: "md",
+                            icon: "UserCheck",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "9083c7c10",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "a4633e2de",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Transparent Performance Reporting panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "1df1dbe95",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "b446aee22",
-                      element: FEATURE_CARD,
+                      node: "a994af58e",
+                      element: PANEL,
                       data: {
-                        title: "Transparent Performance Reporting",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "wrap",
-                        align: "start",
-                        icon_size: "md",
-                        icon: "ChartColumn",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Service Quality & Accountability panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
+                      elements: [
+                        {
+                          node: "130d62427",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Service Quality & Accountability",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "wrap",
+                            align: "start",
+                            icon_size: "md",
+                            icon: "BadgeCheck",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-          ],
-        },
-        {
-          node: "008e35044",
-          element: ROW,
-          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
-          elements: [
-            {
-              node: "be21aaa56",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "31ddd4271",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Workforce Reliability & Professionalism panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "c03b12be9",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "f99a4eb0b",
-                      element: FEATURE_CARD,
+                      node: "ac63d4b4e",
+                      element: PANEL,
                       data: {
-                        title: "Workforce Reliability & Professionalism",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "wrap",
-                        align: "start",
-                        icon_size: "md",
-                        icon: "UserCheck",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Continuous Performance Improvement panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "1df1dbe95",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "a994af58e",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Service Quality & Accountability panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "130d62427",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Service Quality & Accountability",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "wrap",
-                        align: "start",
-                        icon_size: "md",
-                        icon: "BadgeCheck",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "c03b12be9",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "ac63d4b4e",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Continuous Performance Improvement panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "6a97cde21",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Continuous Performance Improvement",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "wrap",
-                        align: "start",
-                        icon_size: "md",
-                        icon: "TrendingUp",
-                      },
+                      elements: [
+                        {
+                          node: "6a97cde21",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Continuous Performance Improvement",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "wrap",
+                            align: "start",
+                            icon_size: "md",
+                            icon: "TrendingUp",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
@@ -1819,240 +1841,247 @@ export default defineEntity({
           ],
         },
         {
-          node: "cd225274a",
-          element: ROW,
-          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
+          node: "9022e3bb1",
+          element: DIV,
+          data: { class: "w-full space-y-4 mb-6" },
           elements: [
             {
-              node: "400122f2e",
-              element: COL,
-              data: {},
+              node: "cd225274a",
+              element: ROW,
+              data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "e730d7e62",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "GPS-Enabled Attendance Verification panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "400122f2e",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "0f2502171",
-                      element: FEATURE_CARD,
+                      node: "e730d7e62",
+                      element: PANEL,
                       data: {
-                        title: "GPS-Enabled Attendance Verification",
-                        text: "Verify workforce attendance at designated work locations, reinforcing labor accountability, accurate attendance reporting and effective workforce oversight.",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "inline",
-                        align: "start",
-                        icon_size: "lg",
-                        icon: "MapPin",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "GPS-Enabled Attendance Verification panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
+                      elements: [
+                        {
+                          node: "0f2502171",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "GPS-Enabled Attendance Verification",
+                            text: "Verify workforce attendance at designated work locations, reinforcing labor accountability, accurate attendance reporting and effective workforce oversight.",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "inline",
+                            align: "start",
+                            icon_size: "lg",
+                            icon: "MapPin",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+                {
+                  node: "f727e1ecb",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "f7d29a024",
+                      element: PANEL,
+                      data: {
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Workforce Coverage & Deployment panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "5dfc99ee9",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Workforce Coverage & Deployment",
+                            text: "Monitor staffing coverage, workforce assignments and deployment against scheduled requirements to identify coverage gaps and support efficient resource utilization.",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "inline",
+                            align: "start",
+                            icon_size: "lg",
+                            icon: "Users",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+                {
+                  node: "a00fdc5cc",
+                  element: COL,
+                  data: {},
+                  elements: [
+                    {
+                      node: "6805770fa",
+                      element: PANEL,
+                      data: {
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Real-Time KPI Monitoring panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
+                      },
+                      elements: [
+                        {
+                          node: "2b952847e",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Real-Time KPI Monitoring",
+                            text: "Track client-defined performance indicators against agreed service standards, supporting measurable accountability and timely management decisions.",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "inline",
+                            align: "start",
+                            icon_size: "lg",
+                            icon: "Gauge",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
               ],
             },
             {
-              node: "f727e1ecb",
-              element: COL,
-              data: {},
+              node: "446399fc8",
+              element: ROW,
+              data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto" },
               elements: [
                 {
-                  node: "f7d29a024",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Workforce Coverage & Deployment panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "83121c8ea",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "5dfc99ee9",
-                      element: FEATURE_CARD,
+                      node: "85e81069e",
+                      element: PANEL,
                       data: {
-                        title: "Workforce Coverage & Deployment",
-                        text: "Monitor staffing coverage, workforce assignments and deployment against scheduled requirements to identify coverage gaps and support efficient resource utilization.",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "inline",
-                        align: "start",
-                        icon_size: "lg",
-                        icon: "Users",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Operational Performance Visibility panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
+                      elements: [
+                        {
+                          node: "89bd7978a",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Operational Performance Visibility",
+                            text: "Monitor service activity and operational performance to identify emerging service delivery issues, reinforce quality standards and support operational continuity.",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "inline",
+                            align: "start",
+                            icon_size: "lg",
+                            icon: "Eye",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-            {
-              node: "a00fdc5cc",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "6805770fa",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Real-Time KPI Monitoring panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "8039e74a5",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "2b952847e",
-                      element: FEATURE_CARD,
+                      node: "e4f5591d5",
+                      element: PANEL,
                       data: {
-                        title: "Real-Time KPI Monitoring",
-                        text: "Track client-defined performance indicators against agreed service standards, supporting measurable accountability and timely management decisions.",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "inline",
-                        align: "start",
-                        icon_size: "lg",
-                        icon: "Gauge",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Performance Reporting & Analytics panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
+                      elements: [
+                        {
+                          node: "934d2009d",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Performance Reporting & Analytics",
+                            text: "Access structured performance data to evaluate trends, identify improvement opportunities and support informed operational and financial decisions.",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "inline",
+                            align: "start",
+                            icon_size: "lg",
+                            icon: "ChartColumn",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
-              ],
-            },
-          ],
-        },
-        {
-          node: "446399fc8",
-          element: ROW,
-          data: { layout: "[33,33,33]", spacing: 4, class: "max-w-6xl mx-auto mb-6" },
-          elements: [
-            {
-              node: "83121c8ea",
-              element: COL,
-              data: {},
-              elements: [
                 {
-                  node: "85e81069e",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Operational Performance Visibility panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
+                  node: "ae1b544af",
+                  element: COL,
+                  data: {},
                   elements: [
                     {
-                      node: "89bd7978a",
-                      element: FEATURE_CARD,
+                      node: "dcde2a427",
+                      element: PANEL,
                       data: {
-                        title: "Operational Performance Visibility",
-                        text: "Monitor service activity and operational performance to identify emerging service delivery issues, reinforce quality standards and support operational continuity.",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "inline",
-                        align: "start",
-                        icon_size: "lg",
-                        icon: "Eye",
+                        bg_color: "none",
+                        border_color: "none",
+                        hoverable: false,
+                        focusable: false,
+                        backdrop_blur: false,
+                        padding: "none",
+                        rounded: "none",
+                        label: "Secure Client Access panel",
+                        class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
                       },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "8039e74a5",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "e4f5591d5",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Performance Reporting & Analytics panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "934d2009d",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Performance Reporting & Analytics",
-                        text: "Access structured performance data to evaluate trends, identify improvement opportunities and support informed operational and financial decisions.",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "inline",
-                        align: "start",
-                        icon_size: "lg",
-                        icon: "ChartColumn",
-                      },
-                    },
-                  ],
-                },
-              ],
-            },
-            {
-              node: "ae1b544af",
-              element: COL,
-              data: {},
-              elements: [
-                {
-                  node: "dcde2a427",
-                  element: PANEL,
-                  data: {
-                    bg_color: "none",
-                    border_color: "none",
-                    hoverable: false,
-                    focusable: false,
-                    backdrop_blur: false,
-                    padding: "none",
-                    rounded: "none",
-                    label: "Secure Client Access panel",
-                    class: "p-6 h-full rounded-xl bg-card border border-border shadow-sm",
-                  },
-                  elements: [
-                    {
-                      node: "9845fa8e7",
-                      element: FEATURE_CARD,
-                      data: {
-                        title: "Secure Client Access",
-                        text: "Access client-specific workforce and performance information through a secure, centralized platform, strengthening transparency and reducing reliance on manual reporting.",
-                        class: "text-left",
-                        variant: "plain",
-                        icon_position: "inline",
-                        align: "start",
-                        icon_size: "lg",
-                        icon: "ShieldCheck",
-                      },
+                      elements: [
+                        {
+                          node: "9845fa8e7",
+                          element: FEATURE_CARD,
+                          data: {
+                            title: "Secure Client Access",
+                            text: "Access client-specific workforce and performance information through a secure, centralized platform, strengthening transparency and reducing reliance on manual reporting.",
+                            class: "text-left",
+                            variant: "plain",
+                            icon_position: "inline",
+                            align: "start",
+                            icon_size: "lg",
+                            icon: "ShieldCheck",
+                          },
+                        },
+                      ],
                     },
                   ],
                 },
